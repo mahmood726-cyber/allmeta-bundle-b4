@@ -1,0 +1,14 @@
+"quantity","checks","passed"
+"Q0",132,104
+"Q1 fitted",5316,90
+"Q1 target",178,66
+"Q2",64,0
+"Q3 tau2",1310,0
+"Q3 tau2 DL",222,121
+"Q3 tau2 EB",222,121
+"Q3 tau2 PM",222,142
+"Q3 tau2 REML",222,121
+"Q3 tau2 SJ",222,26
+"Q4 SSE emax",1344,210
+"Q4 SSE hill",1344,432
+"Q5",1334,1070

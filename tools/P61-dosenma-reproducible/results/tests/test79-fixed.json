@@ -1,0 +1,598 @@
+{
+ "edge_pid": 13804,
+ "blocked": [
+  "cdn.jsdelivr.net",
+  "cdn.plot.ly",
+  "unpkg.com",
+  "webr.r-wasm.org"
+ ],
+ "console_errors": [
+  "[NMA Studio] Chart.js not loaded! Charts will not work."
+ ],
+ "console_errors_all": [
+  "[NMA Studio] Chart.js not loaded! Charts will not work.",
+  "Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:8772/favicon.ico"
+ ],
+ "categories": {
+  "data_handling": [
+   {
+    "test": "Load Sample Data",
+    "passed": true,
+    "detail": "clicked: loadSample",
+    "kind": "always true in the original script"
+   },
+   {
+    "test": "Validation: Empty arrays",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([], []).valid === false"
+   },
+   {
+    "test": "Validation: Mismatched lengths",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1,2], [0.1]).valid === false"
+   },
+   {
+    "test": "Validation: Zero SE rejection",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1,2,3], [0.1, 0, 0.2]).valid === false"
+   },
+   {
+    "test": "Validation: Negative SE rejection",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1,2,3], [0.1, -0.1, 0.2]).valid === false"
+   },
+   {
+    "test": "Validation: Valid data accepted",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1,2,3], [0.1, 0.2, 0.3]).valid === true"
+   },
+   {
+    "test": "Validation: NaN effect rejection",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([NaN, 2, 3], [0.1, 0.2, 0.3]).valid === false"
+   },
+   {
+    "test": "Validation: Infinity rejection",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([Infinity, 2, 3], [0.1, 0.2, 0.3]).valid === false"
+   }
+  ],
+  "dose_response_tab": [
+   {
+    "test": "DoseResponseModels exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DoseResponseModels !== 'undefined'"
+   },
+   {
+    "test": "Linear model",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DoseResponseModels?.linear === 'function'"
+   },
+   {
+    "test": "Emax model",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DoseResponseModels?.emax === 'function'"
+   },
+   {
+    "test": "Quadratic model",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DoseResponseModels?.quadratic === 'function'"
+   },
+   {
+    "test": "Dose chart exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "document.getElementById('doseChart') !== null"
+   },
+   {
+    "test": "GaussianProcess DR",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.GaussianProcessDoseResponse !== 'undefined'"
+   },
+   {
+    "test": "OptimalDoseFinder",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.OptimalDoseFinder !== 'undefined'"
+   }
+  ],
+  "ranking_tab": [
+   {
+    "test": "RankingAnalysis exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.RankingAnalysis !== 'undefined'"
+   },
+   {
+    "test": "SUCRA calculation",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.calculateSUCRA === 'function' || typeof window.RankingAnalysis?.calculateSUCRA === 'function'"
+   },
+   {
+    "test": "P-score calculation",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.calculatePScore === 'function' || typeof window.RankingAnalysis?.calculatePScore === 'function'"
+   },
+   {
+    "test": "Rank chart exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "document.getElementById('rankChart') !== null"
+   }
+  ],
+  "network_tab": [
+   {
+    "test": "Network chart exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "document.getElementById('networkChart') !== null"
+   },
+   {
+    "test": "NetworkVisualization",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.NetworkVisualization !== 'undefined'"
+   },
+   {
+    "test": "renderNetwork function",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.renderNetwork === 'function' || typeof window.NetworkVisualization?.renderNetwork === 'function'"
+   },
+   {
+    "test": "ComponentNMA",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.ComponentNMA !== 'undefined'"
+   },
+   {
+    "test": "TransitivityAssessment",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.TransitivityAssessment !== 'undefined'"
+   }
+  ],
+  "bias_tab": [
+   {
+    "test": "Egger's test",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof EggerTest !== 'undefined'"
+   },
+   {
+    "test": "Begg-Mazumdar test",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof BeggMazumdarTest !== 'undefined'"
+   },
+   {
+    "test": "Trim and Fill",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof TrimAndFill !== 'undefined'"
+   },
+   {
+    "test": "Peters' test",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof PetersTest !== 'undefined'"
+   },
+   {
+    "test": "PET-PEESE",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof PETPEESE !== 'undefined'"
+   },
+   {
+    "test": "Z-Curve analysis",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof ZCurveAnalysis !== 'undefined'"
+   },
+   {
+    "test": "SelectionModelComparison",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.SelectionModelComparison !== 'undefined'"
+   },
+   {
+    "test": "ContourFunnelPlot",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.ContourFunnelPlot !== 'undefined'"
+   },
+   {
+    "test": "Bias chart exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "document.getElementById('biasChart') !== null"
+   },
+   {
+    "test": "Egger test execution",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new EggerTest([-0.5,-0.3,-0.7,-0.4,-0.6],[0.1,0.15,0.12,0.11,0.13]).run().intercept !== undefined"
+   },
+   {
+    "test": "Begg test execution",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new BeggMazumdarTest([-0.5,-0.3,-0.7,-0.4],[0.1,0.15,0.12,0.11]).test().tau !== undefined"
+   },
+   {
+    "test": "Trim-Fill execution",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new TrimAndFill([-0.5,-0.3,-0.7,-0.4],[0.1,0.15,0.12,0.11]).run().adjusted !== undefined"
+   }
+  ],
+  "diagnostics_tab": [
+   {
+    "test": "Influence diagnostics",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof InfluenceDiagnostics !== 'undefined'"
+   },
+   {
+    "test": "Leave-one-out analysis",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof LeaveOneOutBias !== 'undefined'"
+   },
+   {
+    "test": "Cumulative meta-analysis",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof CumulativeMetaAnalysis !== 'undefined'"
+   },
+   {
+    "test": "Model fit statistics",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof ModelFitStatistics !== 'undefined'"
+   },
+   {
+    "test": "Diagnostics chart exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "document.getElementById('diagnosticsChart') !== null"
+   },
+   {
+    "test": "Influence analysis",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new InfluenceDiagnostics([-0.5,-0.3,-0.7,-0.4],[0.1,0.15,0.12,0.11]).run().cooksDistance !== undefined"
+   },
+   {
+    "test": "Model fit stats",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new ModelFitStatistics([-0.5,-0.3,-0.7],[0.1,0.15,0.12]).run().fixed !== undefined"
+   },
+   {
+    "test": "Cumulative MA",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new CumulativeMetaAnalysis([-0.5,-0.3,-0.7],[0.1,0.15,0.12]).run() !== undefined"
+   }
+  ],
+  "statistical_functions": [
+   {
+    "test": "Normal CDF",
+    "passed": true,
+    "detail": "",
+    "kind": "numeric vs a constant (tolerance 0.01)",
+    "expression": "Math.abs(StatUtils.normalCDF(1.96) - 0.975) < 0.01"
+   },
+   {
+    "test": "Normal quantile",
+    "passed": true,
+    "detail": "",
+    "kind": "numeric vs a constant (tolerance 0.01)",
+    "expression": "Math.abs(StatUtils.normalQuantile(0.975) - 1.96) < 0.01"
+   },
+   {
+    "test": "t-distribution CDF",
+    "passed": true,
+    "detail": "",
+    "kind": "numeric vs a constant (tolerance 0.01)",
+    "expression": "Math.abs(StatUtils.tCDF(0, 10) - 0.5) < 0.01"
+   },
+   {
+    "test": "Chi-square CDF",
+    "passed": true,
+    "detail": "",
+    "kind": "numeric vs a constant (tolerance 0.01)",
+    "expression": "StatUtils.chiSquareCDF(10, 5) > 0.9"
+   },
+   {
+    "test": "DLEstimator exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DLEstimator !== 'undefined'"
+   },
+   {
+    "test": "DLEstimator.calculate",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DLEstimator?.calculate === 'function'"
+   },
+   {
+    "test": "REML estimator",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof REMLEstimator !== 'undefined'"
+   },
+   {
+    "test": "Bootstrap CI",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof BootstrapCI !== 'undefined'"
+   },
+   {
+    "test": "Validation suite",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof ValidationSuite !== 'undefined'"
+   },
+   {
+    "test": "predictionInterval",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.predictionInterval === 'function'"
+   },
+   {
+    "test": "hartungKnappAdjustment",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.hartungKnappAdjustment === 'function'"
+   },
+   {
+    "test": "DL calculation works",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "(function(){ var r = window.DLEstimator.calculate([-0.5,-0.3,-0.7,-0.4,-0.6],[0.1,0.15,0.12,0.11,0.13]); return r && r.effect !== undefined; })()"
+   },
+   {
+    "test": "ValidationSuite.validateDL",
+    "passed": true,
+    "detail": "",
+    "kind": "page self-check (ValidationSuite)",
+    "expression": "ValidationSuite.validateDL().passed === true"
+   }
+  ],
+  "ui_elements": [
+   {
+    "test": "App Load",
+    "passed": true,
+    "detail": "NMA Dose Response Studio",
+    "kind": "always true in the original script"
+   },
+   {
+    "test": "Notification system",
+    "passed": true,
+    "detail": "",
+    "kind": "exists"
+   },
+   {
+    "test": "Functional buttons",
+    "passed": false,
+    "detail": "38 buttons",
+    "kind": "count > 50 (displayed approximated by getClientRects/visibility)"
+   },
+   {
+    "test": "Canvas: doseChart",
+    "passed": true,
+    "detail": "exists",
+    "kind": "always true per canvas present"
+   },
+   {
+    "test": "Canvas: rankChart",
+    "passed": true,
+    "detail": "exists",
+    "kind": "always true per canvas present"
+   },
+   {
+    "test": "Canvas: networkChart",
+    "passed": true,
+    "detail": "exists",
+    "kind": "always true per canvas present"
+   },
+   {
+    "test": "Canvas: biasChart",
+    "passed": true,
+    "detail": "exists",
+    "kind": "always true per canvas present"
+   },
+   {
+    "test": "Canvas: diagnosticsChart",
+    "passed": true,
+    "detail": "exists",
+    "kind": "always true per canvas present"
+   }
+  ],
+  "export_features": [
+   {
+    "test": "ExportManager exists",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.ExportManager !== 'undefined'"
+   },
+   {
+    "test": "exportToCSV function",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.exportToCSV === 'function' || typeof window.ExportManager?.exportToCSV === 'function'"
+   },
+   {
+    "test": "exportToPNG function",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.exportToPNG === 'function' || typeof window.ExportManager?.exportToPNG === 'function'"
+   },
+   {
+    "test": "exportSummaryCsv",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.exportSummaryCsv === 'function'"
+   },
+   {
+    "test": "exportCharts",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.exportCharts === 'function'"
+   },
+   {
+    "test": "exportJson",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.exportJson === 'function'"
+   }
+  ],
+  "error_handling": [
+   {
+    "test": "Handles empty input",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([], []).error !== undefined"
+   },
+   {
+    "test": "Handles null input",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired(null, null).valid === false"
+   },
+   {
+    "test": "Handles single study",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1], [0.1]).valid === false"
+   },
+   {
+    "test": "Returns error message",
+    "passed": true,
+    "detail": "",
+    "kind": "input validation",
+    "expression": "EdgeCaseHandler.validatePaired([1,2], [0, 0.1]).error.includes('SE')"
+   }
+  ],
+  "advanced_features": [
+   {
+    "test": "NMAStudio namespace",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.NMAStudio !== 'undefined'"
+   },
+   {
+    "test": "DesignByTreatmentInteraction",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof window.DesignByTreatmentInteraction !== 'undefined'"
+   },
+   {
+    "test": "Bootstrap CI execution",
+    "passed": true,
+    "detail": "",
+    "kind": "runs without error (result defined)",
+    "expression": "new BootstrapCI([-0.5,-0.3,-0.7],[0.1,0.15,0.12],{nBoot:20}).run().effect !== undefined"
+   },
+   {
+    "test": "REML estimation",
+    "passed": true,
+    "detail": "",
+    "kind": "exists",
+    "expression": "typeof REMLEstimator.estimate === 'function' || typeof REMLEstimator !== 'undefined'"
+   }
+  ]
+ },
+ "passed": 78,
+ "total": 79,
+ "by_kind": {
+  "always true in the original script": 2,
+  "input validation": 11,
+  "exists": 47,
+  "runs without error (result defined)": 8,
+  "numeric vs a constant (tolerance 0.01)": 4,
+  "page self-check (ValidationSuite)": 1,
+  "count > 50 (displayed approximated by getClientRects/visibility)": 1,
+  "always true per canvas present": 5
+ },
+ "title": "NMA Dose Response Studio",
+ "r_comparisons": 0
+}

@@ -1,0 +1,37 @@
+versions: R 4.6.0; jsonlite 2.0.0; metafor 5.2-1; netmeta 3.7-0; MBNMAdose 0.5.1; Hmisc 5.3-0 
+oracle self-checks (app-independent): 10/10
+original  2767/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    104
+    Q1 fitted   5316     90
+    Q1 target    178     66
+           Q2     64      0
+      Q3 tau2   1310      0
+   Q3 tau2 DL    222    121
+   Q3 tau2 EB    222    121
+   Q3 tau2 PM    222    142
+ Q3 tau2 REML    222    121
+   Q3 tau2 SJ    222     26
+  Q4 SSE emax   1344    474
+  Q4 SSE hill   1344    432
+           Q5   1334   1070
+fixed     7063/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    128
+    Q1 fitted   5316   1866
+    Q1 target    178    178
+           Q2     64     64
+      Q3 tau2   1190      0
+   Q3 tau2 DL    246    191
+   Q3 tau2 EB    246    191
+   Q3 tau2 PM    246    162
+ Q3 tau2 REML    246    192
+   Q3 tau2 SJ    246    154
+  Q4 SSE emax   1344   1272
+  Q4 SSE hill   1344   1331
+           Q5   1334   1334
+planted P1 (Q1 target x (1+1e-8); gout|fp|fb0|fe|ma0 Febu): REJECTED (5070 failing gated checks vs 5069)
+planted P2 (one configuration dropped; gout|fp|fb0|fe|ma0): NOT REJECTED (5068 failing gated checks vs 5069)
+planted P3 (Q3 REML tau2 x (1+1e-6); osteopain|log_linear|fb0|reml|ma0 Placebo): REJECTED (5070 failing gated checks vs 5069)
+PLANTED DEFECTS (on fixed capture): 2/3 rejected
+GATE FAIL

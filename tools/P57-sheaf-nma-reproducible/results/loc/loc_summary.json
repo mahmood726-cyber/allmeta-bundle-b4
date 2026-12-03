@@ -1,0 +1,29 @@
+{
+  "identity_max_rel_dev": 2.9599100948019e-12,
+  "totals": [
+    {
+      "design": "L1",
+      "networks": 300,
+      "app_hit": 300,
+      "z_hit": 300,
+      "prand_hit": 300,
+      "app_tie": 0,
+      "z_tie": 0,
+      "same_app_z": 300,
+      "planted_z_p05": 300,
+      "planted_app_flag": 300
+    },
+    {
+      "design": "L2",
+      "networks": 300,
+      "app_hit": 299,
+      "z_hit": 300,
+      "prand_hit": 300,
+      "app_tie": 0,
+      "z_tie": 0,
+      "same_app_z": 299,
+      "planted_z_p05": 300,
+      "planted_app_flag": 300
+    }
+  ]
+}

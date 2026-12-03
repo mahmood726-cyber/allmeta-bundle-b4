@@ -1,0 +1,26 @@
+{
+  "title": "POTH (precision of treatment hierarchy) in the browser: validation against the R package poth",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "description": "Validation of the allmeta POTH page (poth/index.html, shared/poth.js) against R poth 0.3-0 with netmeta 3.7-0 P-scores, the allmeta NMA engine's P-scores and rankogram rank matrices on every netmeta dataset netmeta can rank (48 configurations) plus 19 probes: original page (allmeta 1cb3f84, v1.8.0) 1530/1535, fixed page (a8471b2) 1535/1535 checks pass; three planted defects fail the gate. Worked example: Zhao et al. 2026 (PMC13640276, CC BY 4.0). allmeta release v1.10.0: https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927."
+}

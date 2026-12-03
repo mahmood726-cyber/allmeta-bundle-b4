@@ -1,0 +1,5 @@
+metafor QE: 100.7722 
+weighted RSS (lm.wfit, uncentred y): 99.39672 
+weighted RSS with mean-centred y: 100.7722 
+same coefficients: TRUE 
+metafor 5.2.1 

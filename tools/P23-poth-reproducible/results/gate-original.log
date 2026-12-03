@@ -1,0 +1,8 @@
+$ node analysis/harness.js --app app/original --ref reference/reference.json --out results/results-original.json
+  FAIL R3 | '0.4oops' is not read as a number | app undefined ref undefined | 0.040 Low certainty — the hierarchy is largely uninformative. Do not claim a treatment is “ranked best” on these SUCRAs alone; report relative effects with credible intervals. 0 — no hierarchy median 
+  FAIL R4 | a non-numeric line does not silently change n | app undefined ref undefined | 0.160 Low certainty — the hierarchy is largely uninformative. Do not claim a treatment is “ranked best” on these SUCRAs alone; report relative effects with credible intervals. 0 — no hierarchy median 
+  FAIL R5a | negative value is not silently altered | app undefined ref undefined | 0.520 Moderate certainty — interpret the ranking with care; neighbouring treatments may be interchangeable. 0 — no hierarchy median 0.67 1 — certain Treatment SUCRA B 0.600 C 0.500 A 0.000 n = 3 treat
+  FAIL R5b | value > 100 on the percent scale is not silently altered | app undefined ref undefined | 0.580 Moderate certainty — interpret the ranking with care; neighbouring treatments may be interchangeable. 0 — no hierarchy median 0.67 1 — certain Treatment SUCRA B 1.000 A 0.500 C 0.300 n = 3 treat
+  FAIL R6 | '4O.4' (letter O) is not read as 4 | app undefined ref undefined | 0.575 Moderate certainty — interpret the ranking with care; neighbouring treatments may be interchangeable. 0 — no hierarchy median 0.67 1 — certain Treatment SUCRA A 0.684 B 0.627 D 0.260 C 0.040 n =
+FAIL 1530/1535 checks; 67/67 configurations+probes; max normalised difference 1.36e-13
+exit status 1

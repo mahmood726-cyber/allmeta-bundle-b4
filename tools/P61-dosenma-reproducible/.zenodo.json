@@ -1,0 +1,9 @@
+{
+  "title": "Dose-response network meta-analysis in the browser: validation archive (dosenma-reproducible)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Pre-registered validation of the dose-response network engine of the nma-dose-response-app web page (fixed-effect log-linear, restricted cubic spline and fractional polynomial network fits against joint weighted least squares in R; dose-split networks against netmeta 3.7-0; per-treatment residual heterogeneity against metafor 5.2-1; Emax and sigmoid Emax optimisers against R optim). MBNMAdose 0.5.1 supplies the data sets; its MCMC models were not run. Validated source: <APP_RELEASE> (<APP_RELEASE_DOI>).",
+  "creators": [ {"name": "Ahmad, Mahmood"} ],
+  "related_identifiers": [ {"identifier": "<APP_RELEASE_DOI>", "relation": "isSupplementTo", "scheme": "doi"} ]
+}

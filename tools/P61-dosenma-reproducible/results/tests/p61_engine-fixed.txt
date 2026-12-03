@@ -1,0 +1,20 @@
+✔ RCS: a treatment with >= 3 distinct doses gets a restricted cubic spline fit (2713.666ms)
+✔ log-linear fixed effect: network fit equals the joint weighted least-squares solution (2573.9415ms)
+✔ random effects: the REML option returns the REML root, not the DL value (5061.0542ms)
+✔ sigmoid Emax: the reported fit is a local minimum of the weighted SSE (5615.0128ms)
+✔ the same data and settings give identical results on a second click (6162.3806ms)
+✔ Emax: the reported fit is a local minimum of the weighted SSE within the page bounds (2612.1259ms)
+✔ fractional polynomial with free baseline: a treatment observed at one dose only is not fitted (2454.3695ms)
+✔ Emax with free baseline: the bounded least-squares minimum is reached when the baseline bound is active (2463.5889ms)
+✔ sigmoid Emax: a plateau start does not stop the fit above the bounded minimum (4946.42ms)
+✔ REML of a residual heterogeneity: the score root is found where Fisher scoring oscillates (2550.1306ms)
+✔ restricted cubic spline with free baseline: columns of very different scale are not treated as singular (2441.3303ms)
+✔ sigmoid Emax: the profile grid start reaches the bounded minimum for a treatment with few doses (4433.3083ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 44123.1994

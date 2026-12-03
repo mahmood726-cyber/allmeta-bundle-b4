@@ -1,0 +1,166 @@
+{
+  "note": "Every number below is produced by R/validate.R and R/make_tables.R from the files named in 'source'.",
+  "gate": {
+    "prereg": {
+      "original": {
+        "A1-AT": {
+          "passed": 1755,
+          "total": 1784
+        },
+        "A2-TN": {
+          "passed": 11898,
+          "total": 12440
+        },
+        "A3-MTE": {
+          "passed": 1873,
+          "total": 2054
+        },
+        "ALL": {
+          "passed": 15526,
+          "total": 16278
+        }
+      },
+      "fixed": {
+        "A1-AT": {
+          "passed": 1784,
+          "total": 1784
+        },
+        "A2-TN": {
+          "passed": 12430,
+          "total": 12435
+        },
+        "A3-MTE": {
+          "passed": 3475,
+          "total": 3475
+        },
+        "ALL": {
+          "passed": 17689,
+          "total": 17694
+        }
+      }
+    },
+    "amended_A8": {
+      "original": {
+        "A1-AT": {
+          "passed": 1755,
+          "total": 1784
+        },
+        "A2-TN": {
+          "passed": 11898,
+          "total": 12440
+        },
+        "A3-MTE": {
+          "passed": 1873,
+          "total": 2054
+        },
+        "ALL": {
+          "passed": 15526,
+          "total": 16278
+        }
+      },
+      "fixed": {
+        "A1-AT": {
+          "passed": 1784,
+          "total": 1784
+        },
+        "A2-TN": {
+          "passed": 12435,
+          "total": 12435
+        },
+        "A3-MTE": {
+          "passed": 3475,
+          "total": 3475
+        },
+        "ALL": {
+          "passed": 17694,
+          "total": 17694
+        }
+      }
+    },
+    "oracle_selfchecks": {
+      "passed": 289,
+      "total": 289
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true,
+      "P4": false,
+      "P4b": true
+    }
+  },
+  "corpus": {
+    "source": "corpus/corpus.json",
+    "AT_configurations": 83,
+    "TN_configurations": 39,
+    "MTE_configurations": 11,
+    "TN_networks": 5
+  },
+  "defects": {
+    "source": "results/failures_by_defect.csv",
+    "rows": [
+      {
+        "defect": "D1",
+        "description": "AT: local Student-t CDF stopped at 3e-7 with a 6-term log-gamma (slope p-value)",
+        "failing_checks": 29,
+        "configurations": 29,
+        "max_scaled_error": 1.168420516e-08
+      },
+      {
+        "defect": "D2",
+        "description": "TN: P-scores used the Abramowitz-Stegun 7.1.26 normal CDF",
+        "failing_checks": 497,
+        "configurations": 30,
+        "max_scaled_error": 8.441678778e-08
+      },
+      {
+        "defect": "D3",
+        "description": "TN: multi-arm study fitted as independent contrasts (neither refused nor modelled)",
+        "failing_checks": 1,
+        "configurations": 1,
+        "max_scaled_error": null
+      },
+      {
+        "defect": "D4",
+        "description": "TN: variance inflation sei/sqrt(w + 1e-12) instead of sei/sqrt(w)",
+        "failing_checks": 44,
+        "configurations": 1,
+        "max_scaled_error": 2.451117729e-07
+      },
+      {
+        "defect": "D5",
+        "description": "MTE: 1.96 instead of qnorm(0.975) in CIs and PIs",
+        "failing_checks": 162,
+        "configurations": 5,
+        "max_scaled_error": 4.50896992e-05
+      },
+      {
+        "defect": "D6",
+        "description": "MTE: r2_meta not truncated at 0",
+        "failing_checks": 5,
+        "configurations": 5,
+        "max_scaled_error": 0.2858341885
+      },
+      {
+        "defect": "D7",
+        "description": "MTE: Mahalanobis covariance always ridged (1e-8 x mean variance)",
+        "failing_checks": 9,
+        "configurations": 3,
+        "max_scaled_error": 0.003883868785
+      },
+      {
+        "defect": "D8",
+        "description": "MTE: duplicate study labels stop fit_transport_engine() (forest-plot factor levels)",
+        "failing_checks": 5,
+        "configurations": 5,
+        "max_scaled_error": null
+      }
+    ]
+  },
+  "oracle_fallback_configs": {
+    "source": "refs/oracle.json (reference_source)",
+    "configs": "N2_baker@T3"
+  },
+  "tier_B_bayesian": "not run: no C++ toolchain on the validation machine (see README)",
+  "worked_example": "none: no data set with a confirmed CC BY licence and a study-level effect modifier was available (see README)"
+}

@@ -1,0 +1,191 @@
+{
+ "note": "Every number reported for P57 with its source file. 'trace' = numbers printed in paper/sheafnma_v2.md, paper/methods_note.md and the README v0.2 headline, re-derived from the re-run outputs; validate.R re-checks them.",
+ "trace": [
+  {
+   "claim": "power threshold (draft 2.4, 3.2; methods note 2.69)",
+   "paper": "2.6912",
+   "source": "results/trace/trace_values.json#power.threshold",
+   "expected_match": true
+  },
+  {
+   "claim": "Type-I error mean at tau=0",
+   "paper": "0.000",
+   "source": "results/trace/trace_values.json#power.typeI_mean",
+   "expected_match": true
+  },
+  {
+   "claim": "Type-I error range",
+   "paper": "0.000-0.000",
+   "source": "results/trace/trace_values.json#power.typeI_range",
+   "expected_match": true
+  },
+  {
+   "claim": "sensitivity tau=0.5 mean",
+   "paper": "0.981",
+   "source": "results/trace/trace_values.json#power.sens_tau05_mean",
+   "expected_match": true
+  },
+  {
+   "claim": "sensitivity tau=0.5 range",
+   "paper": "0.832-1.000",
+   "source": "results/trace/trace_values.json#power.sens_tau05_range",
+   "expected_match": true
+  },
+  {
+   "claim": "specificity tau=0.5 mean",
+   "paper": "0.945",
+   "source": "results/trace/trace_values.json#power.spec_tau05_mean",
+   "expected_match": true
+  },
+  {
+   "claim": "specificity tau=0.5 range",
+   "paper": "0.528-1.000",
+   "source": "results/trace/trace_values.json#power.spec_tau05_range",
+   "expected_match": true
+  },
+  {
+   "claim": "specificity tau=1.0 range",
+   "paper": "0.200-0.998",
+   "source": "results/trace/trace_values.json#power.spec_tau1_range",
+   "expected_match": true
+  },
+  {
+   "claim": "sensitivity tau=0.2 range",
+   "paper": "0.000-0.974",
+   "source": "results/trace/trace_values.json#power.sens_tau02_range",
+   "expected_match": true
+  },
+  {
+   "claim": "NMAs in corpus",
+   "paper": "13",
+   "source": "results/trace/trace_values.json#corpus.n_nma",
+   "expected_match": true
+  },
+  {
+   "claim": "DBT non-rejecting NMAs",
+   "paper": "13",
+   "source": "results/trace/trace_values.json#corpus.dbt_nonrejecting",
+   "expected_match": true
+  },
+  {
+   "claim": "NMAs with >=1 sheaf-flagged edge",
+   "paper": "5",
+   "source": "results/trace/trace_values.json#corpus.nma_flagged",
+   "expected_match": true
+  },
+  {
+   "claim": "percent of DBT-non-rejecting NMAs flagged",
+   "paper": "38.5",
+   "source": "results/trace/trace_values.json#corpus.pct_flagged_nma",
+   "expected_match": true
+  },
+  {
+   "claim": "edges with netsplit p",
+   "paper": "436",
+   "source": "results/trace/trace_values.json#corpus.edges_with_netsplit_p",
+   "expected_match": true
+  },
+  {
+   "claim": "Dong2013 edges without netsplit p",
+   "paper": "70",
+   "source": "results/trace/trace_values.json#corpus.edges_without_netsplit_p",
+   "expected_match": true
+  },
+  {
+   "claim": "agreement with netsplit (%)",
+   "paper": "45.4",
+   "source": "results/trace/trace_values.json#corpus.agreement_pct",
+   "expected_match": true
+  },
+  {
+   "claim": "specificity vs netsplit (n)",
+   "paper": "186/186",
+   "source": "results/trace/trace_values.json#corpus.spec_vs_netsplit",
+   "expected_match": true
+  },
+  {
+   "claim": "specificity vs netsplit (%)",
+   "paper": "100",
+   "source": "results/trace/trace_values.json#corpus.spec_pct",
+   "expected_match": true
+  },
+  {
+   "claim": "sensitivity vs netsplit (n)",
+   "paper": "12/250",
+   "source": "results/trace/trace_values.json#corpus.sens_vs_netsplit",
+   "expected_match": true
+  },
+  {
+   "claim": "sensitivity vs netsplit (%)",
+   "paper": "4.8",
+   "source": "results/trace/trace_values.json#corpus.sens_pct",
+   "expected_match": true
+  },
+  {
+   "claim": "netsplit-flagged edges",
+   "paper": "250/436",
+   "source": "results/trace/trace_values.json#corpus.netsplit_flagged",
+   "expected_match": true
+  },
+  {
+   "claim": "netsplit-flagged (%)",
+   "paper": "57.3",
+   "source": "results/trace/trace_values.json#corpus.pct_netsplit_flagged",
+   "expected_match": true
+  },
+  {
+   "claim": "sheaf-flagged edges",
+   "paper": "12/506",
+   "source": "results/trace/trace_values.json#corpus.sheaf_flagged",
+   "expected_match": true
+  },
+  {
+   "claim": "sheaf-flagged (%)",
+   "paper": "2.4",
+   "source": "results/trace/trace_values.json#corpus.pct_sheaf_flagged",
+   "expected_match": true
+  }
+ ],
+ "gate": {
+  "original_prereg": {
+   "passed": 248,
+   "total": 871
+  },
+  "fixed_prereg": {
+   "passed": 870,
+   "total": 871
+  },
+  "original": {
+   "passed": 248,
+   "total": 872
+  },
+  "fixed": {
+   "passed": 872,
+   "total": 872
+  },
+  "planted": {
+   "P1": true,
+   "P2": true,
+   "P3": true
+  },
+  "oracle_selfchecks": {
+   "passed": 22,
+   "total": 23
+  },
+  "trace": {
+   "matched": 24,
+   "total": 24
+  }
+ },
+ "findings": {
+  "gii_equals": "netmeta common-effect Q (total) on two-arm networks: results/checks-original.csv checks A1/A2 (S01-S06, S09)",
+  "leverage_identity_checks": "36/36 results/checks-original.csv check A3",
+  "multiarm_real_datasets": "12 of 13 per netmeta, 13th refused by netmeta: refs/oracle.json n_multiarm / refused",
+  "senn2013": "GII 97.09153 vs netmeta Q 96.98555, between-designs Q 22.53027 df 7 p 0.00206: results/claims_C1.csv",
+  "claim_C1": "results/claims_C1.json; hash-seed scan results/trace/dbt_hashseed_scan.csv (12/13 in 28 of 100 seeds, Linde2016)",
+  "power_calibration": "results/trace/trace_values.json power.null_mean_gii_over_df_range 0.132-0.145; S1 block",
+  "worked_example": "results/worked_example.json",
+  "localisation": "results/loc/loc_totals.csv, loc_counts.csv, loc_summary.json",
+  "oracle_selfcheck_R07": "netmeta Q - (Q_within+Q_between) = 5.3e-6 on Linde2016 (rel 5e-8): results/oracle-selfchecks.csv"
+ }
+}

@@ -1,0 +1,39 @@
+versions: R 4.6.0; jsonlite 2.0.0; metafor 5.2-1; netmeta 3.7-0; MBNMAdose 0.5.1; Hmisc 5.3-0 
+oracle self-checks (app-independent): 25/25
+original  3401/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    104
+    Q1 fitted   5316    238
+    Q1 target    178     66
+           Q2     64      0
+      Q3 tau2    320      0
+   Q3 tau2 DL    420    242
+   Q3 tau2 EB    420    242
+   Q3 tau2 PM    420    266
+ Q3 tau2 REML    420    241
+   Q3 tau2 SJ    420     26
+  Q4 SSE emax   1344    474
+  Q4 SSE hill   1344    432
+           Q5   1334   1070
+fixed     12028/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    130
+    Q1 fitted   5316   5304
+    Q1 target    178    178
+           Q2     64     64
+      Q3 tau2     10      0
+   Q3 tau2 DL    482    466
+   Q3 tau2 EB    482    467
+   Q3 tau2 PM    482    467
+ Q3 tau2 REML    482    464
+   Q3 tau2 SJ    482    467
+  Q4 SSE emax   1344   1344
+  Q4 SSE hill   1344   1343
+           Q5   1334   1334
+pre-registered O3 (metafor everywhere), original: Q3 936/2420; all gated 3320/12132
+pre-registered O3 (metafor everywhere), fixed: Q3 1708/2420; all gated 11405/12132
+planted P1 (Q1 target x (1+1e-8); gout|fp|fb0|fe|ma1 Febu): REJECTED (105 failing gated checks vs 104)
+planted P2 (one configuration dropped; gout|fp|fb0|fe|ma1): REJECTED (105 failing gated checks vs 104)
+planted P3 (Q3 REML tau2 x (1+1e-6); osteopain|log_linear|fb0|reml|ma0 Placebo): REJECTED (105 failing gated checks vs 104)
+PLANTED DEFECTS (on fixed capture): 3/3 rejected
+GATE FAIL

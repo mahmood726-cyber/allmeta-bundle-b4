@@ -1,0 +1,206 @@
+{
+  "gate": {
+    "original": {
+      "passed": 3449,
+      "total": 12132
+    },
+    "fixed": {
+      "passed": 12132,
+      "total": 12132
+    },
+    "oracle_selfchecks": {
+      "passed": 25,
+      "total": 25
+    },
+    "planted": {
+      "P1": true,
+      "P2": true,
+      "P3": true
+    }
+  },
+  "gate_source": "results/gate_counts.json",
+  "per_quantity": {
+    "original": {
+      "Q0": {
+        "passed": 104,
+        "checks": 132
+      },
+      "Q1 fitted": {
+        "passed": 238,
+        "checks": 5316
+      },
+      "Q1 target": {
+        "passed": 66,
+        "checks": 178
+      },
+      "Q2": {
+        "passed": 0,
+        "checks": 64
+      },
+      "Q3 tau2": {
+        "passed": 0,
+        "checks": 320
+      },
+      "Q3 tau2 DL": {
+        "passed": 254,
+        "checks": 420
+      },
+      "Q3 tau2 EB": {
+        "passed": 254,
+        "checks": 420
+      },
+      "Q3 tau2 PM": {
+        "passed": 278,
+        "checks": 420
+      },
+      "Q3 tau2 REML": {
+        "passed": 253,
+        "checks": 420
+      },
+      "Q3 tau2 SJ": {
+        "passed": 26,
+        "checks": 420
+      },
+      "Q4 SSE emax": {
+        "passed": 474,
+        "checks": 1344
+      },
+      "Q4 SSE hill": {
+        "passed": 432,
+        "checks": 1344
+      },
+      "Q5": {
+        "passed": 1070,
+        "checks": 1334
+      }
+    },
+    "fixed": {
+      "Q0": {
+        "passed": 132,
+        "checks": 132
+      },
+      "Q1 fitted": {
+        "passed": 5316,
+        "checks": 5316
+      },
+      "Q1 target": {
+        "passed": 178,
+        "checks": 178
+      },
+      "Q2": {
+        "passed": 64,
+        "checks": 64
+      },
+      "Q3 tau2 DL": {
+        "passed": 484,
+        "checks": 484
+      },
+      "Q3 tau2 EB": {
+        "passed": 484,
+        "checks": 484
+      },
+      "Q3 tau2 PM": {
+        "passed": 484,
+        "checks": 484
+      },
+      "Q3 tau2 REML": {
+        "passed": 484,
+        "checks": 484
+      },
+      "Q3 tau2 SJ": {
+        "passed": 484,
+        "checks": 484
+      },
+      "Q4 SSE emax": {
+        "passed": 1344,
+        "checks": 1344
+      },
+      "Q4 SSE hill": {
+        "passed": 1344,
+        "checks": 1344
+      },
+      "Q5": {
+        "passed": 1334,
+        "checks": 1334
+      }
+    },
+    "source": ["results/summary-original.csv", "results/summary-fixed.csv"]
+  },
+  "pre_A4_original": {
+    "passed": 2503,
+    "checks": 12132,
+    "source": "results/pre-A4/summary-original.csv"
+  },
+  "descriptive_multiarm_on": {
+    "fixed": {
+      "nodes": 64,
+      "max_abs_diff": 0.375680795531274,
+      "missing": 0
+    },
+    "original": {
+      "nodes": 64,
+      "max_abs_diff": 3.81901765629397,
+      "missing": 0
+    }
+  },
+  "descriptive_source": "results/descriptive_multiarm_on.csv",
+  "claim_79": {
+    "original": {
+      "passed": 78,
+      "total": 79,
+      "r_comparisons": 0,
+      "by_kind": {
+        "always true in the original script": 2,
+        "input validation": 11,
+        "exists": 47,
+        "runs without error (result defined)": 8,
+        "numeric vs a constant (tolerance 0.01)": 4,
+        "page self-check (ValidationSuite)": 1,
+        "count > 50 (displayed approximated by getClientRects/visibility)": 1,
+        "always true per canvas present": 5
+      },
+      "source": "results/tests/test79-original.json"
+    },
+    "fixed": {
+      "passed": 78,
+      "total": 79,
+      "r_comparisons": 0,
+      "by_kind": {
+        "always true in the original script": 2,
+        "input validation": 11,
+        "exists": 47,
+        "runs without error (result defined)": 8,
+        "numeric vs a constant (tolerance 0.01)": 4,
+        "page self-check (ValidationSuite)": 1,
+        "count > 50 (displayed approximated by getClientRects/visibility)": 1,
+        "always true per canvas present": 5
+      },
+      "source": "results/tests/test79-fixed.json"
+    }
+  },
+  "node_test_js": {
+    "original": {
+      "passed": 28,
+      "failed": 0,
+      "source": "results/tests/node_test-original.txt"
+    },
+    "fixed": {
+      "passed": 28,
+      "failed": 0,
+      "source": "results/tests/node_test-fixed.txt"
+    }
+  },
+  "corpus": {
+    "datasets": 18,
+    "runs": 1334,
+    "source": "corpus/corpus.json"
+  },
+  "worked_example": {
+    "data": "osteopain (MBNMAdose 0.5.1)",
+    "licence": "LICENCES.md",
+    "nodes": 15,
+    "studies": 18,
+    "max_abs_diff": 9.32587340685131e-15,
+    "source": "results/worked_example_osteopain.csv"
+  }
+}

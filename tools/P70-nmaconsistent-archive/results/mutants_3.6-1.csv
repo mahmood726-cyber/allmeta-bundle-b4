@@ -1,0 +1,7 @@
+"defect","target","fails_in_target","total_fails","detected"
+"M1","A1,A3",88,88,TRUE
+"M2","A1",88,88,TRUE
+"M3","A2",550,550,TRUE
+"M4","A2",1375,1375,TRUE
+"M5","A2",1099,1099,TRUE
+"M6","A2",1339,1339,TRUE

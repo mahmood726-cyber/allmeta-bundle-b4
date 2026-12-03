@@ -1,0 +1,36 @@
+{
+ "original": {
+  "commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+  "passed": 1530,
+  "checks": 1535
+ },
+ "fixed": {
+  "commit": "a8471b25242054661150280cf06a498711a8b3ab",
+  "commit_short": "a8471b2",
+  "passed": 1535,
+  "checks": 1535,
+  "max_rel_diff": 1.361133428190442e-13
+ },
+ "configurations": 48,
+ "rankable_datasets": 12,
+ "refused_datasets": [
+  "Dong2013"
+ ],
+ "probes": 19,
+ "worked_example_W1_poth": 0.23116285714285723,
+ "O1_R_minus_app": 0.0015999999999998238,
+ "planted": [
+  {
+   "plant": "P1",
+   "gate": "FAIL"
+  },
+  {
+   "plant": "P2",
+   "gate": "FAIL"
+  },
+  {
+   "plant": "P3",
+   "gate": "FAIL"
+  }
+ ]
+}

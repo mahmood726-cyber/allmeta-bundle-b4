@@ -1,0 +1,100 @@
+{
+ "t2.6912": {
+  "threshold": 2.6912,
+  "n_nma": 13,
+  "n_edges": 506,
+  "dbt_nonrejecting": 13,
+  "dbt_nonrejecting_ids": [
+   "Baker2009",
+   "Dogliotti2014",
+   "Dong2013",
+   "Franchini2012",
+   "Gurusamy2011",
+   "Linde2015",
+   "Linde2016",
+   "Senn2013",
+   "Stowe2010",
+   "Woods2010",
+   "dietaryfat",
+   "parkinson",
+   "smokingcessation"
+  ],
+  "nma_flagged_among_dbt_nonrejecting": 5,
+  "nma_flagged_ids": [
+   "Linde2015",
+   "Linde2016",
+   "Senn2013",
+   "Stowe2010",
+   "smokingcessation"
+  ],
+  "pct_flagged_nma": 38.5,
+  "edges_with_netsplit_p": 436,
+  "edges_without_netsplit_p": 70,
+  "nmas_with_missing_netsplit": [
+   "Dong2013"
+  ],
+  "netsplit_flagged": 250,
+  "pct_netsplit_flagged": 57.3,
+  "sheaf_flagged_all": 12,
+  "pct_sheaf_flagged_all": 2.4,
+  "tp": 12,
+  "tn": 186,
+  "neg": 186,
+  "agreement_pct": 45.4,
+  "sens_pct": 4.8,
+  "spec_pct": 100.0
+ },
+ "t0.30_default": {
+  "threshold": 0.3,
+  "n_nma": 13,
+  "n_edges": 506,
+  "dbt_nonrejecting": 13,
+  "dbt_nonrejecting_ids": [
+   "Baker2009",
+   "Dogliotti2014",
+   "Dong2013",
+   "Franchini2012",
+   "Gurusamy2011",
+   "Linde2015",
+   "Linde2016",
+   "Senn2013",
+   "Stowe2010",
+   "Woods2010",
+   "dietaryfat",
+   "parkinson",
+   "smokingcessation"
+  ],
+  "nma_flagged_among_dbt_nonrejecting": 13,
+  "nma_flagged_ids": [
+   "Baker2009",
+   "Dogliotti2014",
+   "Dong2013",
+   "Franchini2012",
+   "Gurusamy2011",
+   "Linde2015",
+   "Linde2016",
+   "Senn2013",
+   "Stowe2010",
+   "Woods2010",
+   "dietaryfat",
+   "parkinson",
+   "smokingcessation"
+  ],
+  "pct_flagged_nma": 100.0,
+  "edges_with_netsplit_p": 436,
+  "edges_without_netsplit_p": 70,
+  "nmas_with_missing_netsplit": [
+   "Dong2013"
+  ],
+  "netsplit_flagged": 250,
+  "pct_netsplit_flagged": 57.3,
+  "sheaf_flagged_all": 371,
+  "pct_sheaf_flagged_all": 73.3,
+  "tp": 193,
+  "tn": 63,
+  "neg": 186,
+  "agreement_pct": 58.7,
+  "sens_pct": 77.2,
+  "spec_pct": 33.9
+ }
+}

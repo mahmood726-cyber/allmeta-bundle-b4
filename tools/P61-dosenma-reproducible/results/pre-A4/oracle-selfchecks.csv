@@ -1,0 +1,11 @@
+"item","a","r","pass"
+"O1 = lm() formula: sample/log_linear/0",0,0,TRUE
+"O1 = lm() formula: ssri/rcs/0",1.11022302462516e-15,0,TRUE
+"O1 = lm() formula: triptans/log_linear/1",3.10862446895044e-15,0,TRUE
+"O3 DL by hand 1",1.81439823347203,1.81439823347203,TRUE
+"O3 DL by hand 2",0.533293457257238,0.533293457257237,TRUE
+"O3 DL by hand 3",0.573388413042373,0.573388413042373,TRUE
+"O1 RCS basis = Hmisc::rcspline.eval(norm=0), knots 5/10/20",0,0,TRUE
+"O1 RCS basis = Hmisc::rcspline.eval(norm=0), knots 5/10/20/40",0,0,TRUE
+"O1 RCS basis = Hmisc::rcspline.eval(norm=0), knots 1/2.5/4/8",0,0,TRUE
+"O2 netmeta two-arm = IV pooling",0.30327868852459,0.30327868852459,TRUE

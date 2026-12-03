@@ -1,0 +1,33 @@
+Warning message:
+package 'netmeta' was built under R version 4.6.2 
+Comparisons not considered in network meta-analysis:
+ studlab                 treat1     treat2 TE seTE
+      39 Fluticasone+Salmeterol    Placebo NA   NA
+      39 Fluticasone+Salmeterol Salmeterol NA   NA
+      39             Salmeterol    Placebo NA   NA
+Comparison not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      20   VKAs Aspirin NA   NA
+Comparisons not considered in network meta-analysis:
+          studlab          treat1                   treat2 TE seTE
+    Pugliese 2007 Control/Placebo                   rFVIIa NA   NA
+ Himmelreich 1992 Control/Placebo                Aprotonin NA   NA
+  Williamson 1999 Control/Placebo Solvent detergent plasma NA   NA
+Comparisons not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      14    TCA    SSRI NA   NA
+      18    TCA Placebo NA   NA
+      21    TCA  rMAO-A NA   NA
+      27   SSRI Placebo NA   NA
+      51    TCA  rMAO-A NA   NA
+     130    TCA   NaSSa NA   NA
+     130    TCA Placebo NA   NA
+     130  NaSSa Placebo NA   NA
+     131   SSRI    SNRI NA   NA
+netmeta 3.7.0
+S1 N vs U (two-arm grid networks): 608 comparisons, 0 fail, largest scaled difference 3.8e-14
+S2 Q.inconsistency == decomp.design between designs, netsplit orientation == TE.direct.common: 319 checks, 0 fail
+networks included 44 (C 32 R 12 ); checks A1 132 A2 1925 A3 44 total 2101 
+$Dong2013
+[1] "netmeta error: After removing comparisons with missing treatment effects or standard errors,\n  study '33' has a wrong number of comparisons.\n  Please check data and consider to \n   (i) remove study from network meta-analysis or\n  (ii) use argument 'allstudies = TRUE' in pairwise()."
+

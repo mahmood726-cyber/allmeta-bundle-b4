@@ -1,0 +1,6 @@
+check,net,result
+ipd_equals_arm_summaries,ml1,max_abs_diff=1.776e-15
+ipd_equals_arm_summaries,ml2,max_abs_diff=1.110e-15
+ipd_equals_arm_summaries,ml3,max_abs_diff=1.033e-14
+binary_outcome,ag1,refused: ValidationError
+random_effects_true_changes_estimate,ml1,no; warning=True

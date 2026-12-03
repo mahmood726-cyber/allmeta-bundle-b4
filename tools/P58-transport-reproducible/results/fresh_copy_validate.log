@@ -1,0 +1,34 @@
+versions OK: R 4.6.0, metafor 5.2.1, metadat 1.6.0, netmeta 3.7.0, ebal 0.2.1, jsonlite 2.0.0, ggplot2 4.0.3 
+archive copy commit: 0476e952bb49010ff1bb95ba1d2cafef634eeca4 
+versions OK: R 4.6.0, metafor 5.2.1, metadat 1.6.0, netmeta 3.7.0, ebal 0.2.1, jsonlite 2.0.0, ggplot2 4.0.3 
+oracle: AT 83, TN 39, MTE 11 configurations; 289 self-checks, 289 pass
+recapture pages original: identical
+recapture MTE   original: identical
+recapture pages fixed   : identical
+recapture MTE   fixed   : identical
+oracle self-checks (app-independent): 289/289
+original-prereg  A1-AT   1755/1784 checks passed
+original-prereg  A2-TN   11898/12440 checks passed
+original-prereg  A3-MTE  1873/2054 checks passed
+original-prereg  ALL     15526/16278 checks passed
+fixed-prereg     A1-AT   1784/1784 checks passed
+fixed-prereg     A2-TN   12430/12435 checks passed
+fixed-prereg     A3-MTE  3475/3475 checks passed
+fixed-prereg     ALL     17689/17694 checks passed
+original         A1-AT   1755/1784 checks passed
+original         A2-TN   11898/12440 checks passed
+original         A3-MTE  1873/2054 checks passed
+original         ALL     15526/16278 checks passed
+fixed            A1-AT   1784/1784 checks passed
+fixed            A2-TN   12435/12435 checks passed
+fixed            A3-MTE  3475/3475 checks passed
+fixed            ALL     17694/17694 checks passed
+planted P1  (AT transported.est x (1+1e-8), bcg_ablat@q0): REJECTED (1 failing checks)
+planted P2  (TN configuration dropped, N1_senn@T0): REJECTED (1 failing checks)
+planted P3  (MTE first target lci x (1+1e-8), E_example_REML): REJECTED (1 failing checks)
+planted P4  (TN first weight x (1+1e-8), N1_senn@T0): NOT REJECTED (0 failing checks) [reported, not required: see PREREG A8]
+planted P4b (TN largest weight of all configurations (0.817) x (1+1e-8), A8, N1_senn@T3): REJECTED (1 failing checks)
+PLANTED DEFECTS: 4/5 rejected (pre-registered P1-P4: 3/4); required for the gate (P1, P2, P3, P4b): 4/4
+expected/paper_values.json gate counts: MATCH 
+Tier B (Bayesian, Stan): NOT RUN - no C++ toolchain on the validation machine; not counted as a pass
+GATE PASS

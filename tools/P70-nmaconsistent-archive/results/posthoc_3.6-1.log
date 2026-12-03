@@ -1,0 +1,46 @@
+......................................Comparisons not considered in network meta-analysis:
+ studlab                 treat1     treat2 TE seTE
+      39 Fluticasone+Salmeterol    Placebo NA   NA
+      39 Fluticasone+Salmeterol Salmeterol NA   NA
+      39             Salmeterol    Placebo NA   NA
+.Comparison not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      20   VKAs Aspirin NA   NA
+.Comparisons not considered in network meta-analysis:
+          studlab          treat1                   treat2 TE seTE
+    Pugliese 2007 Control/Placebo                   rFVIIa NA   NA
+ Himmelreich 1992 Control/Placebo                Aprotonin NA   NA
+  Williamson 1999 Control/Placebo Solvent detergent plasma NA   NA
+.Comparisons not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      14    TCA    SSRI NA   NA
+      18    TCA Placebo NA   NA
+      21    TCA  rMAO-A NA   NA
+      27   SSRI Placebo NA   NA
+      51    TCA  rMAO-A NA   NA
+     130    TCA   NaSSa NA   NA
+     130    TCA Placebo NA   NA
+     130  NaSSa Placebo NA   NA
+     131   SSRI    SNRI NA   NA
+...
+                
+                 error fail
+  P1 df              0   44
+  P1 p_value         0   44
+  P1 statistic       0   44
+  P2 call           44    0
+  P3 df              0   44
+  P3 p_value         0   44
+  P3 statistic       0   44
+  P4 difference      0  275
+  P4 direct          0  275
+  P4 direct_se       0  275
+  P4 indirect        0  275
+  P4 indirect_se     0  275
+  P4 p_value         0  275
+  P4 z_statistic     0  275
+                              
+                               P1 P3
+  Design-by-Treatment (failed) 44 44
+  FALSE                        44  0
+[1] "incorrect number of dimensions"

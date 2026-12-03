@@ -1,0 +1,171 @@
+Warning message:
+package 'jsonlite' was built under R version 4.6.1 
+Warning message:
+package 'jsonlite' was built under R version 4.6.1 
+corpus networks: 22 
+Warning messages:
+1: package 'netmeta' was built under R version 4.6.1 
+2: package 'meta' was built under R version 4.6.1 
+3: package 'metabook' was built under R version 4.6.1 
+4: package 'metafor' was built under R version 4.6.1 
+5: package 'metadat' was built under R version 4.6.1 
+6: package 'numDeriv' was built under R version 4.6.1 
+7: package 'jsonlite' was built under R version 4.6.1 
+netmeta REML reference unavailable: baker2009 - Fisher scoring algorithm did not converge. See 'help(rma)' for possible remedies. 
+oracle rows: 3062 
+     
+       E1  E2  E3  E4  E5
+  T1  134   0   0 134 134
+  T2  135   0   0  75 150
+  T3    0 396   0 302   0
+  T3x   0 151   0 151   0
+  T4  370 450   0 410   0
+  T5    0   0  70   0   0
+multinma: max Rhat 1.0032, min bulk ESS 760, min tail ESS 1226, divergences 0 -> usable
+engine rows 3141 refused 1
+
+== original ==
+ tier engine pass   n
+   T1     E1  134 134
+   T2     E1   46 135
+   T4     E1  321 370
+  T6e     E1    8   8
+  T6o     E1    8   8
+   T3     E2  270 396
+  T3x     E2  117 151
+   T4     E2  337 450
+   T5     E3   27  70
+  T6e     E3    1  20
+  T6o     E3   20  20
+   T1     E4   80 134
+   T2     E4   58  75
+   T3     E4  302 302
+  T3x     E4  151 151
+   T4     E4  373 410
+   T1     E5  134 134
+   T2     E5  150 150
+TOTAL 2537/3118 (NOT N/N)
+engine rows 3141 refused 1
+
+== fixed ==
+ tier engine pass   n
+   T1     E1  134 134
+   T2     E1  135 135
+   T4     E1  370 370
+  T6e     E1    8   8
+  T6o     E1    8   8
+   T3     E2  396 396
+  T3x     E2  151 151
+   T4     E2  450 450
+   T5     E3   27  70
+  T6e     E3    1  20
+  T6o     E3   20  20
+   T1     E4   80 134
+   T2     E4   58  75
+   T3     E4  302 302
+  T3x     E4  151 151
+   T4     E4  410 410
+   T1     E5  134 134
+   T2     E5  150 150
+TOTAL 2985/3118 (NOT N/N)
+
+== pre-registered references, original engines ==
+ tier engine pass   n
+   T1     E1  134 134
+   T2     E1   41 135
+   T4     E1  321 370
+  T6e     E1    8   8
+  T6o     E1    8   8
+   T3     E2  270 396
+  T3x     E2  117 151
+   T4     E2  337 450
+   T5     E3   27  70
+  T6e     E3    2  20
+  T6o     E3   13  20
+   T1     E4   80 134
+   T2     E4   21  75
+   T3     E4  302 302
+  T3x     E4  151 151
+   T4     E4  373 410
+   T1     E5  134 134
+   T2     E5  150 150
+TOTAL 2489/3118 (NOT N/N)
+
+== pre-registered references, fixed engines ==
+ tier engine pass   n
+   T1     E1  134 134
+   T2     E1   45 135
+   T4     E1  370 370
+  T6e     E1    8   8
+  T6o     E1    8   8
+   T3     E2  396 396
+  T3x     E2  151 151
+   T4     E2  450 450
+   T5     E3   27  70
+  T6e     E3    2  20
+  T6o     E3   13  20
+   T1     E4   80 134
+   T2     E4   21  75
+   T3     E4  302 302
+  T3x     E4  151 151
+   T4     E4  410 410
+   T1     E5  134 134
+   T2     E5  150 150
+TOTAL 2852/3118 (NOT N/N)
+           net studies_with_zero_cell max_abs_dev_E4_vs_closed_form T1_pass
+       smoking                      2                  2.886580e-15       0
+ thrombolytics                      1                  3.066991e-15       2
+      diabetes                      0                  2.775558e-16      10
+       statins                      3                  3.330669e-16       0
+      dong2013                     12                  6.106227e-16       0
+  gurusamy2011                      8                  1.154632e-14       0
+     baker2009                      4                  2.067790e-15       4
+          syn5                      0                  2.442491e-15       6
+          syn6                      0                  4.440892e-16       6
+          syn7                      0                  3.885781e-16       8
+          syn8                      0                  4.440892e-16       8
+ T1_n
+    6
+   16
+   10
+    2
+   10
+   12
+   14
+    6
+    6
+    8
+    8
+                                                               cause tier
+ E3 reduces IPD to arm means, within-trial information not used (L1)   T5
+         E3 refuses a network with equal covariate means across arms   T5
+ E3 reduces IPD to arm means, within-trial information not used (L1)  T6e
+                 E4 adaptive continuity correction, netmeta uses 0.5   T1
+                 E4 adaptive continuity correction, netmeta uses 0.5   T2
+ engine rows
+     E3   31
+     E3   12
+     E3   19
+     E4   54
+     E4   17
+unattributed: 0 
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml1', 'result': 'max_abs_diff=1.776e-15'}
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml2', 'result': 'max_abs_diff=1.110e-15'}
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml3', 'result': 'max_abs_diff=1.033e-14'}
+{'check': 'binary_outcome', 'net': 'ag1', 'result': 'refused: ValidationError'}
+{'check': 'random_effects_true_changes_estimate', 'net': 'ml1', 'result': 'no; warning=True'}
+engine rows 3141 refused 1
+engine rows 3141 refused 1
+
+== planted defects ==
+             plant base_pass plant_pass    n detected
+   PD1_perturb_10x      2985       2984 3118     TRUE
+   PD2_drop_config      2985       2979 3118     TRUE
+       PD3_re_diag      2985       2844 3118     TRUE
+     PD4_bias_sign      2985       2925 3118     TRUE
+ PD5_stochastic_2x      2985       2984 3118     TRUE
+     corpus_md5        original           fixed prereg_original    prereg_fixed 
+           TRUE            TRUE            TRUE            TRUE            TRUE 
+        planted 
+           TRUE 
+VALIDATE: all recorded counts reproduced

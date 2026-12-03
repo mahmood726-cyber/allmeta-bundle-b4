@@ -1,0 +1,9 @@
+{
+  "title": "Validation archive for the nma_pool and bias_nma_adv NMA engines against netmeta and multinma",
+  "upload_type": "software",
+  "version": "<RELEASE>",
+  "doi": "<RELEASE>",
+  "creators": [{"name": "<RELEASE>"}],
+  "license": "MIT",
+  "access_right": "open"
+}

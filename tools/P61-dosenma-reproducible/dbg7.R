@@ -1,0 +1,5 @@
+p2 <- data.frame(dose=c(10,20,30), value=c(0.36918,0.54389,0.67982), weight=c(17.0068,19.7239,11.1111))
+d<-p2$dose; y<-p2$value; w<-p2$weight; R <- max(y)-min(y)
+f <- function(p) sum(w * (0 + p[1] * d / (p[2] + d) - y)^2)
+o <- optim(c(0.5, 50), f, method="L-BFGS-B", lower=c(-2*R, 0.1), upper=c(3*R, 150)); print(o$par); print(o$value); print(R)
+p1 <- c(0,0,0,0); D<-0; print(tryCatch(optim(c(.1,.01), function(p) sum((p[1]*p1/(p[2]+p1)-1)^2), method="L-BFGS-B", lower=c(-1,.01), upper=c(1,0))$value, error=function(e) conditionMessage(e)))

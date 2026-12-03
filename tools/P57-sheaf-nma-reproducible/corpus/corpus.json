@@ -1,0 +1,4407 @@
+{
+  "seed": 20261103,
+  "networks": [
+    {
+      "id": "S01",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.026743,
+          "se": 0.177
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.239289,
+          "se": 0.225
+        },
+        {
+          "study": "s03",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.620495,
+          "se": 0.1245
+        },
+        {
+          "study": "s04",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.229571,
+          "se": 0.2112
+        },
+        {
+          "study": "s05",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.386032,
+          "se": 0.246
+        },
+        {
+          "study": "s06",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.487735,
+          "se": 0.1436
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.524474,
+          "se": 0.2329
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.078061,
+          "se": 0.1852
+        },
+        {
+          "study": "s03",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.74248,
+          "se": 0.1405
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.10406,
+          "se": 0.2177
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.374798,
+          "se": 0.1306
+        },
+        {
+          "study": "s03",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.288902,
+          "se": 0.236
+        },
+        {
+          "study": "s04",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.69247,
+          "se": 0.2505
+        },
+        {
+          "study": "s05",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.821939,
+          "se": 0.2726
+        },
+        {
+          "study": "s06",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.740082,
+          "se": 0.207
+        },
+        {
+          "study": "s07",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.161129,
+          "se": 0.2197
+        },
+        {
+          "study": "s08",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.181521,
+          "se": 0.1572
+        },
+        {
+          "study": "s09",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.109042,
+          "se": 0.2758
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.498931,
+          "se": 0.1189
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.474005,
+          "se": 0.0836
+        },
+        {
+          "study": "s03",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.385593,
+          "se": 0.0843
+        },
+        {
+          "study": "s04",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.133265,
+          "se": 0.1191
+        },
+        {
+          "study": "s05",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 0.061056,
+          "se": 0.1254
+        },
+        {
+          "study": "s06",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.417404,
+          "se": 0.2858
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.324776,
+          "se": 0.1985
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.087646,
+          "se": 0.1444
+        },
+        {
+          "study": "s03",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.448905,
+          "se": 0.0969
+        },
+        {
+          "study": "s04",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.413761,
+          "se": 0.1682
+        },
+        {
+          "study": "s05",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.423879,
+          "se": 0.2454
+        },
+        {
+          "study": "s06",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.409872,
+          "se": 0.1286
+        },
+        {
+          "study": "s07",
+          "treat1": "A",
+          "treat2": "E",
+          "effect": 1.09896,
+          "se": 0.0979
+        },
+        {
+          "study": "s08",
+          "treat1": "A",
+          "treat2": "E",
+          "effect": 0.998645,
+          "se": 0.1912
+        },
+        {
+          "study": "s09",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.196407,
+          "se": 0.1066
+        },
+        {
+          "study": "s10",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.130047,
+          "se": 0.1508
+        },
+        {
+          "study": "s11",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 0.000983,
+          "se": 0.1563
+        },
+        {
+          "study": "s12",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": -0.188301,
+          "se": 0.1773
+        },
+        {
+          "study": "s13",
+          "treat1": "B",
+          "treat2": "E",
+          "effect": 0.355518,
+          "se": 0.1464
+        },
+        {
+          "study": "s14",
+          "treat1": "B",
+          "treat2": "E",
+          "effect": 0.304023,
+          "se": 0.1305
+        },
+        {
+          "study": "s15",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.017816,
+          "se": 0.2326
+        },
+        {
+          "study": "s16",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.087665,
+          "se": 0.2424
+        },
+        {
+          "study": "s17",
+          "treat1": "C",
+          "treat2": "E",
+          "effect": 0.007964,
+          "se": 0.2397
+        },
+        {
+          "study": "s18",
+          "treat1": "C",
+          "treat2": "E",
+          "effect": 0.05437,
+          "se": 0.1658
+        },
+        {
+          "study": "s19",
+          "treat1": "D",
+          "treat2": "E",
+          "effect": -0.047156,
+          "se": 0.1644
+        },
+        {
+          "study": "s20",
+          "treat1": "D",
+          "treat2": "E",
+          "effect": 0.651044,
+          "se": 0.244
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.206936,
+          "se": 0.2212
+        },
+        {
+          "study": "s02",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.199234,
+          "se": 0.2139
+        },
+        {
+          "study": "s03",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.854168,
+          "se": 0.2955
+        },
+        {
+          "study": "s04",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.034323,
+          "se": 0.1337
+        },
+        {
+          "study": "s05",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.222619,
+          "se": 0.1406
+        },
+        {
+          "study": "s06",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.104733,
+          "se": 0.2903
+        },
+        {
+          "study": "s07",
+          "treat1": "D",
+          "treat2": "E",
+          "effect": 0.30502,
+          "se": 0.249
+        },
+        {
+          "study": "s08",
+          "treat1": "E",
+          "treat2": "F",
+          "effect": -0.585767,
+          "se": 0.0839
+        },
+        {
+          "study": "s09",
+          "treat1": "E",
+          "treat2": "F",
+          "effect": -0.544548,
+          "se": 0.219
+        },
+        {
+          "study": "s10",
+          "treat1": "A",
+          "treat2": "F",
+          "effect": 0.012958,
+          "se": 0.1492
+        },
+        {
+          "study": "s11",
+          "treat1": "A",
+          "treat2": "F",
+          "effect": 0.091387,
+          "se": 0.1347
+        },
+        {
+          "study": "s12",
+          "treat1": "A",
+          "treat2": "F",
+          "effect": 0.175949,
+          "se": 0.1919
+        },
+        {
+          "study": "s13",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.865206,
+          "se": 0.0854
+        },
+        {
+          "study": "s14",
+          "treat1": "B",
+          "treat2": "E",
+          "effect": 0.572622,
+          "se": 0.2794
+        },
+        {
+          "study": "s15",
+          "treat1": "B",
+          "treat2": "E",
+          "effect": 0.455106,
+          "se": 0.29
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "m1",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.0227,
+          "se": 0.193629102420141
+        },
+        {
+          "study": "m1",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.492,
+          "se": 0.18268345187713
+        },
+        {
+          "study": "m1",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": -0.4693,
+          "se": 0.176531354290446
+        },
+        {
+          "study": "m2",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.142,
+          "se": 0.161722359895603
+        },
+        {
+          "study": "m2",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 0.1282,
+          "se": 0.195470624553729
+        },
+        {
+          "study": "m2",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 0.2702,
+          "se": 0.19980661202316
+        },
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.242436,
+          "se": 0.1944
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.283145,
+          "se": 0.1865
+        },
+        {
+          "study": "s03",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 0.005165,
+          "se": 0.091
+        },
+        {
+          "study": "s04",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.194093,
+          "se": 0.2798
+        },
+        {
+          "study": "s05",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.010751,
+          "se": 0.1038
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "m1",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.1621,
+          "se": 0.177573564057756
+        },
+        {
+          "study": "m1",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.6698,
+          "se": 0.161728465548361
+        },
+        {
+          "study": "m1",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": -0.3905,
+          "se": 0.121450499589646
+        },
+        {
+          "study": "m1",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": -0.5077,
+          "se": 0.199239681173542
+        },
+        {
+          "study": "m1",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": -0.2284,
+          "se": 0.168198031605848
+        },
+        {
+          "study": "m1",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.2793,
+          "se": 0.151374713055171
+        },
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.186584,
+          "se": 0.1287
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.525179,
+          "se": 0.2098
+        },
+        {
+          "study": "s03",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.046345,
+          "se": 0.2975
+        },
+        {
+          "study": "s04",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 0.142755,
+          "se": 0.1244
+        },
+        {
+          "study": "s05",
+          "treat1": "C",
+          "treat2": "E",
+          "effect": 0.056873,
+          "se": 0.2877
+        },
+        {
+          "study": "s06",
+          "treat1": "C",
+          "treat2": "E",
+          "effect": -0.268494,
+          "se": 0.263
+        },
+        {
+          "study": "s07",
+          "treat1": "A",
+          "treat2": "E",
+          "effect": 0.542119,
+          "se": 0.238
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "kind": "synthetic",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "S1",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 1,
+          "se": 0.3
+        },
+        {
+          "study": "S2",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 1,
+          "se": 0.3
+        },
+        {
+          "study": "S3",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 1,
+          "se": 0.3
+        },
+        {
+          "study": "S4",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 2,
+          "se": 0.3
+        },
+        {
+          "study": "S5",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": 2,
+          "se": 0.3
+        },
+        {
+          "study": "S6",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": 6,
+          "se": 0.3
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "kind": "synthetic",
+      "expect": "refuse",
+      "rows": [
+        {
+          "study": "s01",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.497335,
+          "se": 0.2067
+        },
+        {
+          "study": "s02",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.387809,
+          "se": 0.1721
+        },
+        {
+          "study": "s03",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.465175,
+          "se": 0.1294
+        },
+        {
+          "study": "t1",
+          "treat1": "D",
+          "treat2": "E",
+          "effect": 0.1,
+          "se": 0.2
+        },
+        {
+          "study": "t2",
+          "treat1": "D",
+          "treat2": "E",
+          "effect": 0.2,
+          "se": 0.25
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "kind": "synthetic",
+      "expect": "refuse",
+      "rows": [
+        {
+          "study": "s1",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.2,
+          "se": 0.1
+        },
+        {
+          "study": "s2",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.1,
+          "se": 0
+        },
+        {
+          "study": "s3",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.35,
+          "se": 0.12
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "real",
+      "dataset": "Baker2009",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "Llewellyn-Jones 1996",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -2.38122822031316,
+          "se": 1.60784934815299
+        },
+        {
+          "study": "Boyd 1997",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.307432549869197,
+          "se": 0.222873584648204
+        },
+        {
+          "study": "Paggiaro 1998",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -0.222537306979182,
+          "se": 0.25199797632844
+        },
+        {
+          "study": "Mahler 1999",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.626423734528925,
+          "se": 0.277043936079021
+        },
+        {
+          "study": "Casaburi 2000",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.351595398195434,
+          "se": 0.239901306926061
+        },
+        {
+          "study": "Burge 2000",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": 0.0379866637397275,
+          "se": 0.17619495797143
+        },
+        {
+          "study": "Littner 2000",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -1.06919840346182,
+          "se": 1.65090972502487
+        },
+        {
+          "study": "vanNoord 2000",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.610259520754178,
+          "se": 0.453312722347856
+        },
+        {
+          "study": "Rennard 2001",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.075985906977922,
+          "se": 0.268295786625143
+        },
+        {
+          "study": "Casaburi 2002",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.254582124025436,
+          "se": 0.137669289757623
+        },
+        {
+          "study": "Chapman 2002",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.337736359409447,
+          "se": 0.218728840311469
+        },
+        {
+          "study": "Donohue 2002",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.369437195552584,
+          "se": 0.20151091212827
+        },
+        {
+          "study": "Donohue 2002",
+          "treat1": "Tiotropium",
+          "treat2": "Salmeterol",
+          "effect": -0.0705184247957886,
+          "se": 0.200976317759704
+        },
+        {
+          "study": "Donohue 2002",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.298918770756795,
+          "se": 0.199681213141036
+        },
+        {
+          "study": "Hattotuwa 2002",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -2.38262780066758,
+          "se": 0.871926837674131
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Fluticasone",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": 0.18814918866411,
+          "se": 0.221339523536762
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": 0.0884708761540834,
+          "se": 0.215495181831875
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Fluticasone",
+          "treat2": "Salmeterol",
+          "effect": 0.264522167448684,
+          "se": 0.223960528217709
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Salmeterol",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": -0.076372978784574,
+          "se": 0.226268546039851
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.176051291294601,
+          "se": 0.220554854039216
+        },
+        {
+          "study": "Mahler 2002",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.0996783125100266,
+          "se": 0.217892886804928
+        },
+        {
+          "study": "Rossi 2002",
+          "treat1": "Formoterol",
+          "treat2": "Placebo",
+          "effect": -0.308680219291554,
+          "se": 0.178951520952556
+        },
+        {
+          "study": "Brusasco 2003",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.302347172779623,
+          "se": 0.148066061990903
+        },
+        {
+          "study": "Brusasco 2003",
+          "treat1": "Tiotropium",
+          "treat2": "Salmeterol",
+          "effect": -0.133332416246784,
+          "se": 0.149196100945862
+        },
+        {
+          "study": "Brusasco 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.169014756532839,
+          "se": 0.146127177335163
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Budesonide",
+          "treat2": "Budesonide+Formoterol",
+          "effect": 0.412740167871681,
+          "se": 0.181697336333325
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Budesonide",
+          "treat2": "Formoterol",
+          "effect": -0.238468323467934,
+          "se": 0.189324118851297
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Budesonide",
+          "treat2": "Placebo",
+          "effect": 0.206204352957132,
+          "se": 0.182747265712352
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Formoterol",
+          "treat2": "Budesonide+Formoterol",
+          "effect": 0.651208491339615,
+          "se": 0.186170013383014
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Formoterol",
+          "treat2": "Placebo",
+          "effect": 0.444672676425066,
+          "se": 0.187194858310123
+        },
+        {
+          "study": "Carverley-ERJ 2003",
+          "treat1": "Budesonide+Formoterol",
+          "treat2": "Placebo",
+          "effect": -0.206535814914549,
+          "se": 0.179477617071189
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": -0.0751278600544673,
+          "se": 0.15096637935781
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -0.255578827067364,
+          "se": 0.152488234548409
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Salmeterol",
+          "effect": 0.0423023796906894,
+          "se": 0.14866311119485
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": -0.117430239745157,
+          "se": 0.1508969818984
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.297881206758053,
+          "se": 0.152419529999702
+        },
+        {
+          "study": "Carverley-L 2003",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.180450967012896,
+          "se": 0.15466686843537
+        },
+        {
+          "study": "Celli 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.300852628889657,
+          "se": 0.185454722404716
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": 0.13520591074624,
+          "se": 0.213784737290254
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": 0.153096383472352,
+          "se": 0.211898121815753
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Salmeterol",
+          "effect": 0.269168554725106,
+          "se": 0.215839753698601
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": -0.133962643978867,
+          "se": 0.218502833500995
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.116072171252754,
+          "se": 0.21665730631286
+        },
+        {
+          "study": "Hanania 2003",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": 0.0178904727261127,
+          "se": 0.214610118587952
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Budesonide",
+          "treat2": "Budesonide+Formoterol",
+          "effect": -0.291454405783606,
+          "se": 0.280405540854935
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Budesonide",
+          "treat2": "Formoterol",
+          "effect": -0.433233897711594,
+          "se": 0.27699503740816
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Budesonide",
+          "treat2": "Placebo",
+          "effect": -0.835809331497816,
+          "se": 0.264049926806719
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Formoterol",
+          "treat2": "Budesonide+Formoterol",
+          "effect": 0.141779491927989,
+          "se": 0.25846186215973
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Formoterol",
+          "treat2": "Placebo",
+          "effect": -0.402575433786222,
+          "se": 0.240619265013341
+        },
+        {
+          "study": "Szafranski 2004",
+          "treat1": "Budesonide+Formoterol",
+          "treat2": "Placebo",
+          "effect": -0.544354925714211,
+          "se": 0.244537619373709
+        },
+        {
+          "study": "Odonnel 2004",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.558594858801315,
+          "se": 0.507446734960837
+        },
+        {
+          "study": "Briggs 2005",
+          "treat1": "Tiotropium",
+          "treat2": "Salmeterol",
+          "effect": -0.212988355186927,
+          "se": 0.260628132444589
+        },
+        {
+          "study": "Campbell 2005",
+          "treat1": "Formoterol",
+          "treat2": "Placebo",
+          "effect": 0.0455168388244629,
+          "se": 0.262684658301895
+        },
+        {
+          "study": "Niewoehner 2005",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.211714170983545,
+          "se": 0.102141600604166
+        },
+        {
+          "study": "vanNoord 2005",
+          "treat1": "Tiotropium",
+          "treat2": "Formoterol",
+          "effect": -1.43508452528932,
+          "se": 0.595618925792242
+        },
+        {
+          "study": "Barnes 2006",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.913689950174098,
+          "se": 0.413329243700717
+        },
+        {
+          "study": "Beeh 2006",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.373660924827221,
+          "se": 0.148655643971978
+        },
+        {
+          "study": "Dusser 2006",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.421641811212486,
+          "se": 0.127214642894048
+        },
+        {
+          "study": "Odonnel 2006",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": -1.13251384034379,
+          "se": 0.837003412563938
+        },
+        {
+          "study": "Odonnel 2006",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Salmeterol",
+          "effect": 0.659245628884264,
+          "se": 1.23851041415767
+        },
+        {
+          "study": "Odonnel 2006",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -1.79175946922805,
+          "se": 1.09596962790369
+        },
+        {
+          "study": "Stokley 2006",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.202516899229441,
+          "se": 0.159117095995524
+        },
+        {
+          "study": "Verkindre 2006",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -1.63269477459837,
+          "se": 1.56413487829913
+        },
+        {
+          "study": "Baumgartner 2007",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.223479629287462,
+          "se": 0.328838173179813
+        },
+        {
+          "study": "Freeman 2007",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.734232298354972,
+          "se": 0.304922726928069
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Fluticasone",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": 0.130474200488908,
+          "se": 0.0734469852269281
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -0.131144751427446,
+          "se": 0.0745757652945382
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Fluticasone",
+          "treat2": "Salmeterol",
+          "effect": -0.0327548843171184,
+          "se": 0.0741519080405805
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Salmeterol",
+          "treat2": "Fluticasone+Salmeterol",
+          "effect": 0.163229084806026,
+          "se": 0.0737391528171222
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.0983898671103273,
+          "se": 0.0748635277590387
+        },
+        {
+          "study": "Carverley 2007",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.261618951916353,
+          "se": 0.0741653690167739
+        },
+        {
+          "study": "Kardos 2007",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Salmeterol",
+          "effect": -0.326090005643523,
+          "se": 0.127841019914093
+        },
+        {
+          "study": "Powrie 2007",
+          "treat1": "Tiotropium",
+          "treat2": "Placebo",
+          "effect": -0.854415328156068,
+          "se": 0.344546793891016
+        },
+        {
+          "study": "Wedzicha 2008",
+          "treat1": "Fluticasone+Salmeterol",
+          "treat2": "Tiotropium",
+          "effect": 0.128016211936412,
+          "se": 0.112538901999814
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "kind": "real",
+      "dataset": "Dogliotti2014",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "AFASAK-I 1989",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -0.593940530476497,
+          "se": 0.424032540937235
+        },
+        {
+          "study": "AFASAK-I 1989",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -0.775210009319648,
+          "se": 0.412267812051279
+        },
+        {
+          "study": "AFASAK-I 1989",
+          "treat1": "Aspirin",
+          "treat2": "Placebo/Control",
+          "effect": -0.181269478843151,
+          "se": 0.348441032428531
+        },
+        {
+          "study": "BAATAF 1990",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -1.53567176219449,
+          "se": 0.648204677844761
+        },
+        {
+          "study": "CAFA 1991",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -0.399955452297195,
+          "se": 0.53739849753301
+        },
+        {
+          "study": "SPAF-I 1991",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -0.137783702363053,
+          "se": 0.41654663737703
+        },
+        {
+          "study": "SPAF-I 1991",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -0.701194561267027,
+          "se": 0.394539173648751
+        },
+        {
+          "study": "SPAF-I 1991",
+          "treat1": "Aspirin",
+          "treat2": "Placebo/Control",
+          "effect": -0.563410858903974,
+          "se": 0.263194358895742
+        },
+        {
+          "study": "SPINAF 1992",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -1.23403582944467,
+          "se": 0.440931065249011
+        },
+        {
+          "study": "EAFT 1993",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -1.04887230647571,
+          "se": 0.26345064453546
+        },
+        {
+          "study": "EAFT 1993",
+          "treat1": "VKAs",
+          "treat2": "Placebo/Control",
+          "effect": -1.16412689577874,
+          "se": 0.263555273356124
+        },
+        {
+          "study": "EAFT 1993",
+          "treat1": "Aspirin",
+          "treat2": "Placebo/Control",
+          "effect": -0.115254589303025,
+          "se": 0.170621002983205
+        },
+        {
+          "study": "SPAF-II 1994",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -0.0996245675355454,
+          "se": 0.231033775706605
+        },
+        {
+          "study": "AFASAK-II 1998",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": 0.105360515657826,
+          "se": 0.472875365303704
+        },
+        {
+          "study": "PATAF 1999",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -1.15072828980712,
+          "se": 0.624473684117179
+        },
+        {
+          "study": "LASAF 1999",
+          "treat1": "Aspirin",
+          "treat2": "Placebo/Control",
+          "effect": -0.253584576815445,
+          "se": 0.741611741403799
+        },
+        {
+          "study": "ACTIVE (W) 2006",
+          "treat1": "VKAs",
+          "treat2": "Aspirin+Clopidogtrel",
+          "effect": -0.551156050652521,
+          "se": 0.166012661927763
+        },
+        {
+          "study": "JAST 2006",
+          "treat1": "Aspirin",
+          "treat2": "Placebo/Control",
+          "effect": -0.0140895566541258,
+          "se": 0.345204277373686
+        },
+        {
+          "study": "ACTIVE (A) 2006",
+          "treat1": "Aspirin+Clopidogtrel",
+          "treat2": "Aspirin",
+          "effect": -0.35069094335947,
+          "se": 0.0800838927681122
+        },
+        {
+          "study": "Chinese/ATAFS 2006",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -0.559254972488607,
+          "se": 0.41933642135684
+        },
+        {
+          "study": "BAFTA 2007",
+          "treat1": "VKAs",
+          "treat2": "Aspirin",
+          "effect": -0.796951578416889,
+          "se": 0.273414011465382
+        },
+        {
+          "study": "RE-LY 2009",
+          "treat1": "Dabigatran 110mg",
+          "treat2": "Dabigatran 150mg",
+          "effect": 0.356290280474535,
+          "se": 0.119932249701535
+        },
+        {
+          "study": "RE-LY 2009",
+          "treat1": "Dabigatran 110mg",
+          "treat2": "VKAs",
+          "effect": -0.0798907962424641,
+          "se": 0.107683773986572
+        },
+        {
+          "study": "RE-LY 2009",
+          "treat1": "Dabigatran 150mg",
+          "treat2": "VKAs",
+          "effect": -0.436181076716999,
+          "se": 0.118073713913481
+        },
+        {
+          "study": "ROCKET 2011",
+          "treat1": "Rivaroxaban",
+          "treat2": "VKAs",
+          "effect": -0.250454712141423,
+          "se": 0.0988780851239251
+        },
+        {
+          "study": "ARISTOTLE 2011",
+          "treat1": "Apixaban",
+          "treat2": "VKAs",
+          "effect": -0.240362522582013,
+          "se": 0.0966109825405326
+        },
+        {
+          "study": "AVERROES 2011",
+          "treat1": "Apixaban",
+          "treat2": "Aspirin",
+          "effect": -0.788955249181,
+          "se": 0.175119170199268
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "kind": "real",
+      "dataset": "Dong2013",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "1",
+          "treat1": "TIO-SMI",
+          "treat2": "Placebo",
+          "effect": 0.327500384362457,
+          "se": 0.215805435369761
+        },
+        {
+          "study": "2",
+          "treat1": "TIO-SMI",
+          "treat2": "Placebo",
+          "effect": 0.654165387489033,
+          "se": 0.376833363529215
+        },
+        {
+          "study": "3",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -0.079639997957012,
+          "se": 0.0763347598042401
+        },
+        {
+          "study": "4",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -0.623394141799596,
+          "se": 0.712283918574329
+        },
+        {
+          "study": "6",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": 0.64367170573347,
+          "se": 0.56716423233812
+        },
+        {
+          "study": "7",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -0.649975008694737,
+          "se": 1.23644263489868
+        },
+        {
+          "study": "8",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -0.115440446975483,
+          "se": 0.521418807002179
+        },
+        {
+          "study": "9",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": 1.08009324090087,
+          "se": 1.64429525308107
+        },
+        {
+          "study": "10",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": 0.151077754586796,
+          "se": 0.316738491604145
+        },
+        {
+          "study": "11",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -0.560537022454744,
+          "se": 0.539241794366914
+        },
+        {
+          "study": "12",
+          "treat1": "TIO-HH",
+          "treat2": "LABA",
+          "effect": -0.212202546112401,
+          "se": 0.170289417822866
+        },
+        {
+          "study": "13",
+          "treat1": "TIO-HH",
+          "treat2": "LABA",
+          "effect": -1.79675947964476,
+          "se": 1.08243553984376
+        },
+        {
+          "study": "13",
+          "treat1": "TIO-HH",
+          "treat2": "Placebo",
+          "effect": -1.62451357483955,
+          "se": 1.09773649440822
+        },
+        {
+          "study": "13",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": 0.172245904805213,
+          "se": 0.609675797371396
+        },
+        {
+          "study": "14",
+          "treat1": "TIO-HH",
+          "treat2": "LABA-ICS",
+          "effect": 0.608886836942205,
+          "se": 0.277668133096303
+        },
+        {
+          "study": "15",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": 0.191952449854916,
+          "se": 0.610808776375384
+        },
+        {
+          "study": "16",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": 1.24703229378638,
+          "se": 1.51413265639092
+        },
+        {
+          "study": "17",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -0.668454567969574,
+          "se": 1.22877095049504
+        },
+        {
+          "study": "18",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 0,
+          "se": 0.645285551227479
+        },
+        {
+          "study": "19",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 2.00018703590975,
+          "se": 1.51698041616088
+        },
+        {
+          "study": "20",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 2.21382246874526,
+          "se": 1.49626898508722
+        },
+        {
+          "study": "21",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -0.132424585649332,
+          "se": 0.254724570917959
+        },
+        {
+          "study": "22",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -0.212023500270132,
+          "se": 0.477678995686874
+        },
+        {
+          "study": "23",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -0.230261019083074,
+          "se": 0.681347969634032
+        },
+        {
+          "study": "24",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -1.64515599503618,
+          "se": 1.55379865849227
+        },
+        {
+          "study": "26",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": 1.88335086168637,
+          "se": 1.46973924612796
+        },
+        {
+          "study": "27",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.387675566544666,
+          "se": 0.649422559600778
+        },
+        {
+          "study": "28",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": 0.685385175224456,
+          "se": 0.710756443646508
+        },
+        {
+          "study": "29",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.296311794211642,
+          "se": 0.507996362366365
+        },
+        {
+          "study": "30",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.731298946524322,
+          "se": 0.87229762646613
+        },
+        {
+          "study": "31",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.336472236621213,
+          "se": 0.604851757544168
+        },
+        {
+          "study": "32",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.13251254383542,
+          "se": 0.629216314733485
+        },
+        {
+          "study": "32",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": -0.161440180741599,
+          "se": 0.629263813442095
+        },
+        {
+          "study": "32",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -0.0289276369061794,
+          "se": 0.710023306615002
+        },
+        {
+          "study": "33",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": 1.10624591352318,
+          "se": 1.63766115684941
+        },
+        {
+          "study": "33",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": 1.0595448204772,
+          "se": 1.63777215430161
+        },
+        {
+          "study": "34",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": 0.921354033830702,
+          "se": 1.55245550708826
+        },
+        {
+          "study": "35",
+          "treat1": "LABA-ICS",
+          "treat2": "ICS",
+          "effect": 0.131216663198245,
+          "se": 0.804806476081412
+        },
+        {
+          "study": "35",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": 0.860338946216468,
+          "se": 1.07125348502778
+        },
+        {
+          "study": "35",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": 0.915335621963917,
+          "se": 1.07116522623026
+        },
+        {
+          "study": "35",
+          "treat1": "LABA",
+          "treat2": "ICS",
+          "effect": -0.729122283018223,
+          "se": 1.22767934435975
+        },
+        {
+          "study": "35",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": 0.0549966757474488,
+          "se": 1.41664323331951
+        },
+        {
+          "study": "35",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 0.784118958765672,
+          "se": 1.22760233189268
+        },
+        {
+          "study": "36",
+          "treat1": "LABA-ICS",
+          "treat2": "ICS",
+          "effect": -0.277996665361889,
+          "se": 0.103687910986831
+        },
+        {
+          "study": "36",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.0722158413023674,
+          "se": 0.107454350247633
+        },
+        {
+          "study": "36",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": -0.2097372754849,
+          "se": 0.104933619028117
+        },
+        {
+          "study": "36",
+          "treat1": "LABA",
+          "treat2": "ICS",
+          "effect": -0.205780824059521,
+          "se": 0.102258150634988
+        },
+        {
+          "study": "36",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -0.137521434182532,
+          "se": 0.103521064952081
+        },
+        {
+          "study": "36",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 0.0682593898769892,
+          "se": 0.0996060057751795
+        },
+        {
+          "study": "38",
+          "treat1": "LABA-ICS",
+          "treat2": "ICS",
+          "effect": -0.36419377635276,
+          "se": 0.915880854635108
+        },
+        {
+          "study": "38",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.369599194919668,
+          "se": 0.915888830152246
+        },
+        {
+          "study": "38",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": -1.25839678621362,
+          "se": 0.805289383003557
+        },
+        {
+          "study": "38",
+          "treat1": "LABA",
+          "treat2": "ICS",
+          "effect": 0.00540541856690798,
+          "se": 0.819800043642775
+        },
+        {
+          "study": "38",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -0.888797591293956,
+          "se": 0.694064378892772
+        },
+        {
+          "study": "38",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -0.894203009860864,
+          "se": 0.694053854349427
+        },
+        {
+          "study": "39",
+          "treat1": "LABA-ICS",
+          "treat2": "ICS",
+          "effect": -0.174321514126878,
+          "se": 0.612100314220402
+        },
+        {
+          "study": "39",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.984026615335458,
+          "se": 0.533920754967499
+        },
+        {
+          "study": "39",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": 0.00800004266707637,
+          "se": 0.638748877104334
+        },
+        {
+          "study": "39",
+          "treat1": "LABA",
+          "treat2": "ICS",
+          "effect": 0.809705101208579,
+          "se": 0.501703138060469
+        },
+        {
+          "study": "39",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": 0.992026658002534,
+          "se": 0.53389078665309
+        },
+        {
+          "study": "39",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": 0.182321556793955,
+          "se": 0.612074173737715
+        },
+        {
+          "study": "40",
+          "treat1": "LABA-ICS",
+          "treat2": "ICS",
+          "effect": 0.136744048297635,
+          "se": 0.613839155533785
+        },
+        {
+          "study": "40",
+          "treat1": "LABA-ICS",
+          "treat2": "LABA",
+          "effect": -0.035268138837458,
+          "se": 0.586013680310489
+        },
+        {
+          "study": "40",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": -0.435618146278852,
+          "se": 0.536498195377775
+        },
+        {
+          "study": "40",
+          "treat1": "LABA",
+          "treat2": "ICS",
+          "effect": 0.172012187135093,
+          "se": 0.613983891437822
+        },
+        {
+          "study": "40",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -0.400350007441394,
+          "se": 0.536663790209764
+        },
+        {
+          "study": "40",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -0.572362194576487,
+          "se": 0.56691665972848
+        },
+        {
+          "study": "41",
+          "treat1": "LABA-ICS",
+          "treat2": "Placebo",
+          "effect": -1.87029274265274,
+          "se": 1.51570406830725
+        },
+        {
+          "study": "41",
+          "treat1": "LABA",
+          "treat2": "Placebo",
+          "effect": -1.83961549040569,
+          "se": 1.5157661614529
+        },
+        {
+          "study": "41",
+          "treat1": "ICS",
+          "treat2": "Placebo",
+          "effect": -1.88825729762804,
+          "se": 1.51566858010303
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "kind": "real",
+      "dataset": "Franchini2012",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "Lieberman 1998",
+          "treat1": "Placebo",
+          "treat2": "Ropinirole",
+          "effect": 0.31,
+          "se": 0.668089650927488
+        },
+        {
+          "study": "Lieberman 1997",
+          "treat1": "Placebo",
+          "treat2": "Pramipexole",
+          "effect": 1.7,
+          "se": 0.382640604881877
+        },
+        {
+          "study": "Guttman 1997",
+          "treat1": "Placebo",
+          "treat2": "Bromocriptine",
+          "effect": 0.9,
+          "se": 0.6949880912962
+        },
+        {
+          "study": "Guttman 1997",
+          "treat1": "Placebo",
+          "treat2": "Pramipexole",
+          "effect": 2.3,
+          "se": 0.717746039568684
+        },
+        {
+          "study": "Brunt 2002, Group A",
+          "treat1": "Ropinirole",
+          "treat2": "Bromocriptine",
+          "effect": 0.35,
+          "se": 0.441941738241592
+        },
+        {
+          "study": "Brunt 2002, Group B",
+          "treat1": "Ropinirole",
+          "treat2": "Bromocriptine",
+          "effect": -0.55,
+          "se": 0.555114559269565
+        },
+        {
+          "study": "Gershanik 1994b",
+          "treat1": "Bromocriptine",
+          "treat2": "Cabergoline",
+          "effect": 0.3,
+          "se": 0.274276316206697
+        },
+        {
+          "study": "Gershanik 1994a",
+          "treat1": "Bromocriptine",
+          "treat2": "Cabergoline",
+          "effect": 0.3,
+          "se": 0.32008724460035
+        },
+        {
+          "study": "Guttman 1997",
+          "treat1": "Pramipexole",
+          "treat2": "Bromocriptine",
+          "effect": -1.4,
+          "se": 0.699066620680418
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "kind": "real",
+      "dataset": "Gurusamy2011",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "Findlay 2001",
+          "treat1": "Control/Placebo",
+          "treat2": "Aprotonin",
+          "effect": 1.22576746415336,
+          "se": 1.65239696139277
+        },
+        {
+          "study": "Garcia-Huete 1997",
+          "treat1": "Control/Placebo",
+          "treat2": "Aprotonin",
+          "effect": 1.09861228866811,
+          "se": 1.17727011016194
+        },
+        {
+          "study": "Porte 2000",
+          "treat1": "Control/Placebo",
+          "treat2": "Aprotonin",
+          "effect": 0.423483613610843,
+          "se": 0.696155179993681
+        },
+        {
+          "study": "Boylan 1996",
+          "treat1": "Control/Placebo",
+          "treat2": "Tranexamic acid",
+          "effect": 2.32238772029023,
+          "se": 1.54339652362303
+        },
+        {
+          "study": "Dalmau 2000",
+          "treat1": "Control/Placebo",
+          "treat2": "EACA",
+          "effect": 0.367724780125317,
+          "se": 0.956310574306232
+        },
+        {
+          "study": "Dalmau 2000",
+          "treat1": "Control/Placebo",
+          "treat2": "Tranexamic acid",
+          "effect": 0.367724780125317,
+          "se": 0.956310574306232
+        },
+        {
+          "study": "Dalmau 2000",
+          "treat1": "Tranexamic acid",
+          "treat2": "EACA",
+          "effect": 0,
+          "se": 0.847318545736323
+        },
+        {
+          "study": "Kaspar 1997",
+          "treat1": "Control/Placebo",
+          "treat2": "Tranexamic acid",
+          "effect": -1.16113264564944,
+          "se": 1.67086470317168
+        },
+        {
+          "study": "Baudo 1992",
+          "treat1": "Control/Placebo",
+          "treat2": "Antithrombin III",
+          "effect": 1.53797894845196,
+          "se": 1.59469106453741
+        },
+        {
+          "study": "Lodge 2005",
+          "treat1": "Control/Placebo",
+          "treat2": "rFVIIa",
+          "effect": -0.438801528375756,
+          "se": 1.16541895995709
+        },
+        {
+          "study": "Planinsic 2005",
+          "treat1": "Control/Placebo",
+          "treat2": "rFVIIa",
+          "effect": -0.422272226424546,
+          "se": 1.12805350409363
+        },
+        {
+          "study": "Dalmau 2004",
+          "treat1": "Aprotonin",
+          "treat2": "Tranexamic acid",
+          "effect": -1.41908418394288,
+          "se": 1.13260571203077
+        },
+        {
+          "study": "Ickx 2006",
+          "treat1": "Aprotonin",
+          "treat2": "Tranexamic acid",
+          "effect": -1.5694325778204,
+          "se": 1.57481173884535
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "kind": "real",
+      "dataset": "Linde2015",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "1",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.0947272593564576,
+          "se": 0.339731247862871
+        },
+        {
+          "study": "1",
+          "treat1": "TCA",
+          "treat2": "SNRI",
+          "effect": -0.570249044236791,
+          "se": 0.362066187249054
+        },
+        {
+          "study": "4",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.916290731874155,
+          "se": 0.555277708298589
+        },
+        {
+          "study": "7",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.45953232937844,
+          "se": 0.510847249459857
+        },
+        {
+          "study": "9",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.337753284408675,
+          "se": 0.233706213931254
+        },
+        {
+          "study": "11",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.198850858745165,
+          "se": 0.280879765420991
+        },
+        {
+          "study": "11",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.243346258631729,
+          "se": 0.27912033832257
+        },
+        {
+          "study": "17",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 1.08059378316543,
+          "se": 0.292269870305414
+        },
+        {
+          "study": "20",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.00858374369139144,
+          "se": 0.389420082669001
+        },
+        {
+          "study": "22",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.0425596144187959,
+          "se": 0.350103504364232
+        },
+        {
+          "study": "23",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.231221278488044,
+          "se": 0.219333878668614
+        },
+        {
+          "study": "24",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.911836381524775,
+          "se": 0.536560178728188
+        },
+        {
+          "study": "26",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.412250371109981,
+          "se": 0.197766483950365
+        },
+        {
+          "study": "29",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.89501333342687,
+          "se": 0.410149944284808
+        },
+        {
+          "study": "30",
+          "treat1": "NaSSa",
+          "treat2": "rMAO-A",
+          "effect": 0.0689928714869514,
+          "se": 0.397588435393834
+        },
+        {
+          "study": "31",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.67951905305859,
+          "se": 0.323663139405014
+        },
+        {
+          "study": "33",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.543769779485345,
+          "se": 0.224443312749475
+        },
+        {
+          "study": "34",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.230690756949593,
+          "se": 0.341233422085444
+        },
+        {
+          "study": "37",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.168539417279358,
+          "se": 0.446132061642201
+        },
+        {
+          "study": "39",
+          "treat1": "NaSSa",
+          "treat2": "Placebo",
+          "effect": 0.303186258987746,
+          "se": 0.557006651896017
+        },
+        {
+          "study": "41",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": 0.413661875312343,
+          "se": 0.218059076043623
+        },
+        {
+          "study": "46",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.169821394029723,
+          "se": 0.262262574794208
+        },
+        {
+          "study": "48",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.488424687076824,
+          "se": 0.206933591199506
+        },
+        {
+          "study": "49",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.564050003178237,
+          "se": 0.251433434446741
+        },
+        {
+          "study": "50",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.0689928714869514,
+          "se": 0.250385350227038
+        },
+        {
+          "study": "50",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.674950406048862,
+          "se": 0.253392424679098
+        },
+        {
+          "study": "52",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.710096738873718,
+          "se": 0.564168670589323
+        },
+        {
+          "study": "53",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": 0.180832353242487,
+          "se": 0.257038454901743
+        },
+        {
+          "study": "53",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.335260849434916,
+          "se": 0.253463064048285
+        },
+        {
+          "study": "55",
+          "treat1": "TCA",
+          "treat2": "Hypericum",
+          "effect": -0.369920170688753,
+          "se": 0.292877008923353
+        },
+        {
+          "study": "55",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.0826917158451134,
+          "se": 0.35961650193221
+        },
+        {
+          "study": "56",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.00413603530794447,
+          "se": 0.232878616013556
+        },
+        {
+          "study": "57",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.0555030244881806,
+          "se": 0.129999097368819
+        },
+        {
+          "study": "61",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.123481056771021,
+          "se": 0.389620009501247
+        },
+        {
+          "study": "61",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": -0.0487901641694321,
+          "se": 0.391375271542037
+        },
+        {
+          "study": "64",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.813106495638924,
+          "se": 0.263924520111336
+        },
+        {
+          "study": "65",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.94591014905531,
+          "se": 0.434248118673448
+        },
+        {
+          "study": "66",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.04796855584935,
+          "se": 0.663411968625409
+        },
+        {
+          "study": "67",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.131028262406404,
+          "se": 0.334092702289644
+        },
+        {
+          "study": "68",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.38629436111989,
+          "se": 0.715891053163818
+        },
+        {
+          "study": "70",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.178691788743376,
+          "se": 0.423004499177149
+        },
+        {
+          "study": "71",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.846481200480648,
+          "se": 0.427208383346021
+        },
+        {
+          "study": "72",
+          "treat1": "TCA",
+          "treat2": "Hypericum",
+          "effect": 0.120286165874502,
+          "se": 0.312005665822642
+        },
+        {
+          "study": "73",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.295150367059307,
+          "se": 0.380690563587464
+        },
+        {
+          "study": "74",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.477785769687791,
+          "se": 0.366388676733243
+        },
+        {
+          "study": "76",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": -0.0896121586896872,
+          "se": 0.278425113119626
+        },
+        {
+          "study": "83",
+          "treat1": "TCA",
+          "treat2": "Low-dose SARI",
+          "effect": 0.818398510823855,
+          "se": 0.3116011899136
+        },
+        {
+          "study": "83",
+          "treat1": "TCA",
+          "treat2": "NaSSa",
+          "effect": 1.34184259854906,
+          "se": 0.422159354521281
+        },
+        {
+          "study": "88",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0.946777765058682,
+          "se": 0.368015048583988
+        },
+        {
+          "study": "90",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.587786664902119,
+          "se": 0.446028921642755
+        },
+        {
+          "study": "91",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.309413088507207,
+          "se": 0.351971135577445
+        },
+        {
+          "study": "94",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.402325388103497,
+          "se": 0.322266556834621
+        },
+        {
+          "study": "95",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.359902488429599,
+          "se": 0.3473038679108
+        },
+        {
+          "study": "96",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.615536577855021,
+          "se": 0.530693798674619
+        },
+        {
+          "study": "100",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.382034856299778,
+          "se": 0.262057489586458
+        },
+        {
+          "study": "105",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.0678225963387611,
+          "se": 0.223459457950866
+        },
+        {
+          "study": "112",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": -0.344241988086757,
+          "se": 0.225376141433269
+        },
+        {
+          "study": "113",
+          "treat1": "TCA",
+          "treat2": "Low-dose SARI",
+          "effect": -0.0705301508058379,
+          "se": 0.265603062245184
+        },
+        {
+          "study": "114",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0,
+          "se": 0.730296743340221
+        },
+        {
+          "study": "116",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": 0.806475865866949,
+          "se": 0.7587583842794
+        },
+        {
+          "study": "120",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.0224312316767316,
+          "se": 0.259621274384214
+        },
+        {
+          "study": "121",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 1.03407376753054,
+          "se": 0.454096579709321
+        },
+        {
+          "study": "123",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": -0.323635089860532,
+          "se": 0.292501967950774
+        },
+        {
+          "study": "128",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.180051408259415,
+          "se": 0.400047345682831
+        },
+        {
+          "study": "132",
+          "treat1": "TCA",
+          "treat2": "SNRI",
+          "effect": 0.267137543220149,
+          "se": 0.429146490702767
+        },
+        {
+          "study": "135",
+          "treat1": "SSRI",
+          "treat2": "NRI",
+          "effect": 0.168962728300541,
+          "se": 0.168877783128248
+        },
+        {
+          "study": "1",
+          "treat1": "SNRI",
+          "treat2": "Placebo",
+          "effect": 0.664976303593249,
+          "se": 0.35884514943056
+        },
+        {
+          "study": "11",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.442197117376894,
+          "se": 0.286009800336032
+        },
+        {
+          "study": "50",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.60595753456191,
+          "se": 0.251032357863038
+        },
+        {
+          "study": "53",
+          "treat1": "NaSSa",
+          "treat2": "Placebo",
+          "effect": 0.154428496192429,
+          "se": 0.253564540339742
+        },
+        {
+          "study": "55",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.452611886533866,
+          "se": 0.369499042280789
+        },
+        {
+          "study": "61",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.0746908926015892,
+          "se": 0.386552453649953
+        },
+        {
+          "study": "83",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0.523444087725202,
+          "se": 0.390695552459943
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "kind": "real",
+      "dataset": "Linde2016",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "1",
+          "treat1": "SNRI",
+          "treat2": "Placebo",
+          "effect": 0.664976,
+          "se": 0.358845
+        },
+        {
+          "study": "1",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.094727,
+          "se": 0.339731
+        },
+        {
+          "study": "1",
+          "treat1": "TCA",
+          "treat2": "SNRI",
+          "effect": -0.570249,
+          "se": 0.362066
+        },
+        {
+          "study": "2",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.466237,
+          "se": 0.411963
+        },
+        {
+          "study": "4",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.916291,
+          "se": 0.555278
+        },
+        {
+          "study": "5",
+          "treat1": "Ind drug",
+          "treat2": "Other face-to-face",
+          "effect": 0.28388,
+          "se": 0.41189
+        },
+        {
+          "study": "6",
+          "treat1": "Self-help CBT",
+          "treat2": "UC",
+          "effect": 0.544933,
+          "se": 0.274411
+        },
+        {
+          "study": "7",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.459532,
+          "se": 0.510847
+        },
+        {
+          "study": "9",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.003889,
+          "se": 0.206279
+        },
+        {
+          "study": "11",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.442197,
+          "se": 0.28601
+        },
+        {
+          "study": "11",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.198851,
+          "se": 0.28088
+        },
+        {
+          "study": "11",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.243346,
+          "se": 0.27912
+        },
+        {
+          "study": "12",
+          "treat1": "Face-to-face interpsy",
+          "treat2": "UC",
+          "effect": -0.062723,
+          "se": 0.393422
+        },
+        {
+          "study": "16",
+          "treat1": "Face-to-face PST",
+          "treat2": "Face-to-face PST + SSRI",
+          "effect": -0.237672,
+          "se": 0.408287
+        },
+        {
+          "study": "16",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face PST",
+          "effect": 0.643137,
+          "se": 0.418367
+        },
+        {
+          "study": "16",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face PST + SSRI",
+          "effect": 0.405465,
+          "se": 0.491596
+        },
+        {
+          "study": "17",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 1.080594,
+          "se": 0.29227
+        },
+        {
+          "study": "18",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.537101,
+          "se": 0.348037
+        },
+        {
+          "study": "20",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.008584,
+          "se": 0.38942
+        },
+        {
+          "study": "22",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.04256,
+          "se": 0.350104
+        },
+        {
+          "study": "23",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.231221,
+          "se": 0.219334
+        },
+        {
+          "study": "24",
+          "treat1": "Face-to-face PST",
+          "treat2": "Placebo",
+          "effect": 1.393842,
+          "se": 0.549792
+        },
+        {
+          "study": "24",
+          "treat1": "TCA",
+          "treat2": "Face-to-face PST",
+          "effect": -0.482005,
+          "se": 0.522214
+        },
+        {
+          "study": "24",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.911836,
+          "se": 0.53656
+        },
+        {
+          "study": "26",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.41225,
+          "se": 0.197766
+        },
+        {
+          "study": "29",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.895013,
+          "se": 0.41015
+        },
+        {
+          "study": "30",
+          "treat1": "NaSSa",
+          "treat2": "rMAO-A",
+          "effect": 0.068993,
+          "se": 0.397588
+        },
+        {
+          "study": "31",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.679519,
+          "se": 0.323663
+        },
+        {
+          "study": "33",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.54377,
+          "se": 0.224443
+        },
+        {
+          "study": "34",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.230691,
+          "se": 0.341233
+        },
+        {
+          "study": "35",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.680244,
+          "se": 0.637124
+        },
+        {
+          "study": "37",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.168539,
+          "se": 0.446132
+        },
+        {
+          "study": "39",
+          "treat1": "NaSSa",
+          "treat2": "Placebo",
+          "effect": 0.303186,
+          "se": 0.557007
+        },
+        {
+          "study": "41",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": 0.413662,
+          "se": 0.218059
+        },
+        {
+          "study": "43",
+          "treat1": "Face-to-face interpsy",
+          "treat2": "UC",
+          "effect": 0.430207,
+          "se": 0.300845
+        },
+        {
+          "study": "43",
+          "treat1": "TCA",
+          "treat2": "Face-to-face interpsy",
+          "effect": 0.349274,
+          "se": 0.296051
+        },
+        {
+          "study": "43",
+          "treat1": "TCA",
+          "treat2": "UC",
+          "effect": 0.779481,
+          "se": 0.302725
+        },
+        {
+          "study": "46",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.169821,
+          "se": 0.262263
+        },
+        {
+          "study": "48",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.488425,
+          "se": 0.206934
+        },
+        {
+          "study": "49",
+          "treat1": "Face-to-face PST",
+          "treat2": "Placebo",
+          "effect": 0.310407,
+          "se": 0.253818
+        },
+        {
+          "study": "49",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face PST",
+          "effect": 0.253643,
+          "se": 0.245993
+        },
+        {
+          "study": "49",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.56405,
+          "se": 0.251433
+        },
+        {
+          "study": "50",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.605958,
+          "se": 0.251032
+        },
+        {
+          "study": "50",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.068993,
+          "se": 0.250385
+        },
+        {
+          "study": "50",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.67495,
+          "se": 0.253392
+        },
+        {
+          "study": "52",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.710097,
+          "se": 0.564169
+        },
+        {
+          "study": "53",
+          "treat1": "NaSSa",
+          "treat2": "Placebo",
+          "effect": 0.288798,
+          "se": 0.253774
+        },
+        {
+          "study": "53",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": 0.283829,
+          "se": 0.259978
+        },
+        {
+          "study": "53",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": 0.572626,
+          "se": 0.255942
+        },
+        {
+          "study": "55",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.452612,
+          "se": 0.369499
+        },
+        {
+          "study": "55",
+          "treat1": "TCA",
+          "treat2": "Hypericum",
+          "effect": -0.36992,
+          "se": 0.292877
+        },
+        {
+          "study": "55",
+          "treat1": "TCA",
+          "treat2": "Placebo",
+          "effect": 0.082692,
+          "se": 0.359617
+        },
+        {
+          "study": "56",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.004136,
+          "se": 0.232879
+        },
+        {
+          "study": "57",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.055503,
+          "se": 0.129999
+        },
+        {
+          "study": "58",
+          "treat1": "Face-to-face CBT",
+          "treat2": "Other face-to-face",
+          "effect": -0.146603,
+          "se": 0.541794
+        },
+        {
+          "study": "58",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.27828,
+          "se": 0.528476
+        },
+        {
+          "study": "58",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.424883,
+          "se": 0.534553
+        },
+        {
+          "study": "58",
+          "treat1": "TCA",
+          "treat2": "Face-to-face CBT",
+          "effect": -0.7407,
+          "se": 0.523252
+        },
+        {
+          "study": "58",
+          "treat1": "TCA",
+          "treat2": "Other face-to-face",
+          "effect": -0.887303,
+          "se": 0.529388
+        },
+        {
+          "study": "58",
+          "treat1": "TCA",
+          "treat2": "UC",
+          "effect": -0.46242,
+          "se": 0.515751
+        },
+        {
+          "study": "59",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.274437,
+          "se": 0.743392
+        },
+        {
+          "study": "61",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.074691,
+          "se": 0.386552
+        },
+        {
+          "study": "61",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.123481,
+          "se": 0.38962
+        },
+        {
+          "study": "61",
+          "treat1": "SSRI",
+          "treat2": "Placebo",
+          "effect": -0.04879,
+          "se": 0.391375
+        },
+        {
+          "study": "64",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.813106,
+          "se": 0.263925
+        },
+        {
+          "study": "65",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.94591,
+          "se": 0.434248
+        },
+        {
+          "study": "66",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.047969,
+          "se": 0.663412
+        },
+        {
+          "study": "67",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": 0.131028,
+          "se": 0.334093
+        },
+        {
+          "study": "68",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 1.386294,
+          "se": 0.715891
+        },
+        {
+          "study": "70",
+          "treat1": "SSRI",
+          "treat2": "Hypericum",
+          "effect": -0.178692,
+          "se": 0.423004
+        },
+        {
+          "study": "71",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.846481,
+          "se": 0.427208
+        },
+        {
+          "study": "72",
+          "treat1": "TCA",
+          "treat2": "Hypericum",
+          "effect": 0.120286,
+          "se": 0.312006
+        },
+        {
+          "study": "73",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.29515,
+          "se": 0.380691
+        },
+        {
+          "study": "74",
+          "treat1": "Hypericum",
+          "treat2": "Placebo",
+          "effect": 0.477786,
+          "se": 0.366389
+        },
+        {
+          "study": "76",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": -0.089612,
+          "se": 0.278425
+        },
+        {
+          "study": "78",
+          "treat1": "Remote CBT",
+          "treat2": "UC",
+          "effect": 0.92607,
+          "se": 0.256073
+        },
+        {
+          "study": "79",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.273696,
+          "se": 0.357227
+        },
+        {
+          "study": "82",
+          "treat1": "Face-to-face interpsy",
+          "treat2": "Face-to-face interpsy + SSRI",
+          "effect": -0.554079,
+          "se": 0.187087
+        },
+        {
+          "study": "82",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face interpsy",
+          "effect": 0.622047,
+          "se": 0.190474
+        },
+        {
+          "study": "82",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face interpsy + SSRI",
+          "effect": 0.067968,
+          "se": 0.1835
+        },
+        {
+          "study": "83",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0.523444,
+          "se": 0.390696
+        },
+        {
+          "study": "83",
+          "treat1": "TCA",
+          "treat2": "Low-dose SARI",
+          "effect": 0.818399,
+          "se": 0.311601
+        },
+        {
+          "study": "83",
+          "treat1": "TCA",
+          "treat2": "NaSSa",
+          "effect": 1.341843,
+          "se": 0.422159
+        },
+        {
+          "study": "84",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.70432,
+          "se": 0.342762
+        },
+        {
+          "study": "86",
+          "treat1": "No contact CBT",
+          "treat2": "UC",
+          "effect": 0.452028,
+          "se": 0.348132
+        },
+        {
+          "study": "88",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0.946778,
+          "se": 0.368015
+        },
+        {
+          "study": "90",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.587787,
+          "se": 0.446029
+        },
+        {
+          "study": "91",
+          "treat1": "TCA",
+          "treat2": "rMAO-A",
+          "effect": 0.309413,
+          "se": 0.351971
+        },
+        {
+          "study": "94",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.402325,
+          "se": 0.322267
+        },
+        {
+          "study": "95",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.359902,
+          "se": 0.347304
+        },
+        {
+          "study": "96",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.615537,
+          "se": 0.530694
+        },
+        {
+          "study": "100",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.382035,
+          "se": 0.262057
+        },
+        {
+          "study": "103",
+          "treat1": "Face-to-face CBT",
+          "treat2": "Other face-to-face",
+          "effect": -0.039296,
+          "se": 0.352975
+        },
+        {
+          "study": "104",
+          "treat1": "Face-to-face CBT",
+          "treat2": "Other face-to-face",
+          "effect": -0.065457,
+          "se": 0.351214
+        },
+        {
+          "study": "104",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.553385,
+          "se": 0.360336
+        },
+        {
+          "study": "104",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.618842,
+          "se": 0.354853
+        },
+        {
+          "study": "105",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": -0.067823,
+          "se": 0.223459
+        },
+        {
+          "study": "107",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.723919,
+          "se": 0.618527
+        },
+        {
+          "study": "110",
+          "treat1": "Remote CBT",
+          "treat2": "UC",
+          "effect": 0.468593,
+          "se": 0.204366
+        },
+        {
+          "study": "112",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": -0.344242,
+          "se": 0.225376
+        },
+        {
+          "study": "113",
+          "treat1": "TCA",
+          "treat2": "Low-dose SARI",
+          "effect": -0.07053,
+          "se": 0.265603
+        },
+        {
+          "study": "114",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 0,
+          "se": 0.730297
+        },
+        {
+          "study": "115",
+          "treat1": "Remote CBT",
+          "treat2": "UC",
+          "effect": 1.018312,
+          "se": 0.435304
+        },
+        {
+          "study": "116",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": 0.806476,
+          "se": 0.758758
+        },
+        {
+          "study": "117",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face CBT + SSRI",
+          "effect": -2.890372,
+          "se": 0.921954
+        },
+        {
+          "study": "118",
+          "treat1": "Face-to-face PST",
+          "treat2": "UC",
+          "effect": 0.039221,
+          "se": 0.339447
+        },
+        {
+          "study": "120",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.022431,
+          "se": 0.259621
+        },
+        {
+          "study": "121",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa",
+          "effect": 1.034074,
+          "se": 0.454097
+        },
+        {
+          "study": "123",
+          "treat1": "SSRI",
+          "treat2": "NaSSa",
+          "effect": -0.470336,
+          "se": 0.287808
+        },
+        {
+          "study": "124",
+          "treat1": "SSRI",
+          "treat2": "Face-to-face psychodyn",
+          "effect": 0.105361,
+          "se": 0.579751
+        },
+        {
+          "study": "125",
+          "treat1": "No contact CBT",
+          "treat2": "UC",
+          "effect": 0.352221,
+          "se": 0.844097
+        },
+        {
+          "study": "126",
+          "treat1": "Face-to-face CBT",
+          "treat2": "UC",
+          "effect": 0.311939,
+          "se": 0.387473
+        },
+        {
+          "study": "127",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.211309,
+          "se": 0.437904
+        },
+        {
+          "study": "128",
+          "treat1": "TCA",
+          "treat2": "SSRI",
+          "effect": 0.180051,
+          "se": 0.400047
+        },
+        {
+          "study": "131",
+          "treat1": "SSRI",
+          "treat2": "SNRI",
+          "effect": -0.24663,
+          "se": 0.107726
+        },
+        {
+          "study": "132",
+          "treat1": "TCA",
+          "treat2": "SNRI",
+          "effect": 0.176624,
+          "se": 0.427871
+        },
+        {
+          "study": "134",
+          "treat1": "Face-to-face CBT",
+          "treat2": "Remote CBT",
+          "effect": 0.184801,
+          "se": 0.222675
+        },
+        {
+          "study": "135",
+          "treat1": "SSRI",
+          "treat2": "NRI",
+          "effect": 0.168963,
+          "se": 0.168878
+        },
+        {
+          "study": "200",
+          "treat1": "No contact CBT",
+          "treat2": "UC",
+          "effect": 0.405632,
+          "se": 0.268499
+        },
+        {
+          "study": "201",
+          "treat1": "No contact CBT",
+          "treat2": "UC",
+          "effect": 0.426743,
+          "se": 0.310308
+        },
+        {
+          "study": "202",
+          "treat1": "Self-help CBT",
+          "treat2": "UC",
+          "effect": 0.099468,
+          "se": 0.30829
+        },
+        {
+          "study": "204",
+          "treat1": "Self-help CBT",
+          "treat2": "UC",
+          "effect": 0.702289,
+          "se": 0.286628
+        },
+        {
+          "study": "205",
+          "treat1": "Self-help CBT",
+          "treat2": "UC",
+          "effect": 0.936093,
+          "se": 0.510958
+        },
+        {
+          "study": "206",
+          "treat1": "Other face-to-face",
+          "treat2": "UC",
+          "effect": 0.349791,
+          "se": 0.239712
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "kind": "real",
+      "dataset": "Senn2013",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "DeFronzo1995",
+          "treat1": "metf",
+          "treat2": "plac",
+          "effect": -1.9,
+          "se": 0.1414
+        },
+        {
+          "study": "Lewin2007",
+          "treat1": "metf",
+          "treat2": "plac",
+          "effect": -0.82,
+          "se": 0.0992
+        },
+        {
+          "study": "Willms1999",
+          "treat1": "metf",
+          "treat2": "acar",
+          "effect": -0.2,
+          "se": 0.3579
+        },
+        {
+          "study": "Davidson2007",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -1.34,
+          "se": 0.1435
+        },
+        {
+          "study": "Wolffenbuttel1999",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -1.1,
+          "se": 0.1141
+        },
+        {
+          "study": "Kipnes2001",
+          "treat1": "piog",
+          "treat2": "plac",
+          "effect": -1.3,
+          "se": 0.1268
+        },
+        {
+          "study": "Kerenyi2004",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -0.77,
+          "se": 0.1078
+        },
+        {
+          "study": "Hanefeld2004",
+          "treat1": "piog",
+          "treat2": "metf",
+          "effect": 0.16,
+          "se": 0.0849
+        },
+        {
+          "study": "Derosa2004",
+          "treat1": "piog",
+          "treat2": "rosi",
+          "effect": 0.1,
+          "se": 0.1831
+        },
+        {
+          "study": "Baksi2004",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -1.3,
+          "se": 0.1014
+        },
+        {
+          "study": "Rosenstock2008",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -1.09,
+          "se": 0.2263
+        },
+        {
+          "study": "Zhu2003",
+          "treat1": "rosi",
+          "treat2": "plac",
+          "effect": -1.5,
+          "se": 0.1624
+        },
+        {
+          "study": "Yang2003",
+          "treat1": "rosi",
+          "treat2": "metf",
+          "effect": -0.14,
+          "se": 0.2239
+        },
+        {
+          "study": "Vongthavaravat2002",
+          "treat1": "rosi",
+          "treat2": "sulf",
+          "effect": -1.2,
+          "se": 0.1436
+        },
+        {
+          "study": "Oyama2008",
+          "treat1": "acar",
+          "treat2": "sulf",
+          "effect": -0.4,
+          "se": 0.1549
+        },
+        {
+          "study": "Costa1997",
+          "treat1": "acar",
+          "treat2": "plac",
+          "effect": -0.8,
+          "se": 0.1432
+        },
+        {
+          "study": "Hermansen2007",
+          "treat1": "sita",
+          "treat2": "plac",
+          "effect": -0.57,
+          "se": 0.1291
+        },
+        {
+          "study": "Garber2008",
+          "treat1": "vild",
+          "treat2": "plac",
+          "effect": -0.7,
+          "se": 0.1273
+        },
+        {
+          "study": "Alex1998",
+          "treat1": "metf",
+          "treat2": "sulf",
+          "effect": -0.37,
+          "se": 0.1184
+        },
+        {
+          "study": "Johnston1994",
+          "treat1": "migl",
+          "treat2": "plac",
+          "effect": -0.74,
+          "se": 0.1839
+        },
+        {
+          "study": "Johnston1998a",
+          "treat1": "migl",
+          "treat2": "plac",
+          "effect": -1.41,
+          "se": 0.2235
+        },
+        {
+          "study": "Kim2007",
+          "treat1": "rosi",
+          "treat2": "metf",
+          "effect": 0,
+          "se": 0.2339
+        },
+        {
+          "study": "Johnston1998b",
+          "treat1": "migl",
+          "treat2": "plac",
+          "effect": -0.68,
+          "se": 0.2828
+        },
+        {
+          "study": "Gonzalez-Ortiz2004",
+          "treat1": "metf",
+          "treat2": "plac",
+          "effect": -0.4,
+          "se": 0.4356
+        },
+        {
+          "study": "Stucci1996",
+          "treat1": "benf",
+          "treat2": "plac",
+          "effect": -0.23,
+          "se": 0.3467
+        },
+        {
+          "study": "Moulin2006",
+          "treat1": "benf",
+          "treat2": "plac",
+          "effect": -1.01,
+          "se": 0.1366
+        },
+        {
+          "study": "Willms1999",
+          "treat1": "metf",
+          "treat2": "plac",
+          "effect": -1.2,
+          "se": 0.3758
+        },
+        {
+          "study": "Willms1999",
+          "treat1": "acar",
+          "treat2": "plac",
+          "effect": -1,
+          "se": 0.4669
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "kind": "real",
+      "dataset": "Stowe2010",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "DA(pr/B) Int",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.6,
+          "se": 0.613499453094596
+        },
+        {
+          "study": "DA(B) Germany",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -3.7,
+          "se": 1.02771591405407
+        },
+        {
+          "study": "DA(C)Spain",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -0.86,
+          "se": 1.46084654192274
+        },
+        {
+          "study": "DA(C) UK",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.3,
+          "se": 0.786137268901275
+        },
+        {
+          "study": "DA(C) USA",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.31,
+          "se": 0.597370275227561
+        },
+        {
+          "study": "DA(pe) N America",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.6,
+          "se": 0.495089202118663
+        },
+        {
+          "study": "DA(Pr) Aus/ger",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -2.7,
+          "se": 0.805007827800582
+        },
+        {
+          "study": "DA(Pr) CLEOPATRA",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.9,
+          "se": 0.538557796341303
+        },
+        {
+          "study": "DA(Pr) Denmark",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -0.3,
+          "se": 1.07334475613255
+        },
+        {
+          "study": "DA(Pr) Europe",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.82,
+          "se": 0.303786417964108
+        },
+        {
+          "study": "DA(Pr) US/CANADA",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.7,
+          "se": 0.382138462948981
+        },
+        {
+          "study": "DA(Pr) EASE-PD",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -1.8,
+          "se": 0.45266289298381
+        },
+        {
+          "study": "DA(Pr) France/Eng",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": 0.48,
+          "se": 0.795902550294455
+        },
+        {
+          "study": "DA(Pr) UK/Israel",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -0.58,
+          "se": 0.700286892353221
+        },
+        {
+          "study": "DA(Pr) USA",
+          "treat1": "Dopamine Agonist",
+          "treat2": "Placebo",
+          "effect": -0.31,
+          "se": 0.679587863760258
+        },
+        {
+          "study": "COMTI(E) Colemen",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.7,
+          "se": 0.452400075839203
+        },
+        {
+          "study": "COMTI(E) ComQol",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.1,
+          "se": 0.249827526712827
+        },
+        {
+          "study": "COMTI(E) INT-OZ",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.32,
+          "se": 0.490362971844168
+        },
+        {
+          "study": "LARGO",
+          "treat1": "COMTI",
+          "treat2": "MAOBI",
+          "effect": -0.02,
+          "se": 0.211670921221639
+        },
+        {
+          "study": "LARGO",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.8,
+          "se": 0.211679609033874
+        },
+        {
+          "study": "COMTI(E) Nomecomt",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -1.2,
+          "se": 0.356002370916958
+        },
+        {
+          "study": "COMTI(E) Sth Korea",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.5,
+          "se": 0.345431249146677
+        },
+        {
+          "study": "COMTI(E) UK/Irish",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -0.8,
+          "se": 0.446142889958889
+        },
+        {
+          "study": "COMTI(T) China",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -2.05,
+          "se": 1.04355162785557
+        },
+        {
+          "study": "COMTI(T) Europe",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -1.36,
+          "se": 0.497834390595678
+        },
+        {
+          "study": "COMTI(T) TFSG1",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -1.57,
+          "se": 0.388894801542354
+        },
+        {
+          "study": "COMTI(T) TFSG3",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -1.7,
+          "se": 0.424463216002436
+        },
+        {
+          "study": "COMTI(T) TIPS I",
+          "treat1": "COMTI",
+          "treat2": "Placebo",
+          "effect": -1.67,
+          "se": 0.657778287496104
+        },
+        {
+          "study": "MAOBI(R) PRESTO",
+          "treat1": "MAOBI",
+          "treat2": "Placebo",
+          "effect": -0.94,
+          "se": 0.2850517230705
+        },
+        {
+          "study": "MAOBI(ZS) USA",
+          "treat1": "MAOBI",
+          "treat2": "Placebo",
+          "effect": -1.6,
+          "se": 0.444525441021185
+        },
+        {
+          "study": "LARGO",
+          "treat1": "Placebo",
+          "treat2": "MAOBI",
+          "effect": 0.78,
+          "se": 0.211670921221639
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "kind": "real",
+      "dataset": "Woods2010",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "Boyd 1997",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.00881062968215492,
+          "se": 1.41732520745006
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Placebo",
+          "effect": -0.603821880439918,
+          "se": 0.631177236849451
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "Fluticasone",
+          "treat2": "Salmeterol",
+          "effect": 0.284975710854038,
+          "se": 0.767297897257843
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "Fluticasone",
+          "treat2": "SFC",
+          "effect": 0.654574905773706,
+          "se": 0.869201755328846
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -0.888797591293956,
+          "se": 0.694064378892772
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "Salmeterol",
+          "treat2": "SFC",
+          "effect": 0.369599194919668,
+          "se": 0.915888830152246
+        },
+        {
+          "study": "Calverly 2003",
+          "treat1": "SFC",
+          "treat2": "Placebo",
+          "effect": -1.25839678621362,
+          "se": 0.805289383003557
+        },
+        {
+          "study": "Celli 2003",
+          "treat1": "Salmeterol",
+          "treat2": "Placebo",
+          "effect": -1.41751820157142,
+          "se": 1.22700434455123
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "kind": "real",
+      "dataset": "dietaryfat",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "2 DART",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.0220221210762465,
+          "se": 0.133635947750345
+        },
+        {
+          "study": "10 London Corn /Olive",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": -1.6636325628221,
+          "se": 1.09544511501033
+        },
+        {
+          "study": "10 London Corn /Olive",
+          "treat1": "1",
+          "treat2": "3",
+          "effect": -1.23608327929671,
+          "se": 1.15470053837925
+        },
+        {
+          "study": "11 London Low Fat",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.131228870919565,
+          "se": 0.302765035409749
+        },
+        {
+          "study": "14 Minnesota Coronary",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": -0.0586354084354429,
+          "se": 0.0880325518400736
+        },
+        {
+          "study": "15 MRC Soya",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.150905803380069,
+          "se": 0.260715074804689
+        },
+        {
+          "study": "18 Oslo Diet-Heart",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.314422332254672,
+          "se": 0.190310138242682
+        },
+        {
+          "study": "22 STARS",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 1.13441029454389,
+          "se": 1.15470053837925
+        },
+        {
+          "study": "23 Sydney Diet-Heart",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": -0.405236875766651,
+          "se": 0.247700043107205
+        },
+        {
+          "study": "26 Veterans Administration",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.0451933445816597,
+          "se": 0.106756001943244
+        },
+        {
+          "study": "27 Veterans Diet & Skin CA",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 0.677017798630062,
+          "se": 1.22474487139159
+        },
+        {
+          "study": "10 London Corn /Olive",
+          "treat1": "2",
+          "treat2": "3",
+          "effect": 0.42754928352539,
+          "se": 0.730296743340221
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "kind": "real",
+      "dataset": "parkinson",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "1",
+          "treat1": "1",
+          "treat2": "3",
+          "effect": 0.31,
+          "se": 0.668089650927488
+        },
+        {
+          "study": "2",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 1.7,
+          "se": 0.382640604881877
+        },
+        {
+          "study": "3",
+          "treat1": "1",
+          "treat2": "2",
+          "effect": 2.3,
+          "se": 0.717746039568684
+        },
+        {
+          "study": "3",
+          "treat1": "1",
+          "treat2": "4",
+          "effect": 0.9,
+          "se": 0.6949880912962
+        },
+        {
+          "study": "4",
+          "treat1": "3",
+          "treat2": "4",
+          "effect": 0.35,
+          "se": 0.441941738241592
+        },
+        {
+          "study": "5",
+          "treat1": "3",
+          "treat2": "4",
+          "effect": -0.55,
+          "se": 0.555114559269565
+        },
+        {
+          "study": "6",
+          "treat1": "4",
+          "treat2": "5",
+          "effect": 0.3,
+          "se": 0.274276316206697
+        },
+        {
+          "study": "7",
+          "treat1": "4",
+          "treat2": "5",
+          "effect": 0.3,
+          "se": 0.32008724460035
+        },
+        {
+          "study": "3",
+          "treat1": "2",
+          "treat2": "4",
+          "effect": -1.4,
+          "se": 0.699066620680418
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "kind": "real",
+      "dataset": "smokingcessation",
+      "expect": "value",
+      "rows": [
+        {
+          "study": "1",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -1.05129302699633,
+          "se": 0.413243231419396
+        },
+        {
+          "study": "1",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": -0.128527574939361,
+          "se": 0.475980250532909
+        },
+        {
+          "study": "2",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": -0.00124455523220472,
+          "se": 0.450406957665775
+        },
+        {
+          "study": "2",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": -0.225333286200901,
+          "se": 0.383939345790021
+        },
+        {
+          "study": "3",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -2.20228928620676,
+          "se": 0.143043865170366
+        },
+        {
+          "study": "4",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.87035363668713,
+          "se": 0.791093254011701
+        },
+        {
+          "study": "5",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.415648521886279,
+          "se": 0.155732897872958
+        },
+        {
+          "study": "6",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -2.77968374609038,
+          "se": 1.46984024977533
+        },
+        {
+          "study": "7",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -2.70539327492945,
+          "se": 0.625160818777302
+        },
+        {
+          "study": "8",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -2.42518741508638,
+          "se": 1.04225122951142
+        },
+        {
+          "study": "9",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.443616874072541,
+          "se": 0.521976908539188
+        },
+        {
+          "study": "10",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": 0.0159649357312724,
+          "se": 0.169915045874876
+        },
+        {
+          "study": "11",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.393504543648524,
+          "se": 0.326575446159963
+        },
+        {
+          "study": "12",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.390412268317413,
+          "se": 0.168017707955201
+        },
+        {
+          "study": "13",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.106335649816033,
+          "se": 0.595599682337342
+        },
+        {
+          "study": "14",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.583398287042234,
+          "se": 0.298346728281924
+        },
+        {
+          "study": "15",
+          "treat1": "A",
+          "treat2": "D",
+          "effect": -3.5225168299416,
+          "se": 1.49699704990983
+        },
+        {
+          "study": "16",
+          "treat1": "A",
+          "treat2": "B",
+          "effect": -0.679594214155242,
+          "se": 0.44111579647405
+        },
+        {
+          "study": "17",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.539679845514607,
+          "se": 0.140119917217707
+        },
+        {
+          "study": "18",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.125505081750294,
+          "se": 0.31999242189397
+        },
+        {
+          "study": "19",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": 0.239970161562556,
+          "se": 0.173656434118018
+        },
+        {
+          "study": "20",
+          "treat1": "A",
+          "treat2": "C",
+          "effect": -0.0389560069154973,
+          "se": 0.187384204203303
+        },
+        {
+          "study": "21",
+          "treat1": "B",
+          "treat2": "C",
+          "effect": 0.151684587332065,
+          "se": 0.428975285602477
+        },
+        {
+          "study": "22",
+          "treat1": "B",
+          "treat2": "D",
+          "effect": -1.04348630604959,
+          "se": 0.448979522015191
+        },
+        {
+          "study": "23",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.680724660561388,
+          "se": 0.409239357652526
+        },
+        {
+          "study": "24",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.405465108108164,
+          "se": 0.713906041260888
+        },
+        {
+          "study": "1",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": 0.922765452056965,
+          "se": 0.399797160340808
+        },
+        {
+          "study": "2",
+          "treat1": "C",
+          "treat2": "D",
+          "effect": -0.224088730968697,
+          "se": 0.372299503991839
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+"defect","description","failing_checks","configurations","max_scaled_error"
+"D1","AT: local Student-t CDF stopped at 3e-7 with a 6-term log-gamma (slope p-value)",29,29,1.16842051589572e-08
+"D2","TN: P-scores used the Abramowitz-Stegun 7.1.26 normal CDF",497,30,8.44167877822599e-08
+"D3","TN: multi-arm study fitted as independent contrasts (neither refused nor modelled)",1,1,NA
+"D4","TN: variance inflation sei/sqrt(w + 1e-12) instead of sei/sqrt(w)",44,1,2.45111772878559e-07
+"D5","MTE: 1.96 instead of qnorm(0.975) in CIs and PIs",162,5,4.50896991990642e-05
+"D6","MTE: r2_meta not truncated at 0",5,5,0.285834188520354
+"D7","MTE: Mahalanobis covariance always ridged (1e-8 x mean variance)",9,3,0.00388386878509441
+"D8","MTE: duplicate study labels stop fit_transport_engine() (forest-plot factor levels)",5,5,NA

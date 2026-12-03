@@ -1,0 +1,25 @@
+COPY COMMIT:
+043a4985a1876d23fccdfa449061b0c4f22a74b0
+archive commit: 043a4985a1876d23fccdfa449061b0c4f22a74b0 
+corpus: 24 networks ( 603 rows )
+rebuild corpus/corpus.json    : identical
+oracle: 24 networks; 2 refused by netmeta
+rebuild refs/oracle.json      : identical
+corpus: 24 networks (2 expected refusals)
+oracle self-checks: 22/23 (failing: R07)
+recapture original scope A: identical
+recapture original scope B: identical
+recapture fixed    scope A: identical
+recapture fixed    scope B: identical
+original (prereg) 248/871 checks passed  [A1 7/21; A2 111/525; A3 36/36; A4 17/63; A5 7/7; A6 4/4; B1 7/21; B2 59/191; B3 0/2; COVERAGE 0/1]
+fixed (prereg)    870/871 checks passed  [A1 21/21; A2 525/525; A3 36/36; A4 63/63; A5 7/7; A6 4/4; B1 21/21; B2 191/191; B3 2/2; COVERAGE 0/1]
+original (A3)     248/872 checks passed  [A1 7/21; A2 111/525; A3 36/36; A4 17/63; A5 7/7; A6 4/4; A7 0/1; B1 7/21; B2 59/191; B3 0/2; B4 0/1]
+fixed (A3)        872/872 checks passed  [A1 21/21; A2 525/525; A3 36/36; A4 63/63; A5 7/7; A6 4/4; A7 1/1; B1 21/21; B2 191/191; B3 2/2; B4 1/1]
+planted P1 (GII x (1+1e-8) on S01): REJECTED (1 failing checks)
+planted P2 (network removed from capture on S01): REJECTED (1 failing checks)
+planted P3 (one residual sign flipped on S01): REJECTED (1 failing checks)
+paper-value trace: 24/24 paper numbers reproduced (recorded: 24/24)
+GATE PASS
+validate exit 0
+verify_archive: 171 files listed, 0 problems
+verify exit 0

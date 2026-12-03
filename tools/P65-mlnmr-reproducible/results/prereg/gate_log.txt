@@ -1,0 +1,64 @@
+Warning message:
+package 'jsonlite' was built under R version 4.6.1 
+Warning message:
+package 'jsonlite' was built under R version 4.6.1 
+corpus networks: 22 
+Warning messages:
+1: package 'netmeta' was built under R version 4.6.1 
+2: package 'meta' was built under R version 4.6.1 
+3: package 'metabook' was built under R version 4.6.1 
+4: package 'metafor' was built under R version 4.6.1 
+5: package 'metadat' was built under R version 4.6.1 
+6: package 'numDeriv' was built under R version 4.6.1 
+7: package 'jsonlite' was built under R version 4.6.1 
+netmeta REML reference unavailable: baker2009 - Fisher scoring algorithm did not converge. See 'help(rma)' for possible remedies. 
+oracle rows: 3062 
+     
+       E1  E2  E3  E4  E5
+  T1  134   0   0 134 134
+  T2  135   0   0  75 150
+  T3    0 396   0 302   0
+  T3x   0 151   0 151   0
+  T4  370 450   0 410   0
+  T5    0   0  70   0   0
+multinma: max Rhat 1.0032, min bulk ESS 760, min tail ESS 1226, divergences 0 -> usable
+engine rows 3141 refused 1
+
+== original ==
+ tier engine pass   n
+   T1     E1  134 134
+   T2     E1   41 135
+   T4     E1  321 370
+  T6e     E1    8   8
+  T6o     E1    8   8
+   T3     E2  270 396
+  T3x     E2  117 151
+   T4     E2  337 450
+   T5     E3   27  70
+  T6e     E3    2  20
+  T6o     E3   13  20
+   T1     E4   80 134
+   T2     E4   21  75
+   T3     E4  302 302
+  T3x     E4  151 151
+   T4     E4  373 410
+   T1     E5  134 134
+   T2     E5  150 150
+TOTAL 2489/3118 (NOT N/N)
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml1', 'result': 'max_abs_diff=1.776e-15'}
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml2', 'result': 'max_abs_diff=1.110e-15'}
+{'check': 'ipd_equals_arm_summaries', 'net': 'ml3', 'result': 'max_abs_diff=1.033e-14'}
+{'check': 'binary_outcome', 'net': 'ag1', 'result': 'refused: ValidationError'}
+{'check': 'random_effects_true_changes_estimate', 'net': 'ml1', 'result': 'no; warning=True'}
+engine rows 3141 refused 1
+engine rows 3141 refused 1
+
+== planted defects ==
+             plant base_pass plant_pass    n detected
+   PD1_perturb_10x      2489       2488 3118     TRUE
+   PD2_drop_config      2489       2483 3118     TRUE
+       PD3_re_diag      2489       2383 3118     TRUE
+     PD4_bias_sign      2489       2447 3118     TRUE
+ PD5_stochastic_2x      2489       2488 3118     TRUE
+expected/paper_values.json not yet written
+VALIDATE: DISCREPANCY

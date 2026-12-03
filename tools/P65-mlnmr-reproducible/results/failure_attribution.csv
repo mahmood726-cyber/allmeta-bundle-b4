@@ -1,0 +1,6 @@
+"cause","tier","engine","rows"
+"E3 reduces IPD to arm means, within-trial information not used (L1)","T5","E3",31
+"E3 refuses a network with equal covariate means across arms","T5","E3",12
+"E3 reduces IPD to arm means, within-trial information not used (L1)","T6e","E3",19
+"E4 adaptive continuity correction, netmeta uses 0.5","T1","E4",54
+"E4 adaptive continuity correction, netmeta uses 0.5","T2","E4",17

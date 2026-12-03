@@ -1,0 +1,11 @@
+{
+  "n_real": 13,
+  "netmeta_refused": 1,
+  "app_dbt_nonrejecting": 13,
+  "netmeta_common_rejecting": 2,
+  "netmeta_common_rejecting_ids": ["Senn2013", "smokingcessation"],
+  "netmeta_random_rejecting": 0,
+  "netmeta_random_rejecting_ids": [],
+  "with_multiarm": 12,
+  "identical_data": "Franchini2012 and parkinson contain the same 9 contrasts (labels differ)"
+}

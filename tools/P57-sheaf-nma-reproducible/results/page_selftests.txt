@@ -1,0 +1,6 @@
+original
+Total: 71 | Passed: 70 | Failed: 1
+  FAIL switchToTab: export tab activates correctly
+fixed
+Total: 71 | Passed: 70 | Failed: 1
+  FAIL switchToTab: export tab activates correctly

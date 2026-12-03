@@ -1,0 +1,266 @@
+diff --git a/app/original/sheaf_nma.html b/app/fixed/sheaf_nma.html
+index 9c7adb9..5b7d96d 100644
+--- a/app/original/sheaf_nma.html
++++ b/app/fixed/sheaf_nma.html
+@@ -997,7 +997,9 @@ function parseContrastCSV(text) {
+ 
+     const eff = parseFloat(cols[colMap.effect]);
+     const se = parseFloat(cols[colMap.se]);
+-    if (!isFinite(eff) || !isFinite(se) || se <= 0) continue;
++    if (!isFinite(eff) || !isFinite(se) || se <= 0) {
++      throw new Error(`Row ${i + 1}: effect must be finite and se > 0 (got effect=${cols[colMap.effect]}, se=${cols[colMap.se]})`);
++    }
+ 
+     contrasts.push({
+       study: cols[colMap.study],
+@@ -1020,6 +1022,14 @@ function buildNetwork(contrasts) {
+   contrasts.forEach(c => { nodeSet.add(c.treat1); nodeSet.add(c.treat2); });
+   const nodes = Array.from(nodeSet).sort();
+ 
++  // Refuse multi-arm studies: their contrast rows share an arm and are correlated, which pair pooling ignores
++  const perStudy = new Map();
++  contrasts.forEach(c => perStudy.set(c.study, (perStudy.get(c.study) || 0) + 1));
++  const multi = [...perStudy].filter(([, k]) => k > 1).map(([s]) => s);
++  if (multi.length > 0) {
++    throw new Error(`Multi-arm studies are not supported (more than one row for: ${multi.slice(0, 5).join(', ')}${multi.length > 5 ? ' ...' : ''}); give each two-arm study a unique label.`);
++  }
++
+   // Group contrasts by edge (canonical: alphabetically first treatment first)
+   const edgeMap = new Map();
+   contrasts.forEach(c => {
+@@ -1125,6 +1135,9 @@ function sheafAnalysis(network) {
+     for (let i = 0; i < nRed; i++) bRed[i] = Ftd[i+1];
+ 
+     const xRed = matSolve(Lred, bRed);
++    if (!xRed) {
++      throw new Error('The network is disconnected or degenerate (reduced sheaf Laplacian is singular); analyse each connected component separately.');
++    }
+     nodeEstimates = new Float64Array(n);
+     nodeEstimates[0] = 0;
+     if (xRed) {
+diff --git a/app/original/sheafnma/comparators.py b/app/fixed/sheafnma/comparators.py
+index c4ab45e..fc5d299 100644
+--- a/app/original/sheafnma/comparators.py
++++ b/app/fixed/sheafnma/comparators.py
+@@ -113,19 +113,37 @@ def bucher_loop_closure(network: dict) -> list[dict]:
+ 
+ 
+ def design_by_treatment_chi2(network: dict) -> dict:
+-    """Higgins 2012 §3.2 global Wald χ² for design-by-treatment interaction.
++    """Common-effect design-by-treatment inconsistency test = between-designs Q of the design decomposition of Cochran's Q
++    (Krahn, Binder & Konig 2013; netmeta::decomp.design "Between designs").
+ 
+-    df = (number of designs) − (number of treatments) + 1.
+-    Test statistic: sum of squared standardized Bucher loop closures, summed
+-    over the fundamental cycle basis. This is the loop-based realisation of
+-    the DBT test (equivalent to the full Wald-χ² form for single-D stalks).
++    For two-arm studies: rows are inverse-variance pooled within design (design = the row's ``design`` label, else the
++    treatment pair), and Q_between is the weighted residual sum of squares of the network fitted to the design means.
++    df = (number of designs) - (number of treatments - 1); a loop-free network has df = 0 and no p-value (NaN).
++    Multi-arm studies are refused (see ``validate.check_no_multiarm``).
++
++    The previous version summed squared Bucher z over a cycle basis, ignoring the correlation between loops that share
++    edges, and floored df at 1; it did not equal the between-designs Q on networks with more than one loop.
+     """
+-    loops = bucher_loop_closure(network)
+-    chi2 = float(sum((r["z"]) ** 2 for r in loops))
+-    designs = {e.get("design") or tuple(sorted([e["treat1"], e["treat2"]]))
+-               for e in network["edges"]}
++    from .core import gii
++    from .validate import check_no_multiarm
++    check_no_multiarm(network)
++    designs: dict = defaultdict(list)
++    for e in network["edges"]:
++        pair = tuple(sorted([e["treat1"], e["treat2"]]))
++        label = e.get("design") or pair
++        sign = 1.0 if (e["treat1"], e["treat2"]) == pair else -1.0
++        designs[label].append((pair, sign * e["effect"], e["se"]))
++    edges = []
++    for label, rows in designs.items():
++        pairs = {r[0] for r in rows}
++        if len(pairs) != 1:
++            raise ValueError(f"design {label!r} spans more than one treatment pair; multi-arm designs are not supported")
++        w = np.array([1.0 / r[2] ** 2 for r in rows]); y = np.array([r[1] for r in rows])
++        pair = rows[0][0]
++        edges.append({"study": str(label), "treat1": pair[0], "treat2": pair[1],
++                      "effect": float((w * y).sum() / w.sum()), "se": float(w.sum() ** -0.5)})
++    chi2 = float(gii({"nodes": list(network["nodes"]), "edges": edges}))
+     n_designs = len(designs)
+-    n_treatments = len(network["nodes"])
+-    df = max(1, n_designs - n_treatments + 1)
+-    p = float(1.0 - sp_stats.chi2.cdf(chi2, df=df))
++    df = n_designs - (len(network["nodes"]) - 1)
++    p = float(sp_stats.chi2.sf(chi2, df)) if df > 0 else float("nan")
+     return {"chi2": chi2, "df": df, "p_value": p, "n_designs": n_designs}
+diff --git a/app/original/sheafnma/core.py b/app/fixed/sheafnma/core.py
+index fb389bc..40c5bd3 100644
+--- a/app/original/sheafnma/core.py
++++ b/app/fixed/sheafnma/core.py
+@@ -7,6 +7,8 @@ from __future__ import annotations
+ 
+ import numpy as np
+ 
++from .validate import check_no_multiarm
++
+ 
+ def build_coboundary(network: dict) -> np.ndarray:
+     """Coboundary map F: edges x nodes with precision-weighted signed entries.
+@@ -60,7 +62,11 @@ def _precision_weighted_data(network: dict) -> np.ndarray:
+ 
+ 
+ def edge_residuals(network: dict) -> np.ndarray:
+-    """Per-edge residuals r_e = d_e - (Fx)_e where x is the WLS node-estimate."""
++    """Per-edge residuals r_e = d_e - (Fx)_e where x is the WLS node-estimate.
++
++    Refuses multi-arm studies (correlated rows), see ``validate.check_no_multiarm``.
++    """
++    check_no_multiarm(network)
+     F = build_coboundary(network)
+     d = _precision_weighted_data(network)
+     x = _solve_node_estimates(F, d)
+diff --git a/app/original/sheafnma/validate.py b/app/fixed/sheafnma/validate.py
+index f0e420c..22e0075 100644
+--- a/app/original/sheafnma/validate.py
++++ b/app/fixed/sheafnma/validate.py
+@@ -77,6 +77,29 @@ def connected_components(network: dict) -> list[list[str]]:
+     return sorted(components, key=lambda c: c[0] if c else "")
+ 
+ 
++def check_no_multiarm(network: dict) -> None:
++    """Refuse a network in which one study contributes more than one contrast row.
++
++    Rows from one multi-arm study share an arm and are correlated; the sheaf construction treats every row as an
++    independent observation, so GII and the residuals would be silently wrong (netmeta adjusts the weights; Rucker 2012).
++    Until a covariance-aware construction exists, such networks are refused rather than analysed.
++    """
++    seen: dict = {}
++    for e in network.get("edges", []):
++        s = e.get("study")
++        if s is None:
++            continue
++        seen[s] = seen.get(s, 0) + 1
++    multi = sorted(str(s) for s, k in seen.items() if k > 1)
++    if multi:
++        shown = ", ".join(multi[:5]) + (" ..." if len(multi) > 5 else "")
++        raise NetworkValidationError(
++            f"{len(multi)} multi-arm stud{'y' if len(multi) == 1 else 'ies'} (more than one contrast row per study: {shown}); "
++            f"SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks "
++            f"are refused. Give each two-arm study a unique study label."
++        )
++
++
+ def is_connected(network: dict) -> bool:
+     """True iff every treatment sits in a single connected component."""
+     return len(connected_components(network)) <= 1
+@@ -90,6 +113,7 @@ def validate_network(network: dict, *, require_connected: bool = True) -> dict:
+          required keys with numeric, finite ``effect`` and strictly-positive,
+          finite ``se``;
+       2. no self-loops (``treat1 == treat2``);
++      2b. no multi-arm study (a study label on more than one row), see ``check_no_multiarm``;
+       3. connectivity (only when ``require_connected``): a disconnected network
+          has a singular sheaf Laplacian and no well-defined GII.
+ 
+@@ -130,6 +154,8 @@ def validate_network(network: dict, *, require_connected: bool = True) -> dict:
+                 f"standard errors must be > 0"
+             )
+ 
++    check_no_multiarm(network)
++
+     if require_connected:
+         comps = connected_components(network)
+         if len(comps) > 1:
+diff --git a/app/fixed/tests/page_engine.test.cjs b/app/fixed/tests/page_engine.test.cjs
+new file mode 100644
+index 0000000..0450607
+--- /dev/null
++++ b/app/fixed/tests/page_engine.test.cjs
+@@ -0,0 +1,23 @@
++'use strict';
++// Regression tests for the web page engine (P57 validation lane). Run: node tests/page_engine.test.cjs
++// Requirements: the page must refuse (throw) instead of returning finite numbers for (1) a disconnected network,
++// (2) a row with se <= 0 (previously dropped silently), (3) a multi-arm study (rows of one study are correlated).
++const fs = require('node:fs'); const path = require('node:path'); const vm = require('node:vm'); const assert = require('node:assert');
++const html = fs.readFileSync(path.join(__dirname, '..', 'sheaf_nma.html'), 'utf8');
++const el = () => ({ value: '', innerHTML: '', textContent: '', style: {}, classList: { add() {}, remove() {}, toggle() {}, contains() { return false; } },
++  addEventListener() {}, getContext() { return new Proxy({}, { get: () => () => ({ addColorStop() {} }), set: () => true }); } });
++const sb = { document: { getElementById: el, querySelectorAll: () => [], querySelector: () => null, addEventListener() {}, createElement: el,
++  body: el(), documentElement: el() }, console: { log() {}, warn() {}, error() {} }, Math, JSON, Float64Array, Proxy, Error, isFinite, parseFloat,
++  localStorage: { getItem: () => null, setItem() {} }, setTimeout() {}, requestAnimationFrame() {} };
++sb.window = sb; const ctx = vm.createContext(sb);
++const code = html.match(/<script>([\s\S]*?)<\/script>/)[1];
++vm.runInContext(code + '\n;globalThis.__api={parseContrastCSV,buildNetwork,sheafAnalysis};', ctx);
++const { parseContrastCSV, buildNetwork, sheafAnalysis } = sb.__api;
++const run = csv => sheafAnalysis(buildNetwork(parseContrastCSV(csv)));
++let failed = 0;
++function t(name, fn) { try { fn(); console.log('ok   ' + name); } catch (e) { failed++; console.log('FAIL ' + name + ': ' + e.message); } }
++t('disconnected network throws', () => assert.throws(() => run('study,treat1,treat2,effect,se\ns1,A,B,0.1,0.2\ns2,B,C,0.2,0.2\ns3,A,C,0.3,0.2\nt1,D,E,0.1,0.2')));
++t('se = 0 row throws (not silently dropped)', () => assert.throws(() => run('study,treat1,treat2,effect,se\ns1,A,B,0.2,0.1\ns2,B,C,0.1,0\ns3,A,C,0.35,0.12')));
++t('multi-arm study throws', () => assert.throws(() => run('study,treat1,treat2,effect,se\nm1,A,B,0.2,0.15\nm1,A,C,0.5,0.16\nm1,B,C,0.3,0.14\ns2,A,B,0.1,0.2')));
++t('two-arm triangle still analysed', () => { const r = run('study,treat1,treat2,effect,se\ns1,A,B,0.2,0.1\ns2,B,C,0.1,0.1\ns3,A,C,0.35,0.12'); assert.ok(isFinite(r.gii)); });
++console.log(failed ? `${failed} failed` : 'all passed'); process.exit(failed ? 1 : 0);
+diff --git a/app/fixed/tests/test_f1000_p57.py b/app/fixed/tests/test_f1000_p57.py
+new file mode 100644
+index 0000000..60414a0
+--- /dev/null
++++ b/app/fixed/tests/test_f1000_p57.py
+@@ -0,0 +1,60 @@
++"""Regression tests from the P57 validation lane (netmeta 3.7-0 reference values).
++
++Requirements tested (not current behaviour):
++1. A study contributing more than one contrast row (multi-arm study) has correlated rows; the engine ignores that covariance,
++   so GII/residuals would be silently wrong -> the engine must refuse such networks (validate_network AND gii).
++2. design_by_treatment_chi2 must equal the common-effect between-designs Q of the design decomposition (Krahn et al. 2013;
++   netmeta::decomp.design), with df = designs - (treatments - 1); a loop-free network has df 0 and no p-value.
++"""
++import math
++
++import pytest
++
++from sheafnma.comparators import design_by_treatment_chi2
++from sheafnma.core import edge_residuals, gii
++from sheafnma.validate import NetworkValidationError, validate_network
++
++
++def _multiarm():
++    return {"nodes": ["A", "B", "C"], "edges": [
++        {"study": "m1", "treat1": "A", "treat2": "B", "effect": 0.2, "se": 0.15},
++        {"study": "m1", "treat1": "A", "treat2": "C", "effect": 0.5, "se": 0.16},
++        {"study": "m1", "treat1": "B", "treat2": "C", "effect": 0.3, "se": 0.14},
++        {"study": "s2", "treat1": "A", "treat2": "B", "effect": 0.1, "se": 0.20},
++    ]}
++
++
++def _example():  # the CLI --example network; netmeta 3.7-0: Q between designs = 50 (df 3)
++    rows = [("S1", "A", "B", 1.0), ("S2", "B", "C", 1.0), ("S3", "C", "D", 1.0),
++            ("S4", "A", "C", 2.0), ("S5", "B", "D", 2.0), ("S6", "A", "D", 6.0)]
++    return {"nodes": ["A", "B", "C", "D"],
++            "edges": [{"study": s, "treat1": a, "treat2": b, "effect": e, "se": 0.30} for s, a, b, e in rows]}
++
++
++def test_multiarm_study_is_refused_by_validate():
++    with pytest.raises(NetworkValidationError, match="multi-arm"):
++        validate_network(_multiarm())
++
++
++def test_multiarm_study_is_refused_by_gii_and_residuals():
++    with pytest.raises(NetworkValidationError, match="multi-arm"):
++        gii(_multiarm())
++    with pytest.raises(NetworkValidationError, match="multi-arm"):
++        edge_residuals(_multiarm())
++
++
++def test_dbt_equals_between_designs_q_on_example():
++    r = design_by_treatment_chi2(_example())
++    assert abs(r["chi2"] - 50.0) <= 1e-9 * 50.0
++    assert r["df"] == 3
++
++
++def test_dbt_loop_free_network_has_df_zero_and_no_p():
++    star = {"nodes": ["A", "B", "C"], "edges": [
++        {"study": "s1", "treat1": "A", "treat2": "B", "effect": 0.1, "se": 0.2},
++        {"study": "s2", "treat1": "A", "treat2": "B", "effect": 0.3, "se": 0.2},
++        {"study": "s3", "treat1": "A", "treat2": "C", "effect": 0.2, "se": 0.2}]}
++    r = design_by_treatment_chi2(star)
++    assert r["df"] == 0
++    assert abs(r["chi2"]) < 1e-12
++    assert math.isnan(r["p_value"])

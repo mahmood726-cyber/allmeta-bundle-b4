@@ -1,0 +1,14 @@
+dataset,summary_measure,contrasts,treatments,configurations
+Baker2009,OR,74,8,4
+Dogliotti2014,OR,27,8,4
+Franchini2012,MD,9,5,4
+Gurusamy2011,OR,13,6,4
+Linde2015,OR,73,9,4
+Linde2016,OR,124,22,4
+Senn2013,MD,28,10,4
+Stowe2010,MD,31,4,4
+Woods2010,OR,8,4,4
+dietaryfat,IRR,12,3,4
+parkinson,MD,9,5,4
+smokingcessation,OR,28,4,4
+Dong2013,OR,,,0 (refused by netmeta)

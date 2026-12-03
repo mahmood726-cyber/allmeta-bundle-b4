@@ -1,0 +1,89 @@
+diff --git a/src/bias_nma_adv/model.py b/src/bias_nma_adv/model.py
+index 3c2da02..9b57bd6 100644
+--- a/src/bias_nma_adv/model.py
++++ b/src/bias_nma_adv/model.py
+@@ -1105,7 +1105,12 @@ class AdvancedBiasAdjustedNMAPooler:
+             n_contrasts = len(block.y)
+             x_block = np.zeros((n_contrasts, len(param_names)), dtype=float)
+ 
++            # Design shift is oriented by treatment, never by arm label: the lowest-sorted
++            # treatment in the study carries no shift, every other arm carries it.
++            control_treatment = min(set(block.trt_plus) | set(block.trt_minus))
++
+             for row_idx, (trt_plus, trt_minus) in enumerate(zip(block.trt_plus, block.trt_minus)):
++                bias_sign = float(trt_plus != control_treatment) - float(trt_minus != control_treatment)
+                 # A. Treatment Main Effects
+                 if trt_plus != reference_treatment:
+                     x_block[row_idx, param_to_idx[f"trt_{trt_plus}"]] += 1.0
+@@ -1117,11 +1122,11 @@ class AdvancedBiasAdjustedNMAPooler:
+                     if study_specific_bias:
+                         bias_name = f"bias_study_{block.study_id}"
+                         if bias_name in param_to_idx:
+-                            x_block[row_idx, param_to_idx[bias_name]] += 1.0
++                            x_block[row_idx, param_to_idx[bias_name]] += bias_sign
+                     else:
+                         bias_name = f"bias_{block.design}"
+                         if bias_name in param_to_idx:
+-                            x_block[row_idx, param_to_idx[bias_name]] += 1.0
++                            x_block[row_idx, param_to_idx[bias_name]] += bias_sign
+ 
+                 # C. Covariate Interactions
+                 for cov in cov_names:
+@@ -1141,7 +1146,7 @@ class AdvancedBiasAdjustedNMAPooler:
+                     if not study_specific_bias and block.design != reference_design:
+                         bias_cov_name = f"bias_{block.design}_x_{cov}"
+                         if bias_cov_name in param_to_idx:
+-                            x_block[row_idx, param_to_idx[bias_cov_name]] += cov_val
++                            x_block[row_idx, param_to_idx[bias_cov_name]] += bias_sign * cov_val
+ 
+             x_parts.append(x_block)
+ 
+diff --git a/tests/test_p65_bias_nma_adv.py b/tests/test_p65_bias_nma_adv.py
+new file mode 100644
+index 0000000..e4ed549
+--- /dev/null
++++ b/tests/test_p65_bias_nma_adv.py
+@@ -0,0 +1,43 @@
++"""P65 regression: the design shift must not depend on arm labels."""
++from __future__ import annotations
++
++import pytest
++
++from bias_nma_adv.data import EvidenceDataset
++from bias_nma_adv.model import AdvancedBiasAdjustedNMAPooler
++
++STUDIES = [
++    ("S1", "rct", [("a1", "A", 1.0), ("a2", "B", 1.6), ("a3", "C", 2.3)]),
++    ("S2", "rct", [("a1", "A", 1.1), ("a2", "B", 1.3)]),
++    ("S3", "rct", [("a1", "A", 0.9), ("a2", "C", 1.2)]),
++    ("S4", "rct", [("a1", "B", 1.5), ("a2", "C", 2.4)]),
++    ("S5", "nrs", [("a1", "A", 1.0), ("a2", "B", 2.0)]),
++    ("S6", "nrs", [("a1", "A", 0.8), ("a2", "C", 1.9)]),
++    ("S7", "rct", [("a1", "A", 1.2), ("a2", "B", 1.5), ("a3", "C", 2.5)]),
++]
++
++
++def build(reverse: bool) -> EvidenceDataset:
++    d = EvidenceDataset()
++    for sid, design, rows in STUDIES:
++        d.add_study(sid, design)
++        k = len(rows)
++        for i, (arm, trt, mean) in enumerate(rows):
++            arm_id = f"a{k - i}" if reverse else arm
++            d.add_arm(sid, arm_id, trt, 100)
++            d.add_outcome_ad(sid, arm_id, "o", "continuous", mean, 0.1)
++    return d
++
++
++def fit(reverse: bool):
++    return AdvancedBiasAdjustedNMAPooler(hksj=False, down_weight=False, random_effects=False, exact_binomial=False).fit(
++        build(reverse), "o", "A", reference_design="rct", bias_prior_sd=1.0
++    )
++
++
++def test_design_shift_does_not_depend_on_arm_labels() -> None:
++    a, b = fit(False), fit(True)
++    assert a.design_biases["nrs"] > 0.0
++    assert b.design_biases["nrs"] == pytest.approx(a.design_biases["nrs"], abs=1e-9)
++    for t in ("B", "C"):
++        assert b.treatment_effects[t] == pytest.approx(a.treatment_effects[t], abs=1e-9)

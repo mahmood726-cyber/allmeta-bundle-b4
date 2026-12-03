@@ -1,0 +1,7 @@
+src/
+arch/
+fresh_*/
+_tmp/
+codex_in/
+*.Rhistory
+_tmp*

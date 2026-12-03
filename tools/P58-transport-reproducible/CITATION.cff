@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite it as below."
+title: "transport-reproducible: validation archive for meta-analytic transport (standardisation, Bayesian transport, entropy-balanced NMA)"
+type: software
+version: "<RELEASE>"
+doi: "<RELEASE_DOI>"
+date-released: "<RELEASE_DATE>"
+authors:
+  - name: "<AUTHORS>"
+license: MIT

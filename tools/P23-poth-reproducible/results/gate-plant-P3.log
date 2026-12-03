@@ -1,0 +1,4 @@
+$ node analysis/harness.js --app app/fixed --ref reference/reference.json --out results/results-plant-P3.json --plant P3
+  FAIL Baker2009|common|desirable | NMA-engine P-score Budesonide | app 0.5027563982003196 ref 0.5027563931727692 
+FAIL 1534/1535 checks; 67/67 configurations+probes; max normalised difference 5.03e-9 [planted P3]
+exit status 1

@@ -1,0 +1,7 @@
+{
+ "input": "68.4, ISDN\n62.7, Nitroglycerin\n66.2, nitroprusside\n36.3, rhBNP\n4O.4, Urapidil\n26, placebo",
+ "page_text": {
+  "original": "0.520 Moderate certainty — interpret the ranking with care; neighbouring treatments may be interchangeable. 0 — no hierarchy median 0.67 1 — certain Treatment SUCRA ISDN 0.684 nitroprusside 0.662 Nitroglycerin 0.627 rhBNP 0.363 placebo 0.260 Urapidil 0.040 n = 6 treatments · values read as percentages (÷100) · mean SUCRA = 0.439 (SUCRAs should centre on 0.5 — check inputs)",
+  "fixed": "Not computed: line 5 must hold one value between 0 and 1 (or 0 and 100 as a percentage), optionally followed by a comma and the treatment name."
+ }
+}

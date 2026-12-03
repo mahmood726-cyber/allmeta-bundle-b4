@@ -1,0 +1,387 @@
+{
+ "engine": "sheaf_nma.html inline script",
+ "networks": {
+  "S01": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 0,
+   "df": 0,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 1.1102230246251565e-16
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 4.440892098500626e-16
+    }
+   ]
+  },
+  "S02": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 3,
+   "n_rows_parsed": 3,
+   "ok": true,
+   "gii": 13.053605230145074,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 2.557155823190807
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -2.033427472970963
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 1.5426380127020547
+    }
+   ]
+  },
+  "S03": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": true,
+   "gii": 1.8780753125690126,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -0.6713696631862196
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.913776840640546
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -0.7696427570186164
+    }
+   ]
+  },
+  "S04": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 1.2879757309382207,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 0.7909545061628505
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.05479898199478672
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": -0.6160439047882562
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 0.5770588086649979
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": 0.22661090943849366
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 1.5720864378292017
+    }
+   ]
+  },
+  "S05": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 20,
+   "n_rows_parsed": 20,
+   "ok": true,
+   "gii": 3.6337693067315002,
+   "df": 6,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -1.935288915685699
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -1.2320967609485223
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": -0.3065858350163748
+    },
+    {
+     "treat1": "A",
+     "treat2": "E",
+     "resid": 2.9574909212771363
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 0.30317767794342565
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": -1.1421235897488489
+    },
+    {
+     "treat1": "B",
+     "treat2": "E",
+     "resid": -1.0048402979331912
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 0.2650665119927294
+    },
+    {
+     "treat1": "C",
+     "treat2": "E",
+     "resid": -1.7413901789971247
+    },
+    {
+     "treat1": "D",
+     "treat2": "E",
+     "resid": -1.4797620642866203
+    }
+   ]
+  },
+  "S06": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 15,
+   "n_rows_parsed": 15,
+   "ok": true,
+   "gii": 1.4071736804101809,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -0.5017683056092375
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -0.6964534735384946
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": -0.36940692844538026
+    },
+    {
+     "treat1": "D",
+     "treat2": "E",
+     "resid": 1.3576702817697937
+    },
+    {
+     "treat1": "E",
+     "treat2": "F",
+     "resid": 0.5643805777376096
+    },
+    {
+     "treat1": "A",
+     "treat2": "F",
+     "resid": -0.6387320967440219
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 0.8089060872948259
+    },
+    {
+     "treat1": "B",
+     "treat2": "E",
+     "resid": 0.3523335197328583
+    }
+   ]
+  },
+  "S07": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 11,
+   "n_rows_parsed": 11,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: m1, m2); give each two-arm study a unique label."
+  },
+  "S08": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 13,
+   "n_rows_parsed": 13,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: m1); give each two-arm study a unique label."
+  },
+  "S09": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 16.666666666666654,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -2.5000000000000013
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": -2.4999999999999987
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -2.500000000000001
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": -2.4999999999999973
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 4.9999999999999964
+    }
+   ]
+  },
+  "S10": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 5,
+   "n_rows_parsed": 5,
+   "ok": false,
+   "error": "The network is disconnected or degenerate (reduced sheaf Laplacian is singular); analyse each connected component separately."
+  },
+  "S11": {
+   "study_labels_relabelled": 0,
+   "ok": false,
+   "error": "Row 3: effect must be finite and se > 0 (got effect=0.1, se=0)"
+  },
+  "R01": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 74,
+   "n_rows_parsed": 74,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: Donohue 2002, Mahler 2002, Brusasco 2003, Carverley-ERJ 2003, Carverley-L 2003 ...); give each two-arm study a unique label."
+  },
+  "R02": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 27,
+   "n_rows_parsed": 27,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: AFASAK-I 1989, SPAF-I 1991, EAFT 1993, RE-LY 2009); give each two-arm study a unique label."
+  },
+  "R03": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 70,
+   "n_rows_parsed": 70,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 13, 32, 33, 35, 36 ...); give each two-arm study a unique label."
+  },
+  "R04": {
+   "study_labels_relabelled": 2,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: Guttman 1997); give each two-arm study a unique label."
+  },
+  "R05": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 13,
+   "n_rows_parsed": 13,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: Dalmau 2000); give each two-arm study a unique label."
+  },
+  "R06": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 73,
+   "n_rows_parsed": 73,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 1, 11, 50, 53, 55 ...); give each two-arm study a unique label."
+  },
+  "R07": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 124,
+   "n_rows_parsed": 124,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 1, 11, 16, 24, 43 ...); give each two-arm study a unique label."
+  },
+  "R08": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 28,
+   "n_rows_parsed": 28,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: Willms1999); give each two-arm study a unique label."
+  },
+  "R09": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 31,
+   "n_rows_parsed": 31,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: LARGO); give each two-arm study a unique label."
+  },
+  "R10": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 8,
+   "n_rows_parsed": 8,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: Calverly 2003); give each two-arm study a unique label."
+  },
+  "R11": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 12,
+   "n_rows_parsed": 12,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 10 London Corn /Olive); give each two-arm study a unique label."
+  },
+  "R12": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 3); give each two-arm study a unique label."
+  },
+  "R13": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 28,
+   "n_rows_parsed": 28,
+   "ok": false,
+   "error": "Multi-arm studies are not supported (more than one row for: 1, 2); give each two-arm study a unique label."
+  }
+ }
+}

@@ -1,0 +1,28 @@
+Warning message:
+package 'netmeta' was built under R version 4.6.2 
+......................................Comparisons not considered in network meta-analysis:
+ studlab                 treat1     treat2 TE seTE
+      39 Fluticasone+Salmeterol    Placebo NA   NA
+      39 Fluticasone+Salmeterol Salmeterol NA   NA
+      39             Salmeterol    Placebo NA   NA
+.Comparison not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      20   VKAs Aspirin NA   NA
+.Comparisons not considered in network meta-analysis:
+          studlab          treat1                   treat2 TE seTE
+    Pugliese 2007 Control/Placebo                   rFVIIa NA   NA
+ Himmelreich 1992 Control/Placebo                Aprotonin NA   NA
+  Williamson 1999 Control/Placebo Solvent detergent plasma NA   NA
+.Comparisons not considered in network meta-analysis:
+ studlab treat1  treat2 TE seTE
+      14    TCA    SSRI NA   NA
+      18    TCA Placebo NA   NA
+      21    TCA  rMAO-A NA   NA
+      27   SSRI Placebo NA   NA
+      51    TCA  rMAO-A NA   NA
+     130    TCA   NaSSa NA   NA
+     130    TCA Placebo NA   NA
+     130  NaSSa Placebo NA   NA
+     131   SSRI    SNRI NA   NA
+...
+tool raw rows 88 control raw rows 14707 netmeta 3.7.0 

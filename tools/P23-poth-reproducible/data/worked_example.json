@@ -1,0 +1,14 @@
+{
+ "source": "Zhao Q, Liu S, Zhou Y, Zhao J. Comparison of vasodilators for heart failure: a systematic review and network meta-analysis of RCTs. BMC Cardiovasc Disord. 2026;26(1):878.",
+ "doi": "10.1186/s12872-026-06278-7",
+ "pmid": "42436429",
+ "pmcid": "PMC13640276",
+ "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), read from the Europe PMC full-text XML on 2026-10-21",
+ "table": "Table 2, Results of surface under cumulative ranking curve (SUCRA), SUCRA (%)",
+ "model_in_source": "Bayesian random-effects network meta-analysis (Stata 15.1 and R 4.0.3)",
+ "outcomes": {
+  "mortality": {"probe": "W1", "values_percent": {"ISDN": "68.4", "Nitroglycerin": "62.7", "nitroprusside": "66.2", "rhBNP": "36.3", "Urapidil": "40.4", "placebo": "26"}},
+  "cardiovascular adverse events": {"probe": "W2", "values_percent": {"Nitroglycerin": "39.6", "nitroprusside": "92.2", "rhBNP": "65.5", "Urapidil": "2.7"}},
+  "re-admission rate": {"probe": "O1", "values_percent": {"Nitroglycerin": "37.4", "nitroprusside": "95.6", "rhBNP": "52.4", "Urapidil": "10.9", "placebo": "53.8"}}
+ }
+}

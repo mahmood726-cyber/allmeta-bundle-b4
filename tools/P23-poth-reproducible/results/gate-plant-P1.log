@@ -1,0 +1,4 @@
+$ node analysis/harness.js --app app/fixed --ref reference/reference.json --out results/results-plant-P1.json --plant P1
+  FAIL Baker2009|common|desirable | page POTH (full precision) | app 0.7987808056022323 ref 0.7987807976144233 
+FAIL 1534/1535 checks; 67/67 configurations+probes; max normalised difference 7.99e-9 [planted P1]
+exit status 1

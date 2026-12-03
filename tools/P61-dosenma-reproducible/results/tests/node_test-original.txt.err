@@ -1,0 +1,9 @@
+[NMA Studio] Optional module unavailable: ./src/meta-analysis/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/imputation/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/network-meta-analysis/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/dose-response/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/publication-bias/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/bayesian-nonparametric/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/multivariate/index.js A dynamic import callback was invoked without --experimental-vm-modules
+[NMA Studio] Optional module unavailable: ./src/simulation/index.js A dynamic import callback was invoked without --experimental-vm-modules
+No WASM in Node

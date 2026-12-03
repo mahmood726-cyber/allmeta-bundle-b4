@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.13, pytest-9.0.3, pluggy-1.6.0
+rootdir: <repo>
+configfile: pyproject.toml
+collected 57 items
+
+tests\test_cli.py ......                                                 [ 10%]
+tests\test_comparators.py ......                                         [ 21%]
+tests\test_core.py ........                                              [ 35%]
+tests\test_inference.py .......                                          [ 47%]
+tests\test_io.py .....                                                   [ 56%]
+tests\test_r_bridge.py ....                                              [ 63%]
+tests\test_reproducibility.py .                                          [ 64%]
+tests\test_simulate.py ........                                          [ 78%]
+tests\test_smoke.py .                                                    [ 80%]
+tests\test_validate.py ...........                                       [100%]
+
+============================= 57 passed in 35.94s =============================

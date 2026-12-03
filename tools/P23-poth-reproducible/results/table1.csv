@@ -1,0 +1,12 @@
+quantity,checks_before,passed_before,checks_after,passed_after,max_difference_before,max_difference_after,tolerance
+"POTH from P-scores, page (full precision)",58,58,58,58,9.99e-16,9.99e-16,1e-9
+"POTH from P-scores, engine call",58,58,58,58,9.99e-16,9.99e-16,1e-9
+Number of treatments,58,58,58,58,,,0
+Displayed POTH (3 decimals),58,58,58,58,,,0
+"Displayed table rows (label, value)",426,426,426,426,,,0
+"P-scores, allmeta NMA engine",352,352,352,352,1.36e-13,1.36e-13,1e-9
+POTH from NMA-engine P-scores,48,48,48,48,1.14e-14,1.14e-14,1e-9
+SUCRA from rank-probability matrix,372,372,372,372,2.22e-16,2.22e-16,1e-9
+POTH from rank-probability matrix,97,97,97,97,7.22e-16,7.22e-16,1e-9
+Input handling (probes R1-R7),8,3,8,8,,,0
+TOTAL,1535,1530,1535,1535,,,

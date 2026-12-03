@@ -1,0 +1,19 @@
+{
+  "original": {
+    "passed": 3449,
+    "total": 12132
+  },
+  "fixed": {
+    "passed": 12132,
+    "total": 12132
+  },
+  "oracle_selfchecks": {
+    "passed": 25,
+    "total": 25
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true
+  }
+}

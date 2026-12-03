@@ -1,0 +1,1755 @@
+{
+ "engine": "sheafnma 0.2.0",
+ "networks": {
+  "R01": {
+   "dbt": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: Brusasco 2003, Carverley 2007, Carverley-ERJ 2003, Carverley-L 2003, Donohue 2002 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: Brusasco 2003, Carverley 2007, Carverley-ERJ 2003, Carverley-L 2003, Donohue 2002 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 5.855988633151059
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.42366056912807926,
+      "treat1": "Fluticasone",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 0.5877984504618445,
+      "treat1": "Placebo",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": -0.12724219546683901,
+      "treat1": "Placebo",
+      "treat2": "Tiotropium"
+     },
+     {
+      "resid": -0.3832053199050547,
+      "treat1": "Salmeterol",
+      "treat2": "Tiotropium"
+     },
+     {
+      "resid": -0.2703650156150761,
+      "treat1": "Fluticasone",
+      "treat2": "Fluticasone+Salmeterol"
+     },
+     {
+      "resid": -0.18791290347851652,
+      "treat1": "Fluticasone",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": -0.737989364292631,
+      "treat1": "Fluticasone+Salmeterol",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": 0.3584019080020657,
+      "treat1": "Fluticasone+Salmeterol",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.8166808555751496,
+      "treat1": "Formoterol",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 0.0639073782814017,
+      "treat1": "Budesonide",
+      "treat2": "Budesonide+Formoterol"
+     },
+     {
+      "resid": -0.42806311740450975,
+      "treat1": "Budesonide",
+      "treat2": "Formoterol"
+     },
+     {
+      "resid": 0.3485578241180085,
+      "treat1": "Budesonide",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.3234209962166208,
+      "treat1": "Budesonide+Formoterol",
+      "treat2": "Formoterol"
+     },
+     {
+      "resid": 0.3704181441721417,
+      "treat1": "Budesonide+Formoterol",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 1.7472785816022036,
+      "treat1": "Formoterol",
+      "treat2": "Tiotropium"
+     },
+     {
+      "resid": 0.34042938601271955,
+      "treat1": "Fluticasone+Salmeterol",
+      "treat2": "Tiotropium"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: Brusasco 2003, Carverley 2007, Carverley-ERJ 2003, Carverley-L 2003, Donohue 2002 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: Brusasco 2003, Carverley 2007, Carverley-ERJ 2003, Carverley-L 2003, Donohue 2002 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R02": {
+   "dbt": {
+    "error": "NetworkValidationError: 4 multi-arm studies (more than one contrast row per study: AFASAK-I 1989, EAFT 1993, RE-LY 2009, SPAF-I 1991); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 4 multi-arm studies (more than one contrast row per study: AFASAK-I 1989, EAFT 1993, RE-LY 2009, SPAF-I 1991); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 3.5265319988157517
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.9783513962872155,
+      "treat1": "Aspirin",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 0.5122798173145755,
+      "treat1": "Placebo/Control",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 0.38355827704560497,
+      "treat1": "Aspirin",
+      "treat2": "Placebo/Control"
+     },
+     {
+      "resid": 1.2482255592711575,
+      "treat1": "Aspirin+Clopidogtrel",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 0.6021393830946762,
+      "treat1": "Aspirin",
+      "treat2": "Aspirin+Clopidogtrel"
+     },
+     {
+      "resid": 4.440892098500626e-16,
+      "treat1": "Dabigatran 110mg",
+      "treat2": "Dabigatran 150mg"
+     },
+     {
+      "resid": -1.1102230246251565e-16,
+      "treat1": "Dabigatran 110mg",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 8.881784197001252e-16,
+      "treat1": "Dabigatran 150mg",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 4.440892098500626e-16,
+      "treat1": "Rivaroxaban",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": -0.23623887880100014,
+      "treat1": "Apixaban",
+      "treat2": "VKAs"
+     },
+     {
+      "resid": 0.42821173469672136,
+      "treat1": "Apixaban",
+      "treat2": "Aspirin"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 4 multi-arm studies (more than one contrast row per study: AFASAK-I 1989, EAFT 1993, RE-LY 2009, SPAF-I 1991); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 4 multi-arm studies (more than one contrast row per study: AFASAK-I 1989, EAFT 1993, RE-LY 2009, SPAF-I 1991); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R03": {
+   "dbt": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: 13, 32, 33, 35, 36 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: 13, 32, 33, 35, 36 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 5.54356478586457
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.0,
+      "treat1": "Placebo",
+      "treat2": "TIO-SMI"
+     },
+     {
+      "resid": -0.2068305850007912,
+      "treat1": "Placebo",
+      "treat2": "TIO-HH"
+     },
+     {
+      "resid": 1.509588636431468,
+      "treat1": "LABA",
+      "treat2": "TIO-HH"
+     },
+     {
+      "resid": -0.15738492471555587,
+      "treat1": "LABA",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -1.6884866434752188,
+      "treat1": "LABA-ICS",
+      "treat2": "TIO-HH"
+     },
+     {
+      "resid": -0.256473030589712,
+      "treat1": "ICS",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.3783083709142987,
+      "treat1": "LABA",
+      "treat2": "LABA-ICS"
+     },
+     {
+      "resid": 0.17302065378616893,
+      "treat1": "LABA-ICS",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.034317353951291985,
+      "treat1": "ICS",
+      "treat2": "LABA-ICS"
+     },
+     {
+      "resid": 0.325824212828538,
+      "treat1": "ICS",
+      "treat2": "LABA"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: 13, 32, 33, 35, 36 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 9 multi-arm studies (more than one contrast row per study: 13, 32, 33, 35, 36 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R04": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Guttman 1997); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Guttman 1997); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 0.3753714056400365
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.30543345132875976,
+      "treat1": "Placebo",
+      "treat2": "Ropinirole"
+     },
+     {
+      "resid": -0.07662805291216035,
+      "treat1": "Placebo",
+      "treat2": "Pramipexole"
+     },
+     {
+      "resid": -0.47545271879828677,
+      "treat1": "Bromocriptine",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 0.1580683759043381,
+      "treat1": "Bromocriptine",
+      "treat2": "Ropinirole"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "Bromocriptine",
+      "treat2": "Cabergoline"
+     },
+     {
+      "resid": 0.15864758013475,
+      "treat1": "Bromocriptine",
+      "treat2": "Pramipexole"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Guttman 1997); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Guttman 1997); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R05": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Dalmau 2000); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Dalmau 2000); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 1.050960772065203
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.45941730877955944,
+      "treat1": "Aprotonin",
+      "treat2": "Control/Placebo"
+     },
+     {
+      "resid": 0.49833925771532606,
+      "treat1": "Control/Placebo",
+      "treat2": "Tranexamic acid"
+     },
+     {
+      "resid": 0.12795880283726674,
+      "treat1": "Control/Placebo",
+      "treat2": "EACA"
+     },
+     {
+      "resid": 0.11337516247050816,
+      "treat1": "EACA",
+      "treat2": "Tranexamic acid"
+     },
+     {
+      "resid": 2.220446049250313e-15,
+      "treat1": "Antithrombin III",
+      "treat2": "Control/Placebo"
+     },
+     {
+      "resid": -3.3306690738754696e-16,
+      "treat1": "Control/Placebo",
+      "treat2": "rFVIIa"
+     },
+     {
+      "resid": -0.7498847311353439,
+      "treat1": "Aprotonin",
+      "treat2": "Tranexamic acid"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Dalmau 2000); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Dalmau 2000); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R06": {
+   "dbt": {
+    "error": "NetworkValidationError: 7 multi-arm studies (more than one contrast row per study: 1, 11, 50, 53, 55 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 7 multi-arm studies (more than one contrast row per study: 1, 11, 50, 53, 55 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 15.75779961446155
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.14349332744791488,
+      "treat1": "Placebo",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.6272539473117333,
+      "treat1": "SNRI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.7525300612607684,
+      "treat1": "SSRI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.4559154431044776,
+      "treat1": "Placebo",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.06620433885727012,
+      "treat1": "NaSSa",
+      "treat2": "rMAO-A"
+     },
+     {
+      "resid": 0.029875574699797625,
+      "treat1": "TCA",
+      "treat2": "rMAO-A"
+     },
+     {
+      "resid": 0.380614641658928,
+      "treat1": "NaSSa",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.4425071160050478,
+      "treat1": "SNRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.11635668936189592,
+      "treat1": "Hypericum",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 2.078416063504882,
+      "treat1": "NaSSa",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.04137822422374726,
+      "treat1": "Hypericum",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.14797410434865377,
+      "treat1": "Hypericum",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -1.475595916091867,
+      "treat1": "Low-dose SARI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -2.2333329717780765,
+      "treat1": "NaSSa",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 1.6060734908802812,
+      "treat1": "Low-dose SARI",
+      "treat2": "NaSSa"
+     },
+     {
+      "resid": -2.220446049250313e-16,
+      "treat1": "NRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.34936160254534876,
+      "treat1": "Placebo",
+      "treat2": "SNRI"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 7 multi-arm studies (more than one contrast row per study: 1, 11, 50, 53, 55 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 7 multi-arm studies (more than one contrast row per study: 1, 11, 50, 53, 55 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R07": {
+   "dbt": {
+    "error": "NetworkValidationError: 14 multi-arm studies (more than one contrast row per study: 1, 104, 11, 16, 24 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 14 multi-arm studies (more than one contrast row per study: 1, 104, 11, 16, 24 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 27.41630948935625
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.050499193459323966,
+      "treat1": "Placebo",
+      "treat2": "SNRI"
+     },
+     {
+      "resid": 0.0628622129740597,
+      "treat1": "Placebo",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.3469556599810053,
+      "treat1": "SNRI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -0.6778014911850141,
+      "treat1": "Face-to-face CBT",
+      "treat2": "UC"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "Ind drug",
+      "treat2": "Other face-to-face"
+     },
+     {
+      "resid": -4.440892098500626e-16,
+      "treat1": "Self-help CBT",
+      "treat2": "UC"
+     },
+     {
+      "resid": 0.2551655140620602,
+      "treat1": "SSRI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.48853668923143,
+      "treat1": "Placebo",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 1.2727384942961548,
+      "treat1": "Face-to-face interpsy",
+      "treat2": "UC"
+     },
+     {
+      "resid": -0.4381234020484329,
+      "treat1": "Face-to-face PST",
+      "treat2": "Face-to-face PST + SSRI"
+     },
+     {
+      "resid": -0.7015996325468117,
+      "treat1": "Face-to-face PST",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.5275203764837026,
+      "treat1": "Face-to-face PST + SSRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 0.7685444394264758,
+      "treat1": "Face-to-face PST",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 1.2997564550424472,
+      "treat1": "Face-to-face PST",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -0.1310631127332375,
+      "treat1": "NaSSa",
+      "treat2": "rMAO-A"
+     },
+     {
+      "resid": 0.059143955261310666,
+      "treat1": "TCA",
+      "treat2": "rMAO-A"
+     },
+     {
+      "resid": 0.6013035542735541,
+      "treat1": "NaSSa",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.09427116059471108,
+      "treat1": "SNRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 0.3672215162330452,
+      "treat1": "Face-to-face interpsy",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.2263768455180244,
+      "treat1": "TCA",
+      "treat2": "UC"
+     },
+     {
+      "resid": 0.005525133789211711,
+      "treat1": "Hypericum",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.006715271098579834,
+      "treat1": "Hypericum",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 2.0264305553595796,
+      "treat1": "NaSSa",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 0.0014533600919814926,
+      "treat1": "Hypericum",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -0.5316447407288475,
+      "treat1": "Face-to-face CBT",
+      "treat2": "Other face-to-face"
+     },
+     {
+      "resid": -0.7119999298082127,
+      "treat1": "Other face-to-face",
+      "treat2": "UC"
+     },
+     {
+      "resid": 1.0703339358878343,
+      "treat1": "Face-to-face CBT",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 1.4319740900286924,
+      "treat1": "Other face-to-face",
+      "treat2": "TCA"
+     },
+     {
+      "resid": 0.6090329972245172,
+      "treat1": "Remote CBT",
+      "treat2": "UC"
+     },
+     {
+      "resid": -0.4246417242427385,
+      "treat1": "Face-to-face interpsy",
+      "treat2": "Face-to-face interpsy + SSRI"
+     },
+     {
+      "resid": -0.8183411739201043,
+      "treat1": "Face-to-face interpsy",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.41650011170494167,
+      "treat1": "Face-to-face interpsy + SSRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 1.6825766621060614,
+      "treat1": "Low-dose SARI",
+      "treat2": "NaSSa"
+     },
+     {
+      "resid": -1.5458824817798675,
+      "treat1": "Low-dose SARI",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -2.306858439634238,
+      "treat1": "NaSSa",
+      "treat2": "TCA"
+     },
+     {
+      "resid": -4.440892098500626e-16,
+      "treat1": "No contact CBT",
+      "treat2": "UC"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "Face-to-face CBT + SSRI",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": -0.4895809852871597,
+      "treat1": "Face-to-face PST",
+      "treat2": "UC"
+     },
+     {
+      "resid": 5.551115123125783e-17,
+      "treat1": "Face-to-face psychodyn",
+      "treat2": "SSRI"
+     },
+     {
+      "resid": 0.904376031384122,
+      "treat1": "Face-to-face CBT",
+      "treat2": "Remote CBT"
+     },
+     {
+      "resid": -2.220446049250313e-16,
+      "treat1": "NRI",
+      "treat2": "SSRI"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 14 multi-arm studies (more than one contrast row per study: 1, 104, 11, 16, 24 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 14 multi-arm studies (more than one contrast row per study: 1, 104, 11, 16, 24 ...); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R08": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Willms1999); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Willms1999); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 22.451701701818664
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.480159047182509,
+      "treat1": "metf",
+      "treat2": "plac"
+     },
+     {
+      "resid": -0.22422885247799584,
+      "treat1": "acar",
+      "treat2": "metf"
+     },
+     {
+      "resid": -1.03062894448286,
+      "treat1": "plac",
+      "treat2": "rosi"
+     },
+     {
+      "resid": -1.8383684258614235,
+      "treat1": "piog",
+      "treat2": "plac"
+     },
+     {
+      "resid": -1.320182373475677,
+      "treat1": "metf",
+      "treat2": "piog"
+     },
+     {
+      "resid": -0.19256216346173916,
+      "treat1": "piog",
+      "treat2": "rosi"
+     },
+     {
+      "resid": -0.08832006844171275,
+      "treat1": "metf",
+      "treat2": "rosi"
+     },
+     {
+      "resid": -3.061301355812569,
+      "treat1": "rosi",
+      "treat2": "sulf"
+     },
+     {
+      "resid": -0.04645575619424802,
+      "treat1": "acar",
+      "treat2": "sulf"
+     },
+     {
+      "resid": 0.12683211402285544,
+      "treat1": "acar",
+      "treat2": "plac"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "plac",
+      "treat2": "sita"
+     },
+     {
+      "resid": 8.881784197001252e-16,
+      "treat1": "plac",
+      "treat2": "vild"
+     },
+     {
+      "resid": 2.5595904532718396,
+      "treat1": "metf",
+      "treat2": "sulf"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "migl",
+      "treat2": "plac"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "benf",
+      "treat2": "plac"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Willms1999); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Willms1999); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R09": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: LARGO); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: LARGO); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 0.19643184335054412
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 1.7763568394002505e-15,
+      "treat1": "Dopamine Agonist",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 0.16554638646779818,
+      "treat1": "COMTI",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": -0.32891483379714204,
+      "treat1": "COMTI",
+      "treat2": "MAOBI"
+     },
+     {
+      "resid": -0.2466602306538226,
+      "treat1": "MAOBI",
+      "treat2": "Placebo"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: LARGO); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: LARGO); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R10": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Calverly 2003); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Calverly 2003); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 0.0007982772636951638
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.016533475190574576,
+      "treat1": "Placebo",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": -0.011440234078500922,
+      "treat1": "Fluticasone",
+      "treat2": "Placebo"
+     },
+     {
+      "resid": 0.013584376308924062,
+      "treat1": "Fluticasone",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": 0.0003659837302266711,
+      "treat1": "Fluticasone",
+      "treat2": "SFC"
+     },
+     {
+      "resid": 0.011033161824871407,
+      "treat1": "SFC",
+      "treat2": "Salmeterol"
+     },
+     {
+      "resid": 0.00936176385089249,
+      "treat1": "Placebo",
+      "treat2": "SFC"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Calverly 2003); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Calverly 2003); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R11": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 10 London Corn /Olive); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 10 London Corn /Olive); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 1.4973529041333764
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.048212700596449415,
+      "treat1": "1",
+      "treat2": "2"
+     },
+     {
+      "resid": -1.0333815640322976,
+      "treat1": "1",
+      "treat2": "3"
+     },
+     {
+      "resid": 0.6535678868738394,
+      "treat1": "2",
+      "treat2": "3"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 10 London Corn /Olive); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 10 London Corn /Olive); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R12": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 3); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 3); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 0.37537140564003646
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.3054334513287599,
+      "treat1": "1",
+      "treat2": "3"
+     },
+     {
+      "resid": -0.07662805291216035,
+      "treat1": "1",
+      "treat2": "2"
+     },
+     {
+      "resid": 0.47545271879828654,
+      "treat1": "1",
+      "treat2": "4"
+     },
+     {
+      "resid": -0.15806837590433823,
+      "treat1": "3",
+      "treat2": "4"
+     },
+     {
+      "resid": -4.440892098500626e-16,
+      "treat1": "4",
+      "treat2": "5"
+     },
+     {
+      "resid": -0.15864758013475022,
+      "treat1": "2",
+      "treat2": "4"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 3); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: 3); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "R13": {
+   "dbt": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: 1, 2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: 1, 2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 3.5878664634854522
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.2810441779219044,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": 0.4403262354138182,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": 1.6669587533912438,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": -0.4842919642673187,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": 0.5287031776699799,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.1489167475740264,
+      "treat1": "C",
+      "treat2": "D"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: 1, 2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: 1, 2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "S01": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 1.9721522630525295e-31,
+     "df": 0,
+     "n_designs": 3,
+     "p_value": null
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 3.2212631555316684
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 1.9721522630525295e-31
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.0,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.0,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": 4.440892098500626e-16,
+      "treat1": "A",
+      "treat2": "D"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     0.45904583058789084,
+     -0.5835328354930814,
+     0.8097409413318442,
+     -1.3736328257773933,
+     -0.30835439237555895,
+     0.1799987428663825
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S02": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 13.053605230145076,
+     "df": 1,
+     "n_designs": 3,
+     "p_value": 0.00030270117070027916
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 13.053605230145076
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 13.053605230145076
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 2.557155823190807,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": -2.033427472970964,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": 1.5426380127020538,
+      "treat1": "B",
+      "treat2": "C"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     2.557155823190807,
+     -2.033427472970964,
+     1.5426380127020538
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S03": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 1.8780753125690133,
+     "df": 1,
+     "n_designs": 3,
+     "p_value": 0.17055306234440937
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 3.1946531022290925
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 1.878075312569014
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.67136966318622,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.913776840640546,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -0.7696427570186168,
+      "treat1": "B",
+      "treat2": "C"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     -1.2145059680614736,
+     0.04854556472448168,
+     -0.33710147986009664,
+     0.2863227568524165,
+     0.7380515428889591,
+     0.5765016936788903,
+     -0.41492580865492457,
+     -0.45017302901709266,
+     -0.5193843370612291
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S04": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 3.863927192814663,
+     "df": 3,
+     "n_designs": 6,
+     "p_value": 0.2765373778695406
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 3.8639271928146623
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 3.863927192814663
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.7909545061628509,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.05479898199478761,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -0.6160439047882571,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": 0.5770588086649981,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": 0.2266109094384931,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": 1.5720864378292014,
+      "treat1": "C",
+      "treat2": "D"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     0.7909545061628509,
+     0.05479898199478761,
+     -0.6160439047882571,
+     0.5770588086649977,
+     0.22661090943849266,
+     1.5720864378292014
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S05": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 21.802615840389006,
+     "df": 6,
+     "n_designs": 10,
+     "p_value": 0.0013147309912013639
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 29.528778574008804
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 21.802615840389
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -1.9352889156856994,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": -1.2320967609485223,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -0.30658583501637526,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": 2.9574909212771363,
+      "treat1": "A",
+      "treat2": "E"
+     },
+     {
+      "resid": 0.30317767794342476,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": -1.1421235897488486,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": -1.0048402979331903,
+      "treat1": "B",
+      "treat2": "E"
+     },
+     {
+      "resid": 0.26506651199272985,
+      "treat1": "C",
+      "treat2": "D"
+     },
+     {
+      "resid": -1.7413901789971242,
+      "treat1": "C",
+      "treat2": "E"
+     },
+     {
+      "resid": -1.4797620642866203,
+      "treat1": "D",
+      "treat2": "E"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     -0.3572666053541531,
+     -2.1332923903240957,
+     -0.9772284210672781,
+     -0.7719229132070109,
+     -0.09752701040204759,
+     -0.29502432622599173,
+     2.845312433699453,
+     0.9322232597237274,
+     0.4549904986996274,
+     -0.11842183579986543,
+     -0.3271638335883756,
+     -1.3560051166940952,
+     -0.47262630859306,
+     -0.9248083645825598,
+     0.33521197613394943,
+     0.0335037361747384,
+     -1.121574796576572,
+     -1.3415891359433312,
+     -2.55321036732458,
+     1.1411976049665538
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S06": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 4.2215210412305435,
+     "df": 3,
+     "n_designs": 8,
+     "p_value": 0.2385160341788579
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 9.51873163762553
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 4.2215210412305435
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.5017683056092378,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": -0.696453473538496,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": -0.36940692844537826,
+      "treat1": "C",
+      "treat2": "D"
+     },
+     {
+      "resid": 1.3576702817697932,
+      "treat1": "D",
+      "treat2": "E"
+     },
+     {
+      "resid": 0.5643805777376105,
+      "treat1": "E",
+      "treat2": "F"
+     },
+     {
+      "resid": -0.6387320967440221,
+      "treat1": "A",
+      "treat2": "F"
+     },
+     {
+      "resid": 0.8089060872948259,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": 0.35233351973285787,
+      "treat1": "B",
+      "treat2": "E"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     -0.5017683056092381,
+     -1.616891743299301,
+     1.0459589039197272,
+     0.24357421800644902,
+     -1.1076111454661295,
+     0.5911879881069999,
+     1.3576702817697937,
+     0.46415090742673204,
+     0.3660331558589167,
+     -0.8406049520860627,
+     -0.3488437925110659,
+     0.1957933358455416,
+     0.8089060872948259,
+     0.4562048289778815,
+     0.034302169711793784
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S07": {
+   "dbt": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: m1, m2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: m1, m2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 7.5508268951071065
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -0.8523180092085787,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.44039410829132425,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -2.303120671283673,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": 0.5477618568857776,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": 0.511785163415649,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": -0.874129283242832,
+      "treat1": "C",
+      "treat2": "D"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: m1, m2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 2 multi-arm studies (more than one contrast row per study: m1, m2); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "S08": {
+   "dbt": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: m1); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "gii": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: m1); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 18.868410620973776
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": 0.5955920054692242,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": 0.45531082067586315,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -2.320548227481844,
+      "treat1": "A",
+      "treat2": "D"
+     },
+     {
+      "resid": -1.3433758807276082,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": 1.2460012411749115,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": 1.0064955248990959,
+      "treat1": "C",
+      "treat2": "D"
+     },
+     {
+      "resid": -1.8482492459914894,
+      "treat1": "C",
+      "treat2": "E"
+     },
+     {
+      "resid": 2.2660962904565984,
+      "treat1": "A",
+      "treat2": "E"
+     }
+    ]
+   },
+   "residuals": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: m1); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: m1); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label.",
+    "ok": false
+   }
+  },
+  "S09": {
+   "dbt": {
+    "ok": true,
+    "value": {
+     "chi2": 49.99999999999996,
+     "df": 3,
+     "n_designs": 6,
+     "p_value": 7.989179244951642e-11
+    }
+   },
+   "gii": {
+    "ok": true,
+    "value": 50.0
+   },
+   "pooled_gii": {
+    "ok": true,
+    "value": 49.99999999999996
+   },
+   "pooled_residuals": {
+    "ok": true,
+    "value": [
+     {
+      "resid": -2.5000000000000004,
+      "treat1": "A",
+      "treat2": "B"
+     },
+     {
+      "resid": -4.440892098500626e-16,
+      "treat1": "B",
+      "treat2": "C"
+     },
+     {
+      "resid": -2.4999999999999987,
+      "treat1": "C",
+      "treat2": "D"
+     },
+     {
+      "resid": -2.500000000000001,
+      "treat1": "A",
+      "treat2": "C"
+     },
+     {
+      "resid": -2.499999999999999,
+      "treat1": "B",
+      "treat2": "D"
+     },
+     {
+      "resid": 4.9999999999999964,
+      "treat1": "A",
+      "treat2": "D"
+     }
+    ]
+   },
+   "residuals": {
+    "ok": true,
+    "value": [
+     -2.500000000000002,
+     1.3322676295501878e-15,
+     -2.500000000000002,
+     -2.500000000000001,
+     -2.500000000000001,
+     4.9999999999999964
+    ]
+   },
+   "validate": {
+    "ok": true,
+    "value": true
+   }
+  },
+  "S10": {
+   "dbt": {
+    "error": "ValueError: Network graph is disconnected or degenerate: reduced sheaf Laplacian is singular. SheafNMA v0.2 requires a connected network with no zero/negative SE values.",
+    "ok": false
+   },
+   "gii": {
+    "error": "ValueError: Network graph is disconnected or degenerate: reduced sheaf Laplacian is singular. SheafNMA v0.2 requires a connected network with no zero/negative SE values.",
+    "ok": false
+   },
+   "pooled_gii": {
+    "error": "ValueError: Network graph is disconnected or degenerate: reduced sheaf Laplacian is singular. SheafNMA v0.2 requires a connected network with no zero/negative SE values.",
+    "ok": false
+   },
+   "pooled_residuals": {
+    "error": "ValueError: Network graph is disconnected or degenerate: reduced sheaf Laplacian is singular. SheafNMA v0.2 requires a connected network with no zero/negative SE values.",
+    "ok": false
+   },
+   "residuals": {
+    "error": "ValueError: Network graph is disconnected or degenerate: reduced sheaf Laplacian is singular. SheafNMA v0.2 requires a connected network with no zero/negative SE values.",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: network is disconnected into 2 components: {A, B, C}; {D, E}. SheafNMA requires a single connected network - split it or add a bridging comparison before analysis.",
+    "ok": false
+   }
+  },
+  "S11": {
+   "dbt": {
+    "error": "ZeroDivisionError: float division by zero",
+    "ok": false
+   },
+   "gii": {
+    "error": "ZeroDivisionError: float division by zero",
+    "ok": false
+   },
+   "residuals": {
+    "error": "ZeroDivisionError: float division by zero",
+    "ok": false
+   },
+   "validate": {
+    "error": "NetworkValidationError: edge 1 has non-positive or non-finite se 0.0; standard errors must be > 0",
+    "ok": false
+   }
+  }
+ }
+}

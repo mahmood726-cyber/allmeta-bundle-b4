@@ -1,0 +1,25 @@
+"claim","paper","reproduced","matches","expected_match"
+"power threshold (draft 2.4, 3.2; methods note 2.69)","2.6912","2.6912",TRUE,TRUE
+"Type-I error mean at tau=0","0.000","0.000",TRUE,TRUE
+"Type-I error range","0.000-0.000","0.000-0.000",TRUE,TRUE
+"sensitivity tau=0.5 mean","0.981","0.981",TRUE,TRUE
+"sensitivity tau=0.5 range","0.832-1.000","0.832-1.000",TRUE,TRUE
+"specificity tau=0.5 mean","0.945","0.945",TRUE,TRUE
+"specificity tau=0.5 range","0.528-1.000","0.528-1.000",TRUE,TRUE
+"specificity tau=1.0 range","0.200-0.998","0.200-0.998",TRUE,TRUE
+"sensitivity tau=0.2 range","0.000-0.974","0.000-0.974",TRUE,TRUE
+"NMAs in corpus","13","13",TRUE,TRUE
+"DBT non-rejecting NMAs","13","13",TRUE,TRUE
+"NMAs with >=1 sheaf-flagged edge","5","5",TRUE,TRUE
+"percent of DBT-non-rejecting NMAs flagged","38.5","38.5",TRUE,TRUE
+"edges with netsplit p","436","436",TRUE,TRUE
+"Dong2013 edges without netsplit p","70","70",TRUE,TRUE
+"agreement with netsplit (%)","45.4","45.4",TRUE,TRUE
+"specificity vs netsplit (n)","186/186","186/186",TRUE,TRUE
+"specificity vs netsplit (%)","100","100",TRUE,TRUE
+"sensitivity vs netsplit (n)","12/250","12/250",TRUE,TRUE
+"sensitivity vs netsplit (%)","4.8","4.8",TRUE,TRUE
+"netsplit-flagged edges","250/436","250/436",TRUE,TRUE
+"netsplit-flagged (%)","57.3","57.3",TRUE,TRUE
+"sheaf-flagged edges","12/506","12/506",TRUE,TRUE
+"sheaf-flagged (%)","2.4","2.4",TRUE,TRUE

@@ -1,0 +1,3 @@
+netmeta 3.7.0
+S1 N vs U (two-arm grid networks): 608 comparisons, 0 fail, largest scaled difference 3.8e-14
+S2 Q.inconsistency == decomp.design between designs, netsplit orientation == TE.direct.common: 319 checks, 0 fail

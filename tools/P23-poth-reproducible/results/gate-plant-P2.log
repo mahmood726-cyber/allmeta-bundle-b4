@@ -1,0 +1,4 @@
+$ node analysis/harness.js --app app/fixed --ref reference/reference.json --out results/results-plant-P2.json --plant P2
+  FAIL configuration/probe list differs from reference: expected 67 items, saw 66
+FAIL 1516/1516 checks; 66/67 configurations+probes; max normalised difference 1.36e-13 [planted P2]
+exit status 1

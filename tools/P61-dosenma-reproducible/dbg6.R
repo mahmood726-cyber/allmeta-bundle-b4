@@ -1,0 +1,5 @@
+source("R/common.R"); source("R/compare.R")
+p1 <- data.frame(dose=c(0,0,0,0), value=c(-0.0508,-0.1228,-0.1761,-0.2402), weight=c(23.15,27.55,33.33,17.36))
+p2 <- data.frame(dose=c(10,20,30), value=c(0.36918,0.54389,0.67982), weight=c(17.0068,19.7239,11.1111))
+print(o4_min(p1,"emax",FALSE)); print(o4_min(p2,"emax",FALSE))
+d<-p2$dose; y<-p2$value; w<-p2$weight; f <- function(p) sum(w * (0 + p[1] * d / (p[2] + d) - y)^2); print(f(c(0.9319,22.19)))

@@ -1,0 +1,13 @@
+{
+  "corpus_md5": "d71a1423e2f3d114f35db4864283ce2c",
+  "base": "fixed",
+  "counts": {
+    "original": [2537, 3118],
+    "fixed": [2985, 3118],
+    "prereg_original": [2489, 3118],
+    "prereg_fixed": [2852, 3118]
+  },
+  "planted_detected": 5,
+  "planted_n": 5,
+  "multinma_usable": true
+}

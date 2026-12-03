@@ -1,0 +1,143 @@
+== netmeta 3.6-1: networks included 44 (C 32, R 12); excluded: Dong2013 [netmeta error: After removing comparisons with missing treatment effects or standard errors,
+  study '33' has a wrong number of comparisons.
+  Please check data and consider to 
+   (i) remove study from network meta-analysis or
+  (ii) use argument 'allstudies = TRUE' in pairwise().]
+denominators: A1 132, A2 1925 (split comparisons 275), A3 44, total 2101
+real networks: Senn2013 (studies 26, treatments 10, designs 15, multi-arm TRUE, split 11); smokingcessation (studies 24, treatments 4, designs 8, multi-arm TRUE, split 6); parkinson (studies 7, treatments 5, designs 5, multi-arm TRUE, split 5); Franchini2012 (studies 7, treatments 5, designs 5, multi-arm TRUE, split 5); Stowe2010 (studies 29, treatments 4, designs 4, multi-arm TRUE, split 3); Woods2010 (studies 3, treatments 4, designs 2, multi-arm TRUE, split 4); Baker2009 (studies 38, treatments 8, designs 13, multi-arm TRUE, split 16); Dogliotti2014 (studies 19, treatments 8, designs 10, multi-arm TRUE, split 7); Gurusamy2011 (studies 11, treatments 6, designs 6, multi-arm TRUE, split 5); Linde2015 (studies 59, treatments 9, designs 21, multi-arm TRUE, split 16); Linde2016 (studies 93, treatments 22, designs 40, multi-arm TRUE, split 35); dietaryfat (studies 10, treatments 3, designs 2, multi-arm TRUE, split 2)
+3.6-1 A1: n 132, pass 0, fail 0, error 132, missing 0, timeout 0
+   C networks: n 96, pass 0, fail 0, error 96, missing 0, timeout 0
+   R networks: n 36, pass 0, fail 0, error 36, missing 0, timeout 0
+3.6-1 A2: n 1925, pass 0, fail 0, error 1925, missing 0, timeout 0
+   C networks: n 1120, pass 0, fail 0, error 1120, missing 0, timeout 0
+   R networks: n 805, pass 0, fail 0, error 805, missing 0, timeout 0
+3.6-1 A3: n 44, pass 0, fail 0, error 44, missing 0, timeout 0
+   C networks: n 32, pass 0, fail 0, error 32, missing 0, timeout 0
+   R networks: n 12, pass 0, fail 0, error 12, missing 0, timeout 0
+3.6-1 all: n 2101, pass 0, fail 0, error 2101, missing 0, timeout 0
+   C networks: n 1248, pass 0, fail 0, error 1248, missing 0, timeout 0
+   R networks: n 853, pass 0, fail 0, error 853, missing 0, timeout 0
+   A1 df: error 44; largest abs difference where a value exists: none
+   A1 p_value: error 44; largest abs difference where a value exists: none
+   A1 statistic: error 44; largest abs difference where a value exists: none
+   A2 difference: error 275; largest abs difference where a value exists: none
+   A2 direct: error 275; largest abs difference where a value exists: none
+   A2 direct_se: error 275; largest abs difference where a value exists: none
+   A2 indirect: error 275; largest abs difference where a value exists: none
+   A2 indirect_se: error 275; largest abs difference where a value exists: none
+   A2 p_value: error 275; largest abs difference where a value exists: none
+   A2 z_statistic: error 275; largest abs difference where a value exists: none
+   A3 observed_statistic: error 44; largest abs difference where a value exists: none
+tool local_global_hybrid error (44 networks): undefined columns selected
+tool bootstrap_inconsistency error (44 networks): there is no package called 'plyr'
+stage1 statistic values: 
+stage1 df values: 
+stage1 p_value values: 
+stage2 rows with values: NA; stage2_empty networks: NA
+defect M1 (target A1,A3): fails in target 88, all 88, detected TRUE
+defect M2 (target A1): fails in target 88, all 88, detected TRUE
+defect M3 (target A2): fails in target 550, all 550, detected TRUE
+defect M4 (target A2): fails in target 1375, all 1375, detected TRUE
+defect M5 (target A2): fails in target 1099, all 1099, detected TRUE
+defect M6 (target A2): fails in target 1339, all 1339, detected TRUE
+positive control: 2101 of 2101 pass; largest abs difference 1.82e-14
+netmeta 3.6.1
+S1 N vs U (two-arm grid networks): 608 comparisons, 0 fail, largest scaled difference 3.8e-14
+S2 Q.inconsistency == decomp.design between designs, netsplit orientation == TE.direct.common: 319 checks, 0 fail
+== netmeta 3.7-0: networks included 44 (C 32, R 12); excluded: Dong2013 [netmeta error: After removing comparisons with missing treatment effects or standard errors,
+  study '33' has a wrong number of comparisons.
+  Please check data and consider to 
+   (i) remove study from network meta-analysis or
+  (ii) use argument 'allstudies = TRUE' in pairwise().]
+denominators: A1 132, A2 1925 (split comparisons 275), A3 44, total 2101
+real networks: Senn2013 (studies 26, treatments 10, designs 15, multi-arm TRUE, split 11); smokingcessation (studies 24, treatments 4, designs 8, multi-arm TRUE, split 6); parkinson (studies 7, treatments 5, designs 5, multi-arm TRUE, split 5); Franchini2012 (studies 7, treatments 5, designs 5, multi-arm TRUE, split 5); Stowe2010 (studies 29, treatments 4, designs 4, multi-arm TRUE, split 3); Woods2010 (studies 3, treatments 4, designs 2, multi-arm TRUE, split 4); Baker2009 (studies 38, treatments 8, designs 13, multi-arm TRUE, split 16); Dogliotti2014 (studies 19, treatments 8, designs 10, multi-arm TRUE, split 7); Gurusamy2011 (studies 11, treatments 6, designs 6, multi-arm TRUE, split 5); Linde2015 (studies 59, treatments 9, designs 21, multi-arm TRUE, split 16); Linde2016 (studies 93, treatments 22, designs 40, multi-arm TRUE, split 35); dietaryfat (studies 10, treatments 3, designs 2, multi-arm TRUE, split 2)
+3.7-0 A1: n 132, pass 0, fail 0, error 132, missing 0, timeout 0
+   C networks: n 96, pass 0, fail 0, error 96, missing 0, timeout 0
+   R networks: n 36, pass 0, fail 0, error 36, missing 0, timeout 0
+3.7-0 A2: n 1925, pass 0, fail 0, error 1925, missing 0, timeout 0
+   C networks: n 1120, pass 0, fail 0, error 1120, missing 0, timeout 0
+   R networks: n 805, pass 0, fail 0, error 805, missing 0, timeout 0
+3.7-0 A3: n 44, pass 0, fail 0, error 44, missing 0, timeout 0
+   C networks: n 32, pass 0, fail 0, error 32, missing 0, timeout 0
+   R networks: n 12, pass 0, fail 0, error 12, missing 0, timeout 0
+3.7-0 all: n 2101, pass 0, fail 0, error 2101, missing 0, timeout 0
+   C networks: n 1248, pass 0, fail 0, error 1248, missing 0, timeout 0
+   R networks: n 853, pass 0, fail 0, error 853, missing 0, timeout 0
+   A1 df: error 44; largest abs difference where a value exists: none
+   A1 p_value: error 44; largest abs difference where a value exists: none
+   A1 statistic: error 44; largest abs difference where a value exists: none
+   A2 difference: error 275; largest abs difference where a value exists: none
+   A2 direct: error 275; largest abs difference where a value exists: none
+   A2 direct_se: error 275; largest abs difference where a value exists: none
+   A2 indirect: error 275; largest abs difference where a value exists: none
+   A2 indirect_se: error 275; largest abs difference where a value exists: none
+   A2 p_value: error 275; largest abs difference where a value exists: none
+   A2 z_statistic: error 275; largest abs difference where a value exists: none
+   A3 observed_statistic: error 44; largest abs difference where a value exists: none
+tool local_global_hybrid error (44 networks): undefined columns selected
+tool bootstrap_inconsistency error (44 networks): '...' used in an incorrect context
+stage1 statistic values: 
+stage1 df values: 
+stage1 p_value values: 
+stage2 rows with values: NA; stage2_empty networks: NA
+defect M1 (target A1,A3): fails in target 88, all 88, detected TRUE
+defect M2 (target A1): fails in target 88, all 88, detected TRUE
+defect M3 (target A2): fails in target 550, all 550, detected TRUE
+defect M4 (target A2): fails in target 1375, all 1375, detected TRUE
+defect M5 (target A2): fails in target 1099, all 1099, detected TRUE
+defect M6 (target A2): fails in target 1339, all 1339, detected TRUE
+positive control: 2101 of 2101 pass; largest abs difference 1.82e-14
+netmeta 3.7.0
+S1 N vs U (two-arm grid networks): 608 comparisons, 0 fail, largest scaled difference 3.8e-14
+S2 Q.inconsistency == decomp.design between designs, netsplit orientation == TE.direct.common: 319 checks, 0 fail
+== descriptive (netmeta 3.6-1): 124 calls on 28 networks
+kl_inconsistency: ok 6, timeout 22
+   22 x: 
+   ok summaries: C_tri_none_d0_s1 [loops tested 2, flagged 2]; C_tri_none_d06_s1 [loops tested 2, flagged 2]; C_tri_one_d0_s1 [loops tested 2, flagged 2]; C_tri_one_d06_s1 [loops tested 2, flagged 2]; Stowe2010 [loops tested 2, flagged 2]; dietaryfat [loops tested 2, flagged 2]
+sid_inconsistency: error 28
+   28 x: argument of length 0
+gnn_inconsistency: error 28
+   28 x: could not find function "%>%"
+contrast_inconsistency: ok 28
+   ok summaries: C_tri_none_d0_s1 [flagged contrasts 0]; C_tri_none_d06_s1 [flagged contrasts 0]; C_tri_one_d0_s1 [flagged contrasts 0]; C_tri_one_d06_s1 [flagged contrasts 1]; C_sqd_none_d0_s1 [flagged contrasts 5]; C_sqd_none_d06_s1 [flagged contrasts 2]; C_sqd_one_d0_s1 [flagged contrasts 4]; C_sqd_one_d06_s1 [flagged contrasts 2]; C_k4_none_d0_s1 [flagged contrasts 2]; C_k4_none_d06_s1 [flagged contrasts 1]; C_k4_one_d0_s1 [flagged contrasts 3]; C_k4_one_d06_s1 [flagged contrasts 1]; C_bow_none_d0_s1 [flagged contrasts 8]; C_bow_none_d06_s1 [flagged contrasts 4]; C_bow_one_d0_s1 [flagged contrasts 6]; C_bow_one_d06_s1 [flagged contrasts 5]; Senn2013 [flagged contrasts 27]; smokingcessation [flagged contrasts 1]; parkinson [flagged contrasts 4]; Franchini2012 [flagged contrasts 4]; Stowe2010 [flagged contrasts 2]; Woods2010 [flagged contrasts 0]; Baker2009 [flagged contrasts 7]; Dogliotti2014 [flagged contrasts 15]; Gurusamy2011 [flagged contrasts 7]; Linde2015 [flagged contrasts 23]; Linde2016 [flagged contrasts 208]; dietaryfat [flagged contrasts 0]
+ensemble_nma: error 2, timeout 10
+   10 x: 
+   2 x: the condition has length > 1
+contrast model: flagged >= 1 contrast in 23 of 28 networks; constructed without added inconsistency: 6 of 8; constructed with: 7 of 8; data sets: 10 of 12
+== netmeta 3.6-1 vs 3.7-0 references: same rows TRUE; 9284 values; largest abs difference 0; largest scaled 0
+netmeta between-designs p < 0.025: 8 of 44 (C delta 0.6: 7 of 16; C delta 0: 0 of 16; real: 1 of 12); p < 0.05: 12
+== POST HOC (A5, not gated), netmeta 3.6-1
+P1: df fail 44; p_value fail 44; stage1_test_label info 44; stage2_ran info 44; statistic fail 44
+   P1 message: Design-by-Treatment (failed) (44 rows)
+   P1 message: FALSE (44 rows)
+P2: call error 44
+   P2 message: incorrect number of dimensions (44 rows)
+P3: df fail 44; p_value fail 44; statistic fail 44; test_label info 44
+   P3 message: Design-by-Treatment (failed) (44 rows)
+P4: difference fail 275; direct fail 275; direct_se fail 275; indirect fail 275; indirect_se fail 275; p_value fail 275; z_statistic fail 275
+   root cause: C_tri_none_d0_s1 
+   root cause: stage1 warning: Global inconsistency test failed: Non-numeric argument to mathematical function 
+   root cause: List of 6
+   root cause:  $ statistic  : logi NA
+   root cause:  $ df         : logi NA
+   root cause:  $ p_value    : logi NA
+   root cause:  $ alpha      : num 0.025
+   root cause:  $ significant: logi FALSE
+   root cause:  $ test       : chr "Design-by-Treatment (failed)"
+   root cause: df.inconsistency: TRUE  df.Q.inconsistency: 1 
+   root cause: rownames(netsplit): TRUE 
+   root cause: [1] "incorrect number of dimensions"
+   root cause: [1] "undefined columns selected"
+   root cause: networks with netmeta between-designs p < 0.025: 8 of 44 ; < 0.05: 12 
+   root cause: C delta 0.6: 7 of 16 ; C delta 0: 0 of 16 ; R: 1 of 12 
+   root cause: --- print() of local_global_hybrid(x) with default arguments, Senn2013 ---
+   root cause: (the package registers print.hybrid_inconsistency as an S3 method; it is called directly here because the files are sourced, not installed)
+   root cause: Local-Global Hybrid Inconsistency Detection
+   root cause: ===========================================
+   root cause: 
+   root cause: Stage 1: Global Test (Design-by-Treatment)
+   root cause:   Q = NA, df = NA, p = NA
+   root cause:   Alpha = 0.025
+   root cause:   Result: Not significant
+   root cause: 
+   root cause: Network: 26 studies, 10 treatments, 28 comparisons

@@ -1,0 +1,18 @@
+{
+  "corpus_md5": "d71a1423e2f3d114f35db4864283ce2c",
+  "corpus_md5_source": "corpus/networks.json",
+  "counts": {
+    "original": {"pass": 2537, "n": 3118, "references": "amended A2 A3", "source": "results/checks-original.csv"},
+    "fixed": {"pass": 2985, "n": 3118, "references": "amended A2 A3", "corpus_fitted": true, "source": "results/checks-fixed.csv"},
+    "prereg_original": {"pass": 2489, "n": 3118, "references": "pre-registered", "source": "results/checks-prereg-original.csv"},
+    "prereg_fixed": {"pass": 2852, "n": 3118, "references": "pre-registered", "corpus_fitted": true, "source": "results/checks-prereg-fixed.csv"}
+  },
+  "planted_detected": 5,
+  "planted_n": 5,
+  "planted_source": "results/planted.csv",
+  "failures_on_fixed": {"E3": 62, "E4_zero_cell": 71, "source": "results/failure_attribution.csv"},
+  "multinma": {"max_rhat": 1.0032, "min_bulk_ess": 760, "min_tail_ess": 1226, "divergences": 0, "source": "results/multinma.csv"},
+  "ipd_equals_arm_summaries_max_diff": {"value": 1.033e-14, "source": "results/capability.csv"},
+  "kr_se_ratio_range": {"low": 1.0076, "high": 1.6416, "source": "results/descriptive_kr_se.csv"},
+  "ml1_gamma": {"closed_form": 0.34613, "E3": -2.4259, "truth": 0.4, "source": "results/ml_deviation.csv"}
+}

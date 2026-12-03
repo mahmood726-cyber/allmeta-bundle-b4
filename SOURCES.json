@@ -1,0 +1,208 @@
+{
+  "bundle": "allmeta-bundle-b4",
+  "title": "Network meta-analysis in the browser: estimation, inconsistency, components, regression and ranking",
+  "generated": "2026-12-03",
+  "tools": [
+    {
+      "paper": "P04",
+      "title": "Network meta-analysis in the browser - a tool validated against the R package netmeta",
+      "archive": "nma-reproducible",
+      "folder": "tools/P04-nma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/nma-reproducible",
+      "pinned_ref": "tag v1.1.0 (= default branch main HEAD)",
+      "commit": "f8168ff6a5fe709bc3255b6c29f96e91b864b12e",
+      "tree": "17bf08e93eedc2914fad96a0c912ebdb8eb3eff3",
+      "file_count": 262,
+      "per_tool_doi": "10.5281/zenodo.23550322",
+      "per_tool_doi_check": "doi.org -> 200 (zenodo.org/records/23550322); Zenodo record: published, version 1.1.0, file nma-reproducible-v1.1.0.zip; latest version of concept 10.5281/zenodo.23203450; GitHub tag v1.1.0 = pinned commit. The frozen P04 text cites this DOI.",
+      "allmeta_release_cited": "allmeta v1.8.0 (10.5281/zenodo.23515177)",
+      "licence": "MIT (LICENSE); netmeta data sets are built at run time, webR files under app/r-shiny keep their own licences",
+      "verifier": {
+        "command": "python scripts/recut_integrity.py",
+        "result": "rc=0, 21s, run 3 Dec 2026 on the extracted folder (temp copy): INPUT INTEGRITY: 25/25 protected originals; 208/208 app source hashes; 67 webR package hashes/sizes verified | RELEASE MANIFEST: 261/261 files verified"
+      },
+      "status": "released per-tool archive (Zenodo)"
+    },
+    {
+      "paper": "P16",
+      "title": "Checking consistency in network meta-analysis in the browser: a node-splitting and design-by-treatment tool validated against netmeta",
+      "archive": "nma-inconsistency-reproducible",
+      "folder": "tools/P16-nma-inconsistency-reproducible",
+      "source": "https://github.com/mahmood726-cyber/nma-inconsistency-reproducible",
+      "pinned_ref": "tag v1.0.0 (= default branch main HEAD)",
+      "commit": "c50629964786c10eb28c7ad9aff7c437904c8981",
+      "tree": "dcd624cbf1d700cfbf1618070216a631485023a9",
+      "file_count": 889,
+      "per_tool_doi": "10.5281/zenodo.23574711",
+      "per_tool_doi_check": "doi.org -> 200; Zenodo record: published, version 1.0.0, file nma-inconsistency-reproducible-v1.0.0.zip; latest version of concept 10.5281/zenodo.23574710; GitHub tag v1.0.0 = pinned commit.",
+      "allmeta_release_cited": "allmeta v1.8.0 (10.5281/zenodo.23515177)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python analysis/verify_archive.py",
+        "result": "rc=0, 79s, run 3 Dec 2026 on the extracted folder (temp copy): ARCHIVE PASS: 888 pinned files; 758 identical to the validation-bundle manifest (733 via reversible CRLF-to-LF normalization); 130 archive-authored; 13 original assets match upstream 7966530; fix.patch reconstruction matches 13 historical patched files; 13/13 snapshot files match allmeta v1.8.0 (1cb3f84) blobs; 30/30 plus files match v1.8.0 blobs; plus browser tier 42/42 passed on v1.8.0 bytes; 540 configurations with exact keyed coverage; release v1.8.0, DOI 10.5281/zenodo.23515177; RELEASE_EQUIVALENCE.md present"
+      },
+      "status": "released per-tool archive (Zenodo)"
+    },
+    {
+      "paper": "P19",
+      "title": "Additive component network meta-analysis in the browser: a component-nma tool validated against netmeta",
+      "archive": "component-nma-reproducible",
+      "folder": "tools/P19-component-nma-reproducible",
+      "source": "https://github.com/mahmood726-cyber/component-nma-reproducible",
+      "pinned_ref": "tag v1.0.0 (= default branch main HEAD)",
+      "commit": "50808c84a8356be225b8744e7d763b4cafa0baf0",
+      "tree": "82559b43cafd493f4f1fac636f43c7c49dc023f5",
+      "file_count": 7364,
+      "per_tool_doi": "10.5281/zenodo.23527300",
+      "per_tool_doi_check": "doi.org -> 200; Zenodo record: published, version 1.0.0, file component-nma-reproducible-v1.0.0.zip; latest version of concept 10.5281/zenodo.23527299; GitHub tag v1.0.0 = pinned commit (P19_TRACE_2026-11-03 names the same commit 50808c8).",
+      "allmeta_release_cited": "allmeta v1.8.0 (README/.zenodo.json; tag v1.8.0)",
+      "licence": "MIT (LICENSE); bench/node_modules keep their own licences",
+      "verifier": {
+        "command": "python analysis/verify_archive.py",
+        "result": "rc=0, 402s, run 3 Dec 2026 on the extracted folder (temp copy): ARCHIVE PASS: 7363 source files; inventory, coverage, patch replay, expected counts verified"
+      },
+      "status": "released per-tool archive (Zenodo)"
+    },
+    {
+      "paper": "P23",
+      "title": "How certain is a treatment ranking? Precision of treatment hierarchy (POTH) in the browser",
+      "archive": "poth-reproducible",
+      "folder": "tools/P23-poth-reproducible",
+      "source": "https://github.com/mahmood726-cyber/poth-reproducible",
+      "pinned_ref": "default branch main HEAD (no GitHub release; Zenodo toggle not on)",
+      "commit": "c87257ce6a7dad2dc7212afaa4188bcbb7bbdab6",
+      "tree": "d5c4471af228bf1dc2c9e8beb4b8a23c4e69ef44",
+      "file_count": 57,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI: the repository has no release (checked 3 Dec 2026, gh release list empty)",
+      "allmeta_release_cited": "allmeta v1.10.0 (10.5281/zenodo.24515927)",
+      "licence": "MIT (LICENSE, archive tooling); app/ files under allmeta MIT",
+      "verifier": {
+        "command": "python analysis/verify_archive.py",
+        "result": "rc=0, 1s, run 3 Dec 2026 on the extracted folder (temp copy): ARCHIVE PASS: 56 files; 16 snapshot files match their git blobs; expected counts and planted-defect failures confirmed"
+      },
+      "status": "public archive, not released"
+    },
+    {
+      "paper": "P28",
+      "title": "Network meta-regression in the browser, validated against netmeta",
+      "archive": "nma-meta-reg-reproducible",
+      "folder": "tools/P28-nma-meta-reg-reproducible",
+      "source": "https://github.com/mahmood726-cyber/nma-meta-reg-reproducible",
+      "pinned_ref": "default branch master HEAD. Not used: branch option-allmeta-v1.10.0 (36295cae) = master + metadata citing allmeta v1.10.0, pending Mahmood decision (ARCHIVE_READINESS_2026-11-27 item 1)",
+      "commit": "bd3908f50223f825d45db41d6553e98ab2c37cd2",
+      "tree": "f29bbbe2380259212af74945db1c5d8dc8710685",
+      "file_count": 116,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI: no release (checked 3 Dec 2026)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE> placeholders on master; the option branch would cite v1.10.0)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python analysis/verify_archive.py",
+        "result": "rc=0, 2s, run 3 Dec 2026 on the extracted folder (temp copy): NOTE: app/original/source-manifest.json absent; upstream blob verification skipped. | ARCHIVE PASS"
+      },
+      "status": "public archive, not released; allmeta release placeholders unfilled"
+    },
+    {
+      "paper": "P57",
+      "title": "A reproducible check of a sheaf-Laplacian residual statistic for network meta-analysis against netmeta",
+      "archive": "sheaf-nma-reproducible",
+      "folder": "tools/P57-sheaf-nma-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p57-sheafnma\\sheaf-nma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P57_REFROZEN_2026-11-17 names 2ebce05)",
+      "commit": "2ebce05e3e7f3b169c669511d66d82c15498c8f1",
+      "tree": "33c0067c4d07150cf5ef61583d7a8fd8bcbb2cef",
+      "file_count": 174,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "not applicable (tool is repo sheaf-nma); <RELEASE> unfilled",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 3s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 172 files listed, 0 problems"
+      },
+      "status": "local archive, not public; release placeholder unfilled"
+    },
+    {
+      "paper": "P58",
+      "title": "Transporting meta-analytic effects to a target population: two web pages and the frequentist engine of an R package checked against an R reference (proposed)",
+      "archive": "transport-reproducible",
+      "folder": "tools/P58-transport-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p58-transport\\transport-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P58 fact sheet 28 Nov: HEAD cbcbf39)",
+      "commit": "cbcbf39b9ccac4747aa779ebccce07c5bd6750b8",
+      "tree": "609a9e9ff9c06d2aaf84412a80b7218e84adb27e",
+      "file_count": 84,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<ALLMETA_RELEASE>, <MTE_RELEASE> placeholders)",
+      "licence": "MIT (LICENSE)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 4s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 83 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled"
+    },
+    {
+      "paper": "P61",
+      "title": "Dose-response network meta-analysis in a web page: fixes and a check against netmeta and metafor (proposed)",
+      "archive": "dosenma-reproducible",
+      "folder": "tools/P61-dosenma-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p61-dosenma\\dosenma-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "HEAD (P61 fact sheet: HEAD 292fd5e)",
+      "commit": "292fd5e1aa7a0cb25a94f8ed0713554638891472",
+      "tree": "f3b29301017d2820ba1ebe4fe3edcb50aef12d46",
+      "file_count": 69,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "unfilled (<APP_RELEASE> placeholders; cites the nma-dose-response-app repository, not an allmeta release)",
+      "licence": "MIT (LICENSE); data licences in LICENCES.md (MBNMAdose GPL-3 data)",
+      "verifier": {
+        "command": "python -I verify_archive.py",
+        "result": "rc=0, 6s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 68 files listed, 0 problems"
+      },
+      "status": "local archive, not public; placeholders unfilled",
+      "notes": "The corrected page commit the paper cites, allmeta 5723730, is not on GitHub (gh api 422, 3 Dec 2026); its merge 0751783a is."
+    },
+    {
+      "paper": "P65",
+      "title": "Checking two Python network meta-analysis packages against netmeta, metafor and multinma: where they match, where they do not, and two corrected defects",
+      "archive": "mlnmr-reproducible",
+      "folder": "tools/P65-mlnmr-reproducible",
+      "source": "baseimage (lane machine) C:\\Users\\User\\lanes\\p65-mlnmr\\mlnmr-reproducible (local git repository, not on GitHub); copied by git bundle 27 Nov 2026, HEAD unchanged on 3 Dec",
+      "pinned_ref": "34818e3 = the commit the pack names (P65_NR27_2026-11-28). Not used: staged commit d3176d9 (stage2) which adds only a LICENSE file",
+      "commit": "34818e357daa2ec70df591600d70d1514d0760db",
+      "tree": "c6e36eeabebf21a152490fc1454a99d0ac2ebc15",
+      "file_count": 287,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "not applicable (Python packages); <RELEASE> unfilled",
+      "licence": "no LICENSE file at the pinned commit; .zenodo.json declares MIT",
+      "verifier": {
+        "command": "python -P verify_archive.py",
+        "result": "rc=0, 6s, run 3 Dec 2026 on the extracted folder (temp copy): verify_archive: 286 files listed, 0 problems"
+      },
+      "status": "local archive, not public; no LICENSE file; placeholders unfilled"
+    },
+    {
+      "paper": "P70",
+      "title": "An R package for detecting inconsistency in network meta-analysis, checked against netmeta",
+      "archive": "none yet (local P70 validation archive)",
+      "folder": "tools/P70-nmaconsistent-archive",
+      "source": "local lane git repository on pc2 (not public; clone of the P70 lane repository)",
+      "pinned_ref": "HEAD ceecc0a = the head named in P70_REFROZEN_2026-12-02",
+      "commit": "ceecc0aaba4f2400e6a557b5b9ae9919f02bfa3f",
+      "tree": "24395a4d090114d4ea66a7ef3c41bf0069230a2e",
+      "file_count": 109,
+      "per_tool_doi": null,
+      "per_tool_doi_check": "no per-tool DOI (archive not public)",
+      "allmeta_release_cited": "not applicable (R package nmaconsistent 876c095)",
+      "licence": "no LICENSE file for the archive tooling; tool/ snapshot is MIT (tool/LICENSE)",
+      "verifier": {
+        "command": "Rscript --vanilla R/validate.R",
+        "result": "NOT RUN here (full R re-run, about one hour; needs R 4.6.0 + netmeta 3.6-1). Recorded in P70_REFROZEN_2026-12-02: fresh clone of 7d33667, GATE PASS (10 [ok], 0 FAIL), 2 Dec 2026."
+      },
+      "status": "local archive, not public; no archive licence"
+    }
+  ]
+}

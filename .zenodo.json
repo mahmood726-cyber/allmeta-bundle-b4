@@ -1,0 +1,71 @@
+{
+  "upload_type": "software",
+  "title": "Network meta-analysis in the browser: estimation, inconsistency, components, regression and ranking: validation archive",
+  "description": "Validation archive for bundle B4 of the allmeta paper series (network meta-analysis in the browser). It contains, unchanged, the per-paper validation archives of papers P04, P16, P19, P23, P28, P57, P58, P61, P65 and P70, each at a pinned commit, with SOURCES.json (provenance, commits, per-tool DOIs, verifier results), MANIFEST.sha256 and verify_bundle.py. Each tools/ folder keeps its own licence.",
+  "creators": [
+    {
+      "name": "Woo, Andrew"
+    },
+    {
+      "name": "Kalu, Ann",
+      "orcid": "0009-0001-9412-0198"
+    },
+    {
+      "name": "Yusuf, Mohamed"
+    },
+    {
+      "name": "Hussain, Qudsia Fatimah"
+    },
+    {
+      "name": "Agbeshie, Gabriel Kwaku",
+      "orcid": "0009-0009-6135-7111"
+    },
+    {
+      "name": "Bandla, Amogh"
+    },
+    {
+      "name": "Ahmad, Irfan"
+    },
+    {
+      "name": "Hanbury, Nikolai"
+    },
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23550322",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23574711",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23527300",
+      "relation": "hasPart",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23515177",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24515927",
+      "relation": "references",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ]
+}

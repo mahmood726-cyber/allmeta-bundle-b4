@@ -1,0 +1,79 @@
+Package: nmaconsistent
+Title: Advanced Inconsistency Detection Methods for Network Meta-Analysis
+Version: 0.2.0
+Date: 2024-01-18
+Authors@R: c(
+    person("Mahmood", "Ahmad",
+        role = c("aut", "cre"),
+        email = "mahmood726@gmail.com",
+        comment = c(ORCID = "0000-0000-0000-0000"))
+  )
+Description: Implements six advanced methods for detecting inconsistency in
+    network meta-analysis (NMA) to address critical flaws in existing approaches
+    like the Design-by-Treatment (DBT) model. Methods include: (1) KL Divergence
+    for information-theoretic comparison of direct and indirect evidence,
+    (2) Local-Global Hybrid combining global and local testing with hierarchical
+    error control, (3) Bayesian Posterior Predictive for uncertainty quantification,
+    (4) Bootstrap resampling for non-parametric assessment, (5) Contrast-Based
+    Inconsistency Model for parsimonious estimation, and (6) Graph-Based Heuristic
+    Scoring for exploratory analysis. All methods include proper handling of
+    multi-arm studies (trials comparing >2 treatments) and corrected statistical
+    formulas. Addresses known issues: high Type I error (~0.12 vs target 0.05),
+    low statistical power (~45% vs target >80%), and poor inconsistency localization.
+    Provides comprehensive validation framework, seven vignettes, and integration
+    with netmeta package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.3.0)
+Imports:
+    netmeta,
+    dplyr,
+    tidyr,
+    purrr,
+    ggplot2,
+    patchwork,
+    boot,
+    stats,
+    utils,
+    grDevices,
+    graphics
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    covr,
+    pkgdown,
+    rstan,
+    gemtc,
+    multinma,
+    lintr,
+    spelling
+URL: https://github.com/mahmood726-cyber/nmaconsistent,
+    https://mahmood726-cyber.github.io/nmaconsistent/
+BugReports: https://github.com/mahmood726-cyber/nmaconsistent/issues
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Language: en-US
+ByteCompile: true
+Collate:
+    'utils.R'
+    'kl_divergence_inconsistency.R'
+    'local_global_hybrid.R'
+    'bayesian_ppp_inconsistency.R'
+    'bootstrap_inconsistency.R'
+    'contrast_inconsistency.R'
+    'gnn_inconsistency.R'
+    'ensemble_nma.R'
+    'sid_inconsistency.R'
+    'visualization.R'
+    'comparison.R'
+    'benchmarking.R'
+    'quick_validation.R'
+    'simulation_validation.R'
+    'real_data_validation.R'
+    'enhanced_bakeoff.R'
+    'rstudio_addins.R'

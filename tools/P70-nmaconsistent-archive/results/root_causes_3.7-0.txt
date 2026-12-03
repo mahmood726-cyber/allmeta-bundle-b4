@@ -1,0 +1,29 @@
+[1] "3.7.0"
+Warning message:
+package 'netmeta' was built under R version 4.6.2 
+C_tri_none_d0_s1 
+stage1 warning: Global inconsistency test failed: Non-numeric argument to mathematical function 
+List of 6
+ $ statistic  : logi NA
+ $ df         : logi NA
+ $ p_value    : logi NA
+ $ alpha      : num 0.025
+ $ significant: logi FALSE
+ $ test       : chr "Design-by-Treatment (failed)"
+df.inconsistency: TRUE  df.Q.inconsistency: 1 
+rownames(netsplit): TRUE 
+[1] "incorrect number of dimensions"
+[1] "undefined columns selected"
+networks with netmeta between-designs p < 0.025: 8 of 44 ; < 0.05: 12 
+C delta 0.6: 7 of 16 ; C delta 0: 0 of 16 ; R: 1 of 12 
+--- print() of local_global_hybrid(x) with default arguments, Senn2013 ---
+(the package registers print.hybrid_inconsistency as an S3 method; it is called directly here because the files are sourced, not installed)
+Local-Global Hybrid Inconsistency Detection
+===========================================
+
+Stage 1: Global Test (Design-by-Treatment)
+  Q = NA, df = NA, p = NA
+  Alpha = 0.025
+  Result: Not significant
+
+Network: 26 studies, 10 treatments, 28 comparisons

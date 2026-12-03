@@ -1,0 +1,290 @@
+"check","config","value","ref","pass"
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","bcg_ablat@q50",0.142131941472759,0.142131941472756,TRUE
+"AT: closed-form WLS slope equals metafor slope","bcg_ablat@q50",-0.0285645258944062,-0.0285645258944061,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","bcg_year@q50",0.264935954165907,0.264935954165793,TRUE
+"AT: closed-form WLS slope equals metafor slope","bcg_year@q50",0.0266586454847051,0.0266586454843256,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","raudenbush_weeks@q50",0.0250637069385264,0.0250637069385261,TRUE
+"AT: closed-form WLS slope equals metafor slope","raudenbush_weeks@q50",-0.0173874986303891,-0.0173874986303891,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","bangert_length@q50",0.0541443823236487,0.0541443823236345,TRUE
+"AT: closed-form WLS slope equals metafor slope","bangert_length@q50",0.0153741080310995,0.0153741080310995,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","konst_year@q50",0.0851533411599863,0.0851533411599878,TRUE
+"AT: closed-form WLS slope equals metafor slope","konst_year@q50",0.0051311230844604,0.00513112308435371,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","hackshaw_year@q50",0.0139002839901749,0.0139002839895506,TRUE
+"AT: closed-form WLS slope equals metafor slope","hackshaw_year@q50",-0.0063298394967255,-0.00632983949655421,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","molloy_age@q50",0.00926021931174193,0.00926021931173883,TRUE
+"AT: closed-form WLS slope equals metafor slope","molloy_age@q50",-0.00236276384838403,-0.00236276384838401,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","crede_year@q50",0.0529086398528742,0.0529086398528743,TRUE
+"AT: closed-form WLS slope equals metafor slope","crede_year@q50",0.000712045421455976,0.00071204542146234,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","anand_year@q50",0.0271032754745083,0.0271032754742112,TRUE
+"AT: closed-form WLS slope equals metafor slope","anand_year@q50",0.00248368374214536,0.00248368374220816,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","dorn_year@q50",0.205224104393987,0.205224104393868,TRUE
+"AT: closed-form WLS slope equals metafor slope","dorn_year@q50",-0.0142401461348456,-0.0142401461342142,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","baskerville_duration@q50",0.021202859731372,0.0212028597315309,TRUE
+"AT: closed-form WLS slope equals metafor slope","baskerville_duration@q50",0.000249408344883933,0.000249408344883932,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","probe_k3",0,0,TRUE
+"AT: closed-form WLS slope equals metafor slope","probe_k3",-0.037773680249678,-0.0377736802496781,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","probe_se0",0.171201901079474,0.171201901079474,TRUE
+"AT: closed-form WLS slope equals metafor slope","probe_se0",-0.028743030428284,-0.028743030428284,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","probe_homog",0,0,TRUE
+"AT: closed-form WLS slope equals metafor slope","probe_homog",0.0199311375045231,0.0199311375045231,TRUE
+"AT: metafor PM tau2 within 1e-6 of uniroot PM","probe_bigx",0,0,TRUE
+"AT: closed-form WLS slope equals metafor slope","probe_bigx",0.0332987786429104,0.0332987786428151,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T0",3.81639164714898e-16,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T0",4.7408777863875e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T0 source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T0 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T0 source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T0 transported",2.88657986402541e-15,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T0 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T0 transported",16,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T0-lower",3.81639164714898e-16,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T0-lower",4.7408777863875e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T0-lower source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T0-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T0-lower source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T0-lower transported",2.88657986402541e-15,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T0-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T0-lower transported",16,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T1",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T1",3.9504024635976e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T1 source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T1 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T1 source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T1 transported",1.14352971536391e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T1 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T1 transported",16,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T2",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T2",6.01100155082862e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T2 source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T2 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T2 source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T2 transported",3.43058914609173e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T2 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T2 transported",16,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T2-lower",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T2-lower",6.01100155082862e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T2-lower source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T2-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T2-lower source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T2-lower transported",3.43058914609173e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T2-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T2-lower transported",16,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N1_senn@T3",1.4432899320127e-15,0,TRUE
+"TN: Newton gradient norm < 1e-14","N1_senn@T3",5.09703970024508e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T3 source",2.14273043752655e-14,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T3 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T3 source",16,16,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N1_senn@T3 transported",5.38680211548126e-13,0,TRUE
+"TN: P-score formula equals netrank","N1_senn@T3 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N1_senn@T3 transported",6.43667222910342,16,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T0",8.81239525796218e-16,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T0",1.11022302462516e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T0 source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T0 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T0 source",24,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T0 transported",1.97064586870965e-14,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T0 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T0 transported",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T0-lower",8.81239525796218e-16,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T0-lower",1.11022302462516e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T0-lower source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T0-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T0-lower source",24,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T0-lower transported",1.97064586870965e-14,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T0-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T0-lower transported",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T1",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T1",3.12250225675825e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T1 source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T1 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T1 source",24,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T1 transported",2.22044604925031e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T1 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T1 transported",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T2",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T2",8.32667268468867e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T2 source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T2 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T2 source",24,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T2 transported",1.05193631583234e-14,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T2 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T2 transported",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T2-lower",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T2-lower",8.32667268468867e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T2-lower source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T2-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T2-lower source",24,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T2-lower transported",1.05193631583234e-14,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T2-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T2-lower transported",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N2_baker@T3",9.38638056169339e-12,0,TRUE
+"TN: Newton gradient norm < 1e-14","N2_baker@T3",1.0283657606025e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N2_baker@T3 source",3.71924713249427e-15,0,TRUE
+"TN: P-score formula equals netrank","N2_baker@T3 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N2_baker@T3 source",24,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T0",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T0",6.38378239159465e-15,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T0 source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T0 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T0 source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T0 transported",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T0 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T0 transported",18.5480901547881,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T0-lower",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T0-lower",6.38378239159465e-15,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T0-lower source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T0-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T0-lower source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T0-lower transported",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T0-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T0-lower transported",18.5480901547881,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T1",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T1",1.04083408558608e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T1 source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T1 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T1 source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T1 transported",4.9960036108132e-16,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T1 transported",5.55111512312578e-17,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T1 transported",18.4330448369822,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T2",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T2",1.85181731060524e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T2 source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T2 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T2 source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T2 transported",4.09949851842839e-14,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T2 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T2 transported",21.3557544129161,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T2-lower",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T2-lower",1.85181731060524e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T2-lower source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T2-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T2-lower source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T2-lower transported",4.09949851842839e-14,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T2-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T2-lower transported",21.3557544129161,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N3_dong@T3",1.01180175349214e-10,0,TRUE
+"TN: Newton gradient norm < 1e-14","N3_dong@T3",1.43289175555221e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T3 source",3.48332473976143e-15,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T3 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T3 source",18.5480901547881,24,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N3_dong@T3 transported",2.1183055309848e-13,0,TRUE
+"TN: P-score formula equals netrank","N3_dong@T3 transported",5.55111512312578e-17,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N3_dong@T3 transported",7.0239048005573,24,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T0",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T0",4.72538674856082e-15,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T0 source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T0 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T0 source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T0 transported",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T0 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T0 transported",10,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T0-lower",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T0-lower",4.72538674856082e-15,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T0-lower source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T0-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T0-lower source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T0-lower transported",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T0-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T0-lower transported",10,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T1",2.77555756156289e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T1",6.24500451351651e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T1 source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T1 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T1 source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T1 transported",6.21724893790088e-15,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T1 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T1 transported",7.5531276649321,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T2",5.55111512312578e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T2",3.46944695195361e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T2 source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T2 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T2 source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T2 transported",1.55431223447522e-15,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T2 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T2 transported",10,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T2-lower",5.55111512312578e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T2-lower",3.46944695195361e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T2-lower source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T2-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T2-lower source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T2-lower transported",1.55431223447522e-15,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T2-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T2-lower transported",10,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N4_dogliotti@T3",1.38777878078145e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N4_dogliotti@T3",4.16333634234434e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T3 source",9.99200722162641e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T3 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T3 source",10,10,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N4_dogliotti@T3 transported",1.65666091955785e-16,0,TRUE
+"TN: P-score formula equals netrank","N4_dogliotti@T3 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N4_dogliotti@T3 transported",2.42385142576427,10,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T0",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T0",8.8820552434086e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T0 source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T0 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T0 source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T0 transported",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T0 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T0 transported",5,5,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T0-lower",0,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T0-lower",8.8820552434086e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T0-lower source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T0-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T0-lower source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T0-lower transported",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T0-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T0-lower transported",5,5,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T1",4.16333634234434e-17,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T1",9.99226344580779e-16,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T1 source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T1 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T1 source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T1 transported",1.60982338570648e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T1 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T1 transported",5,5,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T2",2.03947969623641e-13,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T2",6.94986278120277e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T2 source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T2 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T2 source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T2 transported",7.21644966006352e-16,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T2 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T2 transported",5,5,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T2-lower",2.03947969623641e-13,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T2-lower",6.94986278120277e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T2-lower source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T2-lower source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T2-lower source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T2-lower transported",7.21644966006352e-16,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T2-lower transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T2-lower transported",5,5,TRUE
+"TN: ebal::ebalance weights (standardised covariates, A6) within 1e-6 of Newton weights","N5_synth@T3",2.97650792902004e-12,0,TRUE
+"TN: Newton gradient norm < 1e-14","N5_synth@T3",3.36681682318196e-17,0,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T3 source",1.33226762955019e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T3 source",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T3 source",5,5,TRUE
+"TN: closed-form WLS effects equal netmeta TE.random","N5_synth@T3 transported",4.21884749357559e-15,0,TRUE
+"TN: P-score formula equals netrank","N5_synth@T3 transported",0,0,TRUE
+"TN: PM equation holds (Q(tau2) = df, or tau2 = 0 and Q(0) <= df)","N5_synth@T3 transported",2.06759658054918,5,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_REML baseline",0.0100983770298875,0.0100980280844119,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_REML transport",0.0126165568965264,0.0126163298682,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_PM baseline",0.0108522334565068,0.0108486659068374,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_PM transport",0.0139541728001808,0.0139766607992444,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_DL baseline",0.0102394270448189,0.0102394270448189,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_example_DL transport",0.0126485196526311,0.0126485196526311,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bcg_ablat baseline",0.313243325980895,0.313243258136486,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bcg_ablat transport",0.0763546947056598,0.0763479639559193,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bcg_ablat_year baseline",0.313243325980895,0.313243258136486,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bcg_ablat_year transport",0.11078735154601,0.110784696947975,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_raudenbush_weeks baseline",0.0188263480558419,0.0188182881410531,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_raudenbush_weeks transport",0.0111765630143256,0.0111745194585492,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_konst_year baseline",0.0884384954859576,0.0884384765487797,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_konst_year transport",0.0888553716945563,0.0888553838671937,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_hackshaw_year baseline",0.0223951749312879,0.0223945309723812,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_hackshaw_year transport",0.0238536593570612,0.0238542005083158,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_molloy_age baseline",0.00811050369838419,0.00810956082430392,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_molloy_age transport",0.00715676023508964,0.00715504231120958,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bangert_length_grade baseline",0.0464628605879125,0.0464616890333865,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","E_bangert_length_grade transport",0.0470055058294227,0.0470044701742946,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","probe_NA_moderators baseline",0.0464628605879125,0.0464616890333865,TRUE
+"MTE: default-control tau2 within 1e-5 (PM: 1.22e-4, A7) of tight-control tau2","probe_NA_moderators transport",0.0470055058294227,0.0470044701742946,TRUE

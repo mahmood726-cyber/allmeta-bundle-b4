@@ -1,0 +1,3 @@
+$ node analysis/harness.js --app app/fixed --ref reference/reference.json --out results/results-fixed.json
+PASS 1535/1535 checks; 67/67 configurations+probes; max normalised difference 1.36e-13
+exit status 0

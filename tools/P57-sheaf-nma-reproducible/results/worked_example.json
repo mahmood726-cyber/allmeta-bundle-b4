@@ -1,0 +1,12 @@
+{
+  "source": "Woods et al. 2010 BMC Med Res Methodol 10:54, Table 1 (CC BY)",
+  "corpus_id": "R10",
+  "repo_csv_rows": 8,
+  "pairwise_rows": 8,
+  "max_abs_dev_repo_csv_vs_article_counts": 3.99680288865056e-15,
+  "netmeta_Q_common": 0.568837027106032,
+  "netmeta_df": 2,
+  "n_multiarm_studies": 1,
+  "app_original_gii": 0.569635304369722,
+  "app_fixed": "NetworkValidationError: 1 multi-arm study (more than one contrast row per study: Calverly 2003); SheafNMA v0.2 treats rows as independent and does not model the within-study covariance, so these networks are refused. Give each two-arm study a unique study label."
+}

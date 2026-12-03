@@ -1,0 +1,37 @@
+{
+ "repository": "https://github.com/mahmood726-cyber/allmeta",
+ "snapshots": {
+  "original": {
+   "commit": "1cb3f8409c7af75ed41f7e1811f9c502f900fc79",
+   "files": {
+    "poth/index.html": "7f593897899d7b870b458d452b5f141a78fde82e",
+    "shared/poth.js": "6e13d04b7b1ae1fa36751011b2a2e34f4ae18cde",
+    "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+    "shared/nma-multiarm-v1.js": "b57de1c02ec304fa7448b7a804b4d75f52ae5386",
+    "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+    "hub/app-style.css": "24574bf090eaa4ec0ab3c24aa965069f1ca7d4ea",
+    "hub/shared/a11y-landmarks.js": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+    "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd"
+   },
+   "note": "allmeta main, release v1.8.0"
+  },
+  "fixed": {
+   "commit": "a8471b25242054661150280cf06a498711a8b3ab",
+   "files": {
+    "poth/index.html": "20a6c88d6be9b33d37887b88dc974719a9bccb87",
+    "shared/poth.js": "e1e55ee6ee71ae9da1de52f2c4e4f0edac739a83",
+    "shared/build-info.js": "ba55c2cace553c364f22ceb13b30c41fbda826e5",
+    "shared/nma-multiarm-v1.js": "b57de1c02ec304fa7448b7a804b4d75f52ae5386",
+    "shared/forced-colors.css": "abbfcf01b6b7c4fd2e2f550d8b034a0b97c71466",
+    "hub/app-style.css": "24574bf090eaa4ec0ab3c24aa965069f1ca7d4ea",
+    "hub/shared/a11y-landmarks.js": "293c9ad23a84810b4831da3cc2834899c75af9e8",
+    "LICENSE": "79542999a30ac4e2e976d671f579635aa1172bbd"
+   },
+   "note": "branch f1000/p23-poth (not merged into main at archive build time)"
+  }
+ },
+ "changed_files": [
+  "poth/index.html",
+  "shared/poth.js"
+ ]
+}

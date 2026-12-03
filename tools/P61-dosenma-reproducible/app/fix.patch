@@ -1,0 +1,807 @@
+diff --git a/README.md b/README.md
+index 52c14c7..c5e133f 100644
+--- a/README.md
++++ b/README.md
+@@ -6,13 +6,11 @@ Document any package-version mismatch encountered during first run.
+ 
+ **Version 2.0.1** | Browser-based Network Meta-Analysis with Dose-Response Modeling
+ 
+-[![Tests](https://img.shields.io/badge/tests-79%2F79%20passing-brightgreen)](./comprehensive_test_results_v2.json)
+-[![Validated](https://img.shields.io/badge/validated-R%20metafor-blue)](./bench/)
+ [![License](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
+ 
+ ## Overview
+ 
+-NMA Dose-Response Studio is a comprehensive, browser-based statistical analysis tool for conducting network meta-analyses with dose-response modeling. It provides statistical methods validated to match R packages like `metafor`, `netmeta`, and `dosresmeta`.
++NMA Dose-Response Studio is a comprehensive, browser-based statistical analysis tool for conducting network meta-analyses with dose-response modeling. Validation status: see the section **Validation status** below; only the estimators listed there have been checked against R.
+ 
+ ## Features
+ 
+@@ -116,19 +114,23 @@ For publication-quality analyses, we recommend:
+ | Bootstrap Seed | Set explicitly | Reproducibility for publication |
+ | I² CI | Q-profile method | Standard practice (Higgins & Thompson 2002) |
+ 
+-## Validation
+-
+-All core statistical functions have been validated against R packages:
+-
+-| Function | R Package | Max Deviation |
+-|----------|-----------|---------------|
+-| DL estimator | metafor | < 0.001 |
+-| REML | metafor | < 0.001 |
+-| Egger's test | metafor | < 0.001 |
+-| Trim-and-fill | metafor | < 0.001 |
+-| I² | metafor | < 0.001 |
+-
+-See `bench/` directory for detailed validation results.
++## Validation status (corrected 2026-11-03, branch f1000/p61-dosenma)
++
++- The former badges "tests 79/79 passing" and "validated R metafor" are withdrawn. The 79 tests in
++  `comprehensive_test_results_v2.json` check that functions and page elements exist or run without error; none of them
++  compares a page result with an R result.
++- The former table "All core statistical functions have been validated against R packages (max deviation < 0.001)" is
++  withdrawn: it was not reproduced by a script in this repository at this commit.
++- A pre-registered validation of the dose-response network engine (fixed-effect log-linear, restricted cubic spline and
++  fractional polynomial network fits against the joint weighted least-squares solution in R; dose-split networks against
++  netmeta; per-treatment residual tau^2 against metafor; the Emax and sigmoid Emax optimisers against R `optim`) is in
++  the validation archive `dosenma-reproducible` (to be released). Corrections made as a result are on this branch.
++- Not checked against R: every Bayesian/MCMC component, bootstrap ranks (SUCRA, P(best)) and intervals, random-effects
++  target values, inconsistency tests, publication-bias, DTA, IPD, survival and the other "advanced" modules. Treat them
++  as unvalidated.
++- The "Heterogeneity Estimation" list above applies to the linear dose-response models only (log-linear, restricted
++  cubic spline, fractional polynomial) on this branch; for Emax and sigmoid Emax the page reports a method-of-moments
++  value whatever option is selected.
+ 
+ ## Method References
+ 
+diff --git a/app.js b/app.js
+index 68359db..fd5379a 100644
+--- a/app.js
++++ b/app.js
+@@ -8253,6 +8253,101 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+     }
+   }
+ 
++  // Residual heterogeneity of a weighted linear dose-response fit (yi = effect - study offset, vi = 1/weight,
++  // X = the model's design). Estimators as in metafor::rma(mods = X, intercept = FALSE): DL, REML, PM, SJ, EB.
++  function linearDesign(fit, dose, freeBaseline) {
++    if (!fit) return null;
++    if (fit.model === "log_linear") return freeBaseline ? [1, Math.log(dose + fit.shift)] : [Math.log(dose + fit.shift)];
++    if (fit.model === "rcs") return buildRcsBasis(dose, fit.knots, fit.includeIntercept);
++    if (fit.model === "fp") {
++      const x = dose + fit.shift;
++      const row = [];
++      if (fit.includeIntercept) row.push(1);
++      const t1 = buildFpTerm(x, fit.powers[0]);
++      row.push(t1);
++      if (fit.powers.length > 1) row.push(fit.powers[1] === fit.powers[0] ? t1 * Math.log(x) : buildFpTerm(x, fit.powers[1]));
++      return row;
++    }
++    return null;
++  }
++
++  function residualTau2(y, v, Xin, method) {
++    const k = y.length;
++    // independent columns (modified Gram-Schmidt on the unweighted columns, relative tolerance)
++    const cols = [];
++    const basis = [];
++    const p0 = Xin.length ? Xin[0].length : 0;
++    for (let j = 0; j < p0; j += 1) {
++      const c = Xin.map(r => r[j]);
++      const norm0 = Math.sqrt(c.reduce((a, b) => a + b * b, 0));
++      if (!(norm0 > 0)) continue;
++      const r = c.slice();
++      basis.forEach(q => { const d = r.reduce((a, b, i) => a + b * q[i], 0); for (let i = 0; i < k; i += 1) r[i] -= d * q[i]; });
++      const nr = Math.sqrt(r.reduce((a, b) => a + b * b, 0));
++      if (nr > 1e-7 * norm0) { basis.push(r.map(x => x / nr)); cols.push(j); }
++    }
++    const p = cols.length;
++    if (k <= p) return 0;
++    const X = Xin.map(r => cols.map(j => r[j]));
++    const projQ = t2 => {          // returns { P, Py } for weights 1/(v + t2)
++      const w = v.map(vi => 1 / (vi + t2));
++      const P = [];
++      for (let i = 0; i < k; i += 1) { P.push(new Array(k).fill(0)); P[i][i] = w[i]; }
++      if (p > 0) {
++        const A = Array.from({ length: p }, () => new Array(p).fill(0));
++        for (let a = 0; a < p; a += 1) for (let b = 0; b < p; b += 1) { let s = 0; for (let i = 0; i < k; i += 1) s += X[i][a] * w[i] * X[i][b]; A[a][b] = s; }
++        const Ainv = invertSym(A);
++        // P = W - W X Ainv X' W
++        const WX = X.map((r, i) => r.map(x => x * w[i]));
++        const M = WX.map(r => { const o = new Array(p).fill(0); for (let a = 0; a < p; a += 1) for (let b = 0; b < p; b += 1) o[a] += r[b] * Ainv[b][a]; return o; });
++        for (let i = 0; i < k; i += 1) for (let j = 0; j < k; j += 1) { let s = 0; for (let a = 0; a < p; a += 1) s += M[i][a] * WX[j][a]; P[i][j] -= s; }
++      }
++      const Py = P.map(r => r.reduce((a, b, j) => a + b * y[j], 0));
++      return { P, Py };
++    };
++    const rss = t2 => { const { Py } = projQ(t2); return Py.reduce((a, b, i) => a + b * y[i], 0); };
++    const trace = P => P.reduce((a, r, i) => a + r[i], 0);
++    const dl = () => { const { P, Py } = projQ(0); const q = Py.reduce((a, b, i) => a + b * y[i], 0); return Math.max(0, (q - (k - p)) / trace(P)); };
++    const rootQ = () => {            // PM / EB: y'P(t2)y = k - p
++      if (rss(0) <= k - p) return 0;
++      let lo = 0; let hi = 1;
++      while (rss(hi) > k - p && hi < 1e12) hi *= 2;
++      for (let it = 0; it < 400 && hi - lo > 1e-16 * Math.max(1, hi); it += 1) { const mid = (lo + hi) / 2; if (rss(mid) > k - p) lo = mid; else hi = mid; }
++      return (lo + hi) / 2;
++    };
++    if (method === "dl") return dl();
++    if (method === "pm" || method === "eb") return rootQ();
++    if (method === "sj") {
++      const mean = y.reduce((a, b) => a + b, 0) / k;
++      const t0 = y.reduce((a, b) => a + (b - mean) * (b - mean), 0) / k;
++      if (!(t0 > 0)) return 0;
++      return Math.max(0, t0 * rss(t0) / (k - p));
++    }
++    if (method === "reml") {      // root of the restricted-likelihood score y'PPy - tr(P); 0 if the score is negative at 0
++      const score = t2 => { const { P, Py } = projQ(t2); return Py.reduce((a, b) => a + b * b, 0) - trace(P); };
++      if (score(0) <= 0) return 0;
++      let lo = 0; let hi = 1;
++      while (score(hi) > 0 && hi < 1e12) hi *= 2;
++      for (let it = 0; it < 400 && hi - lo > 1e-16 * Math.max(1, hi); it += 1) { const mid = (lo + hi) / 2; if (score(mid) > 0) lo = mid; else hi = mid; }
++      return (lo + hi) / 2;
++    }
++    return dl();
++  }
++
++  function invertSym(A) {
++    const n = A.length;
++    const M = A.map((r, i) => [...r, ...Array.from({ length: n }, (_, j) => (i === j ? 1 : 0))]);
++    for (let i = 0; i < n; i += 1) {
++      let piv = i;
++      for (let r = i + 1; r < n; r += 1) if (Math.abs(M[r][i]) > Math.abs(M[piv][i])) piv = r;
++      [M[i], M[piv]] = [M[piv], M[i]];
++      const d = M[i][i];
++      for (let c = 0; c < 2 * n; c += 1) M[i][c] /= d;
++      for (let r = 0; r < n; r += 1) if (r !== i) { const f = M[r][i]; for (let c = 0; c < 2 * n; c += 1) M[r][c] -= f * M[i][c]; }
++    }
++    return M.map(r => r.slice(n));
++  }
++
+   function computeTau2ByTreatment(baseData, fits, offsets, options = {}) {
+     const {
+       useCovariate = false,
+@@ -8273,9 +8368,11 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       if (!Number.isFinite(weight) || weight <= 0) return;
+       const variance = weight > 0 ? 1 / weight : 1;
+       if (!agg.has(row.treatment)) {
+-        agg.set(row.treatment, { resids: [], vars: [], weights: [], n: 0 });
++        agg.set(row.treatment, { resids: [], vars: [], weights: [], n: 0, ys: [], xs: [] });
+       }
+       const entry = agg.get(row.treatment);
++      entry.ys.push(row.effect - offset - covAdj);
++      entry.xs.push(linearDesign(fit, row.dose, state.freeBaseline));
+       entry.resids.push(resid);
+       entry.vars.push(variance);
+       entry.weights.push(weight);
+@@ -8331,7 +8428,10 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       totalQ += q;
+       totalDf += df;
+       let tau2 = 0;
+-      if (tau2Method === "pm") {
++      if (entry.xs.every(x => Array.isArray(x))) {
++        // linear dose-response models: residual heterogeneity with the method the user selected
++        tau2 = residualTau2(entry.ys, entry.vars, entry.xs, tau2Method);
++      } else if (tau2Method === "pm") {
+         tau2 = computePauleMandel(entry.vars, entry.resids, df);
+       } else {
+         const c = wsum - (wsum2 / (wsum || 1));
+@@ -8347,6 +8447,61 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+     return { tau2ByTreatment, globalTau2, i2, h2, totalQ, totalDf };
+   }
+ 
++  // Fixed-effect linear dose-response models: the alternating sweeps converge (slowly) to the joint weighted
++  // least-squares solution of effect = study offset + curve(dose); solve it directly with a QR decomposition
++  // (modified Gram-Schmidt with re-orthogonalisation; dependent columns get coefficient 0).
++  function jointLinearSolve(baseData, fits, freeBaseline) {
++    const rows = baseData.filter(r => fits[r.treatment] && linearDesign(fits[r.treatment], r.dose, freeBaseline));
++    if (!rows.length) return null;
++    const studies = Array.from(new Set(rows.map(r => r.study)));
++    const trts = Array.from(new Set(rows.map(r => r.treatment)));
++    const width = {}; let p = studies.length; const start = {};
++    trts.forEach(t => { start[t] = p; width[t] = linearDesign(fits[t], 1, freeBaseline).length; p += width[t]; });
++    const n = rows.length;
++    const sw = rows.map(r => Math.sqrt(Number.isFinite(r.baseWeight) ? r.baseWeight : r.weight));
++    const cols = [];
++    for (let j = 0; j < p; j += 1) cols.push(new Float64Array(n));
++    rows.forEach((r, i) => {
++      cols[studies.indexOf(r.study)][i] = sw[i];
++      linearDesign(fits[r.treatment], r.dose, freeBaseline).forEach((x, k) => { cols[start[r.treatment] + k][i] = x * sw[i]; });
++    });
++    const yw = rows.map((r, i) => r.effect * sw[i]);
++    const Q = []; const keep = []; const Rm = [];
++    for (let j = 0; j < p; j += 1) {
++      const c = Float64Array.from(cols[j]);
++      const n0 = Math.sqrt(c.reduce((a, b) => a + b * b, 0));
++      if (!(n0 > 0)) continue;
++      const rcol = new Array(Q.length).fill(0);
++      for (let pass = 0; pass < 2; pass += 1) {
++        Q.forEach((q, qi) => { let d = 0; for (let i = 0; i < n; i += 1) d += q[i] * c[i]; rcol[qi] += d; for (let i = 0; i < n; i += 1) c[i] -= d * q[i]; });
++      }
++      const nr = Math.sqrt(c.reduce((a, b) => a + b * b, 0));
++      if (nr <= 1e-10 * n0) continue;
++      for (let i = 0; i < n; i += 1) c[i] /= nr;
++      Q.push(c); keep.push(j); Rm.push(rcol.concat([nr]));
++    }
++    const qty = Q.map(q => q.reduce((a, b, i) => a + b * yw[i], 0));
++    const m = Q.length; const coef = new Array(m).fill(0);
++    for (let a = m - 1; a >= 0; a -= 1) {
++      let s = qty[a];
++      for (let b = a + 1; b < m; b += 1) s -= Rm[b][a] * coef[b];
++      coef[a] = s / Rm[a][a];
++    }
++    const beta = new Array(p).fill(0);
++    keep.forEach((j, a) => { beta[j] = coef[a]; });
++    const offsets = new Map();
++    studies.forEach((s, i) => offsets.set(s, beta[i]));
++    const out = {};
++    trts.forEach(t => {
++      const c = beta.slice(start[t], start[t] + width[t]);
++      const f = { ...fits[t] };
++      if (f.model === "log_linear") { if (freeBaseline) { f.e0 = c[0]; f.slope = c[1]; } else { f.slope = c[0]; } }
++      else f.betas = c;
++      out[t] = f;
++    });
++    return { offsets, fits: out };
++  }
++
+   function fitNetwork(baseData, modelChoice, options = {}, iterations = 3) {
+     const { randomEffects = false, useCovariate = false, tau2Method = "dl" } = options;
+     let adjusted = baseData.map(row => ({ ...row, value: row.effect }));
+@@ -8401,6 +8556,24 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       });
+     }
+ 
++    // ... and replace it by the exact joint solution for fixed-effect linear models (structure from the sweeps)
++    let jointSolved = false;
++    if (!randomEffects && !useCovariate && ["log_linear", "rcs", "fp"].includes(modelChoice)) {
++      const joint = jointLinearSolve(baseData, fits, state.freeBaseline);
++      if (joint) {
++        jointSolved = true;
++        const studySet = new Set(baseData.map(r => r.study));
++        offsets = new Map(); studySet.forEach(s => { if (joint.offsets.has(s)) offsets.set(s, joint.offsets.get(s)); });
++        missingStudies = studySet.size - offsets.size;
++        Object.assign(fits, joint.fits);
++        adjusted = applyStudyOffsets(baseData, offsets, { randomEffects: false, tau2ByTreatment, useCovariate, covariateBeta, covariateMean });
++        Object.keys(joint.fits).forEach(t => {
++          const pts = adjusted.filter(r => r.treatment === t);
++          fits[t] = { ...fits[t], ...computeWeightedStats(pts, d => predictModel(fits[t], d), fits[t].k) };
++        });
++      }
++    }
++
+     return {
+       fits,
+       treatments,
+@@ -8413,7 +8586,8 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       tau2ByTreatment,
+       globalTau2,
+       globalI2,
+-      globalH2
++      globalH2,
++      jointSolved
+     };
+   }
+ 
+@@ -8449,8 +8623,9 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+ 
+   function solveLinearSystem(matrix, vector) {
+     const n = matrix.length;
+-    const a = matrix.map(row => row.slice());
+-    const b = vector.slice();
++    const dg = matrix.map((row, i) => (row[i] > 0 ? 1 / Math.sqrt(row[i]) : 1));
++    const a = matrix.map((row, i) => row.map((v, j) => v * dg[i] * dg[j]));
++    const b = vector.map((v, i) => v * dg[i]);
+     for (let i = 0; i < n; i += 1) {
+       let maxRow = i;
+       let max = Math.abs(a[i][i]);
+@@ -8484,7 +8659,7 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+         b[r] -= factor * b[i];
+       }
+     }
+-    return b;
++    return b.map((v, i) => v * dg[i]);
+   }
+ 
+   function weightedLeastSquares(design, y, weights) {
+@@ -8538,7 +8713,7 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+     const terms = [];
+     if (includeIntercept) terms.push(1);
+     terms.push(dose);
+-    for (let j = 1; j < k - 1; j += 1) {
++    for (let j = 0; j < k - 2; j += 1) {
+       const knot = knots[j];
+       const term = Math.pow(Math.max(dose - knot, 0), 3);
+       const termLastMinus = Math.pow(Math.max(dose - lastMinus, 0), 3);
+@@ -8889,6 +9064,54 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+         converged: result.converged || false
+       };
+ 
++      // Emax is linear in (e0, emax) for fixed ed50: profile them out by weighted least squares (within the same
++      // bounds) and minimise over log(ed50) in its bounds (dense grid + golden-section refinement).
++      const fb = !!options.freeBaseline;
++      const lo50 = bounds[2].min; const hi50 = bounds[2].max;
++      const profile = ed50 => {
++        const g = doses.map(d => d / (ed50 + d));
++        let e0 = 0; let em;
++        const sw = weights.reduce((a, b) => a + b, 0);
++        if (fb) {
++          const mg = g.reduce((a, x, i) => a + weights[i] * x, 0) / sw; const my = effects.reduce((a, x, i) => a + weights[i] * x, 0) / sw;
++          let sxy = 0; let sxx = 0; g.forEach((x, i) => { sxy += weights[i] * (x - mg) * (effects[i] - my); sxx += weights[i] * (x - mg) * (x - mg); });
++          const sgg = g.reduce((a, x, i) => a + weights[i] * x * x, 0);
++          const cl = (v, b) => Math.min(b.max, Math.max(b.min, v));
++          const ssOf = (a0, a1) => g.reduce((a, x, i) => a + weights[i] * (effects[i] - a0 - a1 * x) ** 2, 0);
++          const emGiven = a0 => cl(sgg > 0 ? g.reduce((a, x, i) => a + weights[i] * x * (effects[i] - a0), 0) / sgg : 0, bounds[1]);
++          const e0Given = a1 => cl(my - a1 * mg, bounds[0]);
++          const cands = [];
++          const emU = sxx > 0 ? sxy / sxx : 0; const e0U = my - emU * mg;
++          if (emU >= bounds[1].min && emU <= bounds[1].max && e0U >= bounds[0].min && e0U <= bounds[0].max) cands.push([e0U, emU]);
++          [bounds[0].min, bounds[0].max].forEach(a0 => cands.push([a0, emGiven(a0)]));
++          [bounds[1].min, bounds[1].max].forEach(a1 => cands.push([e0Given(a1), a1]));
++          let bestC = null; let bestS = Infinity;
++          cands.forEach(([a0, a1]) => { const v = ssOf(a0, a1); if (v < bestS) { bestS = v; bestC = [a0, a1]; } });
++          e0 = bestC[0]; em = bestC[1];
++        } else {
++          let sxy = 0; let sxx = 0; g.forEach((x, i) => { sxy += weights[i] * x * effects[i]; sxx += weights[i] * x * x; });
++          em = sxx > 0 ? sxy / sxx : 0;
++          em = Math.min(bounds[1].max, Math.max(bounds[1].min, em));
++        }
++        let sse = 0; g.forEach((x, i) => { const r = effects[i] - e0 - em * x; sse += weights[i] * r * r; });
++        return { e0, emax: em, ed50, sse };
++      };
++      if (hi50 > lo50 && lo50 > 0) {
++        const a = Math.log(lo50); const b = Math.log(hi50); const G = 400;
++        let bi = 0; let bv = Infinity; const vals = [];
++        for (let i = 0; i <= G; i += 1) { const v = profile(Math.exp(a + (b - a) * i / G)).sse; vals.push(v); if (v < bv) { bv = v; bi = i; } }
++        let l = a + (b - a) * Math.max(0, bi - 1) / G; let u = a + (b - a) * Math.min(G, bi + 1) / G;
++        const phi = (Math.sqrt(5) - 1) / 2;
++        for (let it = 0; it < 200 && u - l > 1e-14 * Math.max(1, Math.abs(u)); it += 1) {
++          const c = u - phi * (u - l); const d = l + phi * (u - l);
++          if (profile(Math.exp(c)).sse < profile(Math.exp(d)).sse) u = d; else l = c;
++        }
++        const cand = profile(Math.exp((l + u) / 2));
++        const edge = profile(Math.exp(a + (b - a) * bi / G));
++        const pick = cand.sse <= edge.sse ? cand : edge;
++        if (pick.sse < best.sse) Object.assign(best, pick);
++      }
++
+       const rmse = Math.sqrt(best.sse / Math.max(n, 1));
+       return { ...best, rmse, n };
+     } catch (error) {
+@@ -8980,6 +9203,7 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+     };
+ 
+     const trials = 220 + Math.min(320, n * 60);
++    const topStarts = [];
+     const e0Range = effRange;
+     const emaxRange = effRange * 1.6;
+ 
+@@ -8992,6 +9216,7 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       if (sse < best.sse) {
+         best = { e0, emax, ed50, hill, sse };
+       }
++      if (Number.isFinite(sse)) { topStarts.push({ e0, emax, ed50, hill, sse }); topStarts.sort((a, b) => a.sse - b.sse); if (topStarts.length > 5) topStarts.pop(); }
+     }
+ 
+     let stepE0 = e0Range * 0.25;
+@@ -9016,6 +9241,45 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+       }
+     }
+ 
++    // polish the best random-search point with Nelder-Mead (log scale for ed50 and hill keeps them positive)
++    const fb = !!options.freeBaseline;
++    const toX = b => (fb ? [b.e0] : []).concat([b.emax, Math.log(b.ed50), Math.log(b.hill)]);
++    const fromX = x => { const o = fb ? 1 : 0; return { e0: fb ? x[0] : 0, emax: x[o], ed50: Math.exp(x[o + 1]), hill: Math.exp(x[o + 2]) }; };
++    const obj = x => { const b = fromX(x); const v = evaluate(b.e0, b.emax, b.ed50, b.hill); return Number.isFinite(v) ? v : Number.MAX_VALUE; };
++    const polish = start => {
++      let cur = start;
++      for (let round = 0; round < 5; round += 1) {
++        const res = nelderMead(obj, toX(cur), { maxIterations: 2000, tolerance: 1e-16, initialStep: 0.1 });
++        const cand = fromX(res.x);
++        const sse = evaluate(cand.e0, cand.emax, cand.ed50, cand.hill);
++        if (!(sse < cur.sse * (1 - 1e-13))) { if (sse < cur.sse) cur = { ...cand, sse }; break; }
++        cur = { ...cand, sse };
++      }
++      return cur;
++    };
++    const sw0 = weights.reduce((a, b) => a + b, 0);
++    const gridBest = { sse: Number.POSITIVE_INFINITY };
++    for (let i = 0; i <= 40; i += 1) {
++      const ed50 = Math.pow(10, logMin + (logMax - logMin) * i / 40);
++      for (let j = 0; j <= 40; j += 1) {
++        const hill = hillMin + (hillMax - hillMin) * j / 40;
++        const g = doses.map(d => { const pw = Math.pow(d, hill); const dn = Math.pow(ed50, hill) + pw; return dn ? pw / dn : 0; });
++        let e0 = 0; let emax = 0;
++        if (fb) {
++          const mg = g.reduce((a, x, q) => a + weights[q] * x, 0) / sw0; const my = values.reduce((a, x, q) => a + weights[q] * x, 0) / sw0;
++          let sxy = 0; let sxx = 0; g.forEach((x, q) => { sxy += weights[q] * (x - mg) * (values[q] - my); sxx += weights[q] * (x - mg) * (x - mg); });
++          emax = sxx > 0 ? sxy / sxx : 0; e0 = my - emax * mg;
++        } else {
++          let sxy = 0; let sxx = 0; g.forEach((x, q) => { sxy += weights[q] * x * values[q]; sxx += weights[q] * x * x; });
++          emax = sxx > 0 ? sxy / sxx : 0;
++        }
++        const sse = evaluate(e0, emax, ed50, hill);
++        if (sse < gridBest.sse) Object.assign(gridBest, { e0, emax, ed50, hill, sse });
++      }
++    }
++    if (gridBest.sse < best.sse) best = { ...gridBest };
++    [best, gridBest, ...topStarts].filter(st => Number.isFinite(st.sse)).forEach(st => { const r = polish(st); if (r.sse < best.sse) best = r; });
++
+     return { ...best, n };
+   }
+ 
+@@ -10683,6 +10947,7 @@ bootstrapSeed: document.getElementById("bootstrapSeed"),
+ 
+   function updateAnalysis() {
+     if (!state.rawData.length || !state.wasm) return;
++    if (typeof seedNmaRng === "function") seedNmaRng(42);
+     state.freeBaseline = dom.baselineToggle.checked;
+     state.logDose = dom.logDoseToggle.checked;
+     state.modelChoice = dom.modelSelect.value;
+diff --git a/tests/p61_engine.test.cjs b/tests/p61_engine.test.cjs
+new file mode 100644
+index 0000000..5dff063
+--- /dev/null
++++ b/tests/p61_engine.test.cjs
+@@ -0,0 +1,172 @@
++'use strict';
++// Regression tests for the dose-response network engine (paper 61 validation). Dependency-free:  node --test tests/
++// The page is loaded with tests/p61_page.cjs (the page's own scripts in a Node vm; one read-only export line added).
++const test = require('node:test');
++const assert = require('node:assert');
++const path = require('node:path');
++const { loadPage } = require('./p61_page.cjs');
++const PAGE = path.resolve(__dirname, '..');
++
++const CSV = `study,treatment,dose,effect,se
++S1,Placebo,0,0,0.10
++S1,A,5,0.28,0.12
++S1,D,5,0.15,0.12
++S2,Placebo,0,0.02,0.11
++S2,A,10,0.49,0.13
++S3,Placebo,0,-0.03,0.10
++S3,D,10,0.30,0.14
++S3,A,40,1.30,0.15
++S4,Placebo,0,0.01,0.09
++S4,A,20,0.66,0.12
++S4,D,20,0.41,0.13
++S5,Placebo,0,0.04,0.10
++S5,A,30,0.35,0.14
++S5,D,40,0.52,0.12`;
++
++async function run(settings, csv = CSV) {
++  const p = await loadPage(PAGE);
++  const d = p.document;
++  d.getElementById('csvInput').value = csv;
++  d.getElementById('modelSelect').value = settings.model;
++  d.getElementById('baselineToggle').checked = !!settings.fb;
++  d.getElementById('randomEffectsToggle').checked = !!settings.tau2;
++  if (settings.tau2) d.getElementById('tau2Method').value = settings.tau2;
++  d.getElementById('multiArmToggle').checked = false;
++  d.getElementById('referenceSelect').value = 'Placebo';
++  d.getElementById('targetDose').value = '20';
++  d.getElementById('parseCsv').click();
++  return { p, api: p.ctx.__p61, again() { d.getElementById('parseCsv').click(); } };
++}
++
++function solve(A, b) {
++  const n = A.length; const M = A.map((r, i) => [...r, b[i]]);
++  for (let i = 0; i < n; i++) {
++    let piv = i; for (let r = i + 1; r < n; r++) if (Math.abs(M[r][i]) > Math.abs(M[piv][i])) piv = r;
++    [M[i], M[piv]] = [M[piv], M[i]];
++    for (let r = 0; r < n; r++) if (r !== i) { const f = M[r][i] / M[i][i]; for (let c = i; c <= n; c++) M[r][c] -= f * M[i][c]; }
++  }
++  return M.map((r, i) => r[n] / r[i]);
++}
++
++test('RCS: a treatment with >= 3 distinct doses gets a restricted cubic spline fit', async () => {
++  const { api } = await run({ model: 'rcs' });
++  assert.ok(api.state.fits.A, 'A (doses 5,10,20,30,40) must be fitted');
++  assert.strictEqual(api.state.fits.A.model, 'rcs');
++});
++
++test('log-linear fixed effect: network fit equals the joint weighted least-squares solution', async () => {
++  const { api } = await run({ model: 'log_linear' });
++  const rows = api.state.data;
++  const studies = [...new Set(rows.map(r => r.study))];
++  const trts = ['A', 'D'];                       // Placebo: log(0 + 1) = 0, no parameter
++  const shift = t => Math.min(...rows.filter(r => r.treatment === t && r.dose > 0).map(r => r.dose)) / 2;
++  const X = rows.map(r => [...studies.map(s => (r.study === s ? 1 : 0)), ...trts.map(t => (r.treatment === t ? Math.log(r.dose + shift(t)) : 0))]);
++  const w = rows.map(r => r.baseWeight); const y = rows.map(r => r.effect);
++  const p = X[0].length; const A = Array.from({ length: p }, () => new Array(p).fill(0)); const b = new Array(p).fill(0);
++  X.forEach((x, i) => { for (let a = 0; a < p; a++) { b[a] += w[i] * x[a] * y[i]; for (let c = 0; c < p; c++) A[a][c] += w[i] * x[a] * x[c]; } });
++  const beta = solve(A, b);
++  rows.forEach((r, i) => {
++    const want = X[i].reduce((s, x, j) => s + x * beta[j], 0);
++    const got = r.studyOffset + api.predictModel(api.state.fits[r.treatment], r.dose);
++    assert.ok(Math.abs(got - want) <= 1e-9 * Math.max(1, Math.abs(want)), `row ${r.study}/${r.treatment}: ${got} vs ${want}`);
++  });
++});
++
++test('random effects: the REML option returns the REML root, not the DL value', async () => {
++  const { api } = await run({ model: 'log_linear', fb: true, tau2: 'reml' });
++  const { api: apiDl } = await run({ model: 'log_linear', fb: true, tau2: 'dl' });
++  const rows = api.state.data.filter(r => r.treatment === 'A');
++  const y = rows.map(r => r.effect - r.studyOffset); const v = rows.map(r => 1 / r.baseWeight);
++  const sh = Math.min(...rows.map(r => r.dose)) / 2; const X = rows.map(r => [1, Math.log(r.dose + sh)]);
++  const t2 = api.state.tau2ByTreatment.A;
++  // REML score at the estimate: y'PPy - tr(P) = 0 (or t2 = 0 with a negative score)
++  const w = v.map(x => 1 / (x + t2)); const k = y.length;
++  const A = [[0, 0], [0, 0]]; X.forEach((x, i) => { for (let a = 0; a < 2; a++) for (let c = 0; c < 2; c++) A[a][c] += w[i] * x[a] * x[c]; });
++  const det = A[0][0] * A[1][1] - A[0][1] * A[1][0]; const Ai = [[A[1][1] / det, -A[0][1] / det], [-A[1][0] / det, A[0][0] / det]];
++  const P = [...Array(k)].map((_, i) => [...Array(k)].map((__, j) => (i === j ? w[i] : 0) - w[i] * w[j] * (X[i][0] * (Ai[0][0] * X[j][0] + Ai[0][1] * X[j][1]) + X[i][1] * (Ai[1][0] * X[j][0] + Ai[1][1] * X[j][1]))));
++  const Py = P.map(r => r.reduce((s, x, j) => s + x * y[j], 0));
++  const score = Py.reduce((s, x) => s + x * x, 0) - P.reduce((s, r, i) => s + r[i], 0);
++  assert.ok(t2 > 0 ? Math.abs(score) < 1e-6 : score <= 1e-9, `REML score ${score} at tau2=${t2}`);
++  assert.notStrictEqual(t2, apiDl.state.tau2ByTreatment.A);
++});
++
++test('sigmoid Emax: the reported fit is a local minimum of the weighted SSE', async () => {
++  const { api } = await run({ model: 'hill', fb: true });
++  const pts = api.state.data.filter(r => r.treatment === 'A').map(r => ({ dose: r.dose, value: r.value, weight: r.weight }));
++  const f = api.fitModel(pts, 'hill');
++  const sse = (e0, emax, ed50, h) => pts.reduce((s, q) => { const pw = Math.pow(q.dose, h); const pr = e0 + emax * pw / (Math.pow(ed50, h) + pw); return s + q.weight * (q.value - pr) ** 2; }, 0);
++  const base = sse(f.e0, f.emax, f.ed50, f.hill);
++  for (const [i, dlt] of [[0, 1e-4], [1, 1e-4], [2, 1e-4], [3, 1e-4]]) for (const sg of [1, -1]) {
++    const pr = [f.e0, f.emax, f.ed50, f.hill]; pr[i] *= (1 + sg * dlt); if (i === 0) pr[0] += sg * 1e-4;
++    assert.ok(sse(...pr) >= base * (1 - 1e-9), `perturbing parameter ${i} lowers SSE: ${sse(...pr)} < ${base}`);
++  }
++});
++
++test('the same data and settings give identical results on a second click', async () => {
++  const r = await run({ model: 'hill' });
++  const first = JSON.stringify(r.api.state.lastStats);
++  r.again();
++  assert.strictEqual(JSON.stringify(r.api.state.lastStats), first);
++});
++
++test('Emax: the reported fit is a local minimum of the weighted SSE within the page bounds', async () => {
++  const { api } = await run({ model: 'emax' });
++  for (const t of ['A', 'D']) {
++    const pts = api.state.data.filter(r => r.treatment === t).map(r => ({ dose: r.dose, value: r.value, weight: r.weight }));
++    const f = api.fitModel(pts, 'emax');
++    const R = Math.max(...pts.map(p => p.value)) - Math.min(...pts.map(p => p.value)) || 1;
++    const sse = (emax, ed50) => pts.reduce((s, q) => s + q.weight * (q.value - emax * q.dose / (ed50 + q.dose)) ** 2, 0);
++    const base = sse(f.emax, f.ed50);
++    for (const [de, dd] of [[1e-4, 0], [-1e-4, 0], [0, 1e-4], [0, -1e-4]]) {
++      const em = f.emax * (1 + de); if (em > 3 * R || em < -2 * R) continue;
++      assert.ok(sse(em, f.ed50 * (1 + dd)) >= base * (1 - 1e-9), `${t}: perturbation (${de},${dd}) lowers SSE below ${base}`);
++    }
++  }
++});
++
++test('fractional polynomial with free baseline: a treatment observed at one dose only is not fitted', async () => {
++  const csv = CSV + '\nS6,Placebo,0,0.03,0.10\nS6,E,15,0.40,0.12\nS7,Placebo,0,-0.01,0.11\nS7,E,15,0.36,0.13';
++  const { api } = await run({ model: 'fp', fb: true }, csv);
++  assert.ok(!api.state.fits.E, 'E (single dose 15, intercept + slope) is not identifiable and must not be fitted');
++});
++
++test('Emax with free baseline: the bounded least-squares minimum is reached when the baseline bound is active', async () => {
++  const { api } = await run({ model: 'emax', fb: true });
++  // points of one treatment (triptans data set, MBNMAdose) after study offsets; R optim minimum 9.488745 (e0 at its lower bound)
++  const pts = [{"dose": 0.5, "value": -1.0790506745109116, "weight": 19.74566473988439}, {"dose": 1, "value": -0.5832170733772448, "weight": 24.548223350253807}, {"dose": 1, "value": -0.5784433830923907, "weight": 26.053853296193136}, {"dose": 2, "value": -0.0831674598559182, "weight": 29.510185185185193}, {"dose": 1, "value": -0.614612689077322, "weight": 13.913043478260867}, {"dose": 1, "value": -0.5366978811358415, "weight": 17.532467532467535}, {"dose": 2, "value": -0.23896547283055916, "weight": 18.526315789473685}, {"dose": 1, "value": -0.29873282621960623, "weight": 59.78605049208386}, {"dose": 0.5, "value": -1.126939353457682, "weight": 17.601724137931036}, {"dose": 1, "value": -0.3163102967075655, "weight": 29.189189189189182}, {"dose": 2, "value": -0.3215873538084093, "weight": 30.692307692307686}, {"dose": 0.5, "value": -0.7414699936698481, "weight": 7.2437499999999995}, {"dose": 1, "value": -0.8193592085124808, "weight": 6.598684210526316}, {"dose": 2, "value": -0.5008045844916762, "weight": 7.520270270270273}, {"dose": 1, "value": -0.4272428506473692, "weight": 46.85581395348837}, {"dose": 2, "value": -0.3374419800286974, "weight": 50.098654708520186}, {"dose": 1, "value": -0.6160192798234848, "weight": 20.83495145631068}, {"dose": 2, "value": -0.17733661459435013, "weight": 24.569377990430624}, {"dose": 0.5, "value": -0.7922883312488294, "weight": 6.718346253229974}, {"dose": 1, "value": -0.4657708424641993, "weight": 7.82608695652174}];
++  const f = api.fitModel(pts, 'emax');
++  assert.ok(f.sse <= 9.488745 * (1 + 1e-6), `SSE ${f.sse} above the R minimum 9.488745`);
++});
++
++test('sigmoid Emax: a plateau start does not stop the fit above the bounded minimum', async () => {
++  const { api } = await run({ model: 'hill' });
++  // points of one treatment (ssri data set, MBNMAdose) after study offsets; R optim minimum 6.283611 (hill <= 5.5)
++  const pts = [{"dose": 10, "value": 0.1825539136195576, "weight": 67.56569343065694}, {"dose": 10, "value": 0.310999478795532, "weight": 47.37172774869109}, {"dose": 4, "value": 0.24049162989208606, "weight": 33.27536231884058}, {"dose": 10, "value": 0.24957156219920074, "weight": 21.759999999999998}, {"dose": 20, "value": -0.018692424395478635, "weight": 24.76190476190476}, {"dose": 10, "value": 0.30208394367394653, "weight": 30.24793388429752}, {"dose": 20, "value": 0.1670633474979562, "weight": 29.57983193277311}, {"dose": 20, "value": 0.4295673311454122, "weight": 29.79285714285715}, {"dose": 10, "value": 0.20419998308598986, "weight": 19.285714285714285}, {"dose": 20, "value": -0.06985796522814924, "weight": 10.08}, {"dose": 10, "value": 0.18270020155100164, "weight": 74.59692307692308}, {"dose": 28, "value": 0.24129436581705443, "weight": 77.43072289156626}, {"dose": 10, "value": 0.10778797798348666, "weight": 29.185483870967737}, {"dose": 20, "value": 0.3183195422111918, "weight": 31.367187499999996}, {"dose": 10, "value": 0.05244714876114945, "weight": 43.0344827586207}];
++  const f = api.fitModel(pts, 'hill');
++  assert.ok(f.sse <= 6.283611 * (1 + 1e-6), `SSE ${f.sse} above the R minimum 6.283611`);
++});
++
++test('REML of a residual heterogeneity: the score root is found where Fisher scoring oscillates', async () => {
++  const { api } = await run({ model: 'log_linear' });
++  if (!api.residualTau2) assert.fail('residualTau2 is not implemented on this page');
++  // one treatment of the triptans data set (MBNMAdose): R root of the score 0.001540319666 (metafor does not converge)
++  const y = [-0.7804026841093441, -0.8105742335976154, -0.5056006640357733, -0.5344641225658187, -0.7112939032008663, -0.4927914261652507, -0.7804026841093441, -0.8060469048177038, -0.5120064887211052, -0.8185841830771561, -0.4982865279524228, -1.0840938470247514, -0.10758425515754166, -0.7804026841093441, -0.7804026841093441, -0.42961774752699355, -0.8595522645368782, -0.45220568832900837, -0.7528126364505292, -0.5653255363556792, -0.8307462678527983, -0.48095731785497253, -0.8336719226273046, -0.5359788259383313, -0.7804026841093441, -0.7804026841093441, -0.5359788259383313, -0.35963914592977053, -0.5359788259383313, -0.5359788259383313, -0.5062948397085141, -0.842767076329727, -0.41788388236446106, -0.5359788259383313, -0.7804026841093441, -0.5359788259383313, -0.6953914129411853, -0.6953914129411853, -0.7804026841093441]; const v = [0.13392857142857142, 0.04083333333333334, 0.04111295681063123, 0.030985333608758513, 0.03544494720965309, 0.03011690112938379, 0.027747084100675258, 0.009286898839137645, 0.00868143638311066, 0.00924116593388699, 0.00912276336795837, 0.03647214854111406, 0.05144855144855146, 0.040106951871657755, 0.008145131432802665, 0.009066509557475778, 0.03449301219149569, 0.03650793650793652, 0.03282216841538876, 0.03491196114146935, 0.03617992177314211, 0.03954175905395417, 0.006344895495838892, 0.02319711538461539, 0.009270911321025217, 0.030612244897959186, 0.011720169594185342, 0.049697493517718225, 0.09523809523809526, 0.08035714285714286, 0.09065934065934064, 0.11923076923076927, 0.08627450980392157, 0.03867102396514161, 0.040865384615384616, 0.043494019572308806, 0.014801148011480117, 0.015766550522648082, 0.041666666666666664]; const d = [1, 1, 2, 0.5, 1, 2, 1, 1, 2, 1, 2, 1, 2, 1, 1, 0.5, 1, 2, 1, 2, 1, 2, 2, 2, 1, 1, 2, 2, 2, 2, 0.5, 1, 2, 2, 1, 2, 1.7, 1.7, 1];
++  const pos = (x) => Math.pow(Math.max(x, 0), 3);
++  const X = d.map(x => [x, pos(x - 0.5) - pos(x - 1) * 1.5 + pos(x - 2) * 0.5]);
++  const t2 = api.residualTau2(y, v, X, 'reml');
++  assert.ok(Math.abs(t2 - 0.001540319666) < 1e-8, `REML ${t2}`);
++});
++
++test('restricted cubic spline with free baseline: columns of very different scale are not treated as singular', async () => {
++  const csv = CSV.split('\n').map((l, i) => { if (!i) return l; const c = l.split(','); c[2] = String(Number(c[2]) * 100); return c.join(','); }).join('\n');
++  const { api } = await run({ model: 'rcs', fb: true }, csv);
++  assert.ok(api.state.fits.A, 'A (5 doses, 4 knots) must be fitted when doses are in large units');
++});
++
++test('sigmoid Emax: the profile grid start reaches the bounded minimum for a treatment with few doses', async () => {
++  const { api } = await run({ model: 'hill' });
++  // points of one treatment (ssri data set, MBNMAdose) after study offsets; R optim minimum 1.96409943
++  const pts = [{"dose": 100, "value": 0.280370187346591, "weight": 7.40093996546894}, {"dose": 50, "value": 0.35241951225929047, "weight": 5.275307300169281}, {"dose": 50, "value": 0.22200989873204574, "weight": 11.987236130222172}, {"dose": 100, "value": 0.0933925209099522, "weight": 11.598834283895863}, {"dose": 200, "value": -0.23557121051513263, "weight": 10.843111136208519}];
++  const f = api.fitModel(pts, 'hill');
++  assert.ok(f.sse <= 1.96409943 * (1 + 1e-6), `SSE ${f.sse} above the R minimum 1.96409943`);
++});
+diff --git a/tests/p61_page.cjs b/tests/p61_page.cjs
+new file mode 100644
+index 0000000..afab94e
+--- /dev/null
++++ b/tests/p61_page.cjs
+@@ -0,0 +1,184 @@
++'use strict';
++// Loads the page's own scripts (index.html order) in a Node vm context with a minimal simulated document.
++// No statistics are computed here: every number comes from the page scripts.
++// The only source change is ONE appended line inside the app.js closure that exposes the page's own `state`
++// object and two of its functions for reading: window.__p61 = { state, fitModel, predictModel };
++const fs = require('node:fs');
++const path = require('node:path');
++const vm = require('node:vm');
++
++const SHIM_ANCHOR = '  init();\n})();';
++const SHIM = "  window.__p61 = { state, fitModel, predictModel, residualTau2: typeof residualTau2 === 'function' ? residualTau2 : null };\n";
++// CDN libraries replaced by inert stubs (drawing / docx export only; no engine code)
++const STUB_SRC = new Set([
++  'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js',
++  'https://cdn.jsdelivr.net/npm/docx@7.1.0/build/index.js'
++]);
++
++function scriptsOf(html) {
++  const out = [];
++  const re = /<script([^>]*)>([\s\S]*?)<\/script>/gi;
++  let m;
++  while ((m = re.exec(html))) {
++    const src = (m[1].match(/\bsrc\s*=\s*"([^"]+)"/i) || [])[1];
++    if (src) out.push({ src, defer: /\bdefer\b/i.test(m[1]) }); else out.push({ code: m[2] });
++  }
++  return out;
++}
++
++// Universal no-op object: any property is a callable no-op returning another no-op (canvas contexts, charts).
++function noop() {
++  const f = function () { return p; };
++  const p = new Proxy(f, {
++    get(t, k) {
++      if (k === Symbol.toPrimitive) return () => 0;
++      if (k === 'then') return undefined;
++      if (k === 'length') return 0;
++      if (k === 'measureText') return () => ({ width: 10 });
++      return p;
++    },
++    set() { return true; },
++    apply() { return p; },
++    construct() { return p; }
++  });
++  return p;
++}
++
++function attrDefaults(html) {
++  // initial value / checked state of every element with an id, as the browser would parse them
++  const d = new Map();
++  const tagRe = /<(input|select|textarea|button|canvas|div|span|table|tbody|section|p|label|h\d|ul|li|a|form|output)\b([^>]*)>/gi;
++  let m;
++  while ((m = tagRe.exec(html))) {
++    const attrs = m[2];
++    const id = (attrs.match(/\bid\s*=\s*"([^"]+)"/) || [])[1];
++    if (!id) continue;
++    const e = { tag: m[1].toLowerCase(), checked: /\schecked(\s|\/|$|=)/.test(attrs), value: (attrs.match(/\bvalue\s*=\s*"([^"]*)"/) || [])[1] };
++    if (e.tag === 'select') {
++      const end = html.indexOf('</select>', m.index);
++      const body = html.slice(m.index, end);
++      const opts = [...body.matchAll(/<option([^>]*)value\s*=\s*"([^"]*)"([^>]*)>/g)];
++      const sel = opts.find(o => /\bselected\b/.test(o[1] + o[3]));
++      e.value = sel ? sel[2] : (opts[0] ? opts[0][2] : '');
++    }
++    if (!d.has(id)) d.set(id, e);
++  }
++  return d;
++}
++
++function makeElement(tag, init) {
++  const listeners = {};
++  const el = {
++    tagName: String(tag || 'div').toUpperCase(), id: '', value: '', checked: false, disabled: false, hidden: false,
++    innerHTML: '', textContent: '', innerText: '', className: '', style: {}, dataset: {}, children: [], childNodes: [],
++    options: [], files: [], width: 800, height: 400, clientWidth: 800, clientHeight: 400, offsetWidth: 800, offsetHeight: 400,
++    parentNode: null, parentElement: null, max: '', min: '', title: '', href: '', src: '', type: '',
++    classList: { add() {}, remove() {}, toggle() {}, contains() { return false; } },
++    _listeners: listeners,
++    addEventListener(t, fn) { (listeners[t] = listeners[t] || []).push(fn); },
++    removeEventListener() {}, dispatchEvent() { return true; },
++    setAttribute() {}, getAttribute() { return null; }, removeAttribute() {}, hasAttribute() { return false; },
++    querySelectorAll() { return []; }, querySelector() { return null; }, closest() { return null; },
++    appendChild(c) { this.children.push(c); return c; }, removeChild(c) { return c; }, insertBefore(c) { return c; },
++    prepend() {}, append() {}, remove() {}, replaceChildren() {}, insertAdjacentHTML() {}, after() {}, before() {},
++    focus() {}, blur() {}, click() { (listeners.click || []).forEach(fn => fn({ target: el, preventDefault() {} })); },
++    scrollIntoView() {}, select() {}, cloneNode() { return makeElement(tag); },
++    getBoundingClientRect() { return { left: 0, top: 0, width: 800, height: 400, right: 800, bottom: 400 }; },
++    getContext() { return noop(); }, toDataURL() { return 'data:,'; }, toBlob(cb) { if (cb) cb(null); }
++  };
++  if (init) Object.assign(el, init);
++  return el;
++}
++
++function makeDocument(html) {
++  const defaults = attrDefaults(html);
++  const els = new Map();
++  const body = makeElement('body');
++  const doc = {
++    readyState: 'complete', body, head: makeElement('head'), documentElement: makeElement('html'),
++    getElementById(id) {
++      if (!defaults.has(id)) return null;
++      if (!els.has(id)) {
++        const d = defaults.get(id);
++        els.set(id, makeElement(d.tag, { id, value: d.value === undefined ? '' : d.value, checked: d.checked }));
++      }
++      return els.get(id);
++    },
++    querySelectorAll() { return []; }, querySelector() { return null; }, getElementsByTagName() { return []; },
++    getElementsByClassName() { return []; },
++    addEventListener() {}, removeEventListener() {},
++    createElement(t) { return makeElement(t); }, createElementNS(ns, t) { return makeElement(t); },
++    createTextNode() { return makeElement('#text'); }, createDocumentFragment() { return makeElement('#fragment'); },
++    execCommand() { return true; }, title: ''
++  };
++  return doc;
++}
++
++async function loadPage(pageDir) {
++  const pageFile = path.join(pageDir, 'index.html');
++  const html = fs.readFileSync(pageFile, 'utf8');
++  const document = makeDocument(html);
++  const consoleErrors = [];
++  const quietConsole = {
++    log() {}, info() {}, debug() {}, warn() {}, table() {}, group() {}, groupEnd() {}, groupCollapsed() {}, time() {}, timeEnd() {},
++    error(...a) { consoleErrors.push(a.map(String).join(' ')); }
++  };
++  const sandbox = {
++    document, console: quietConsole, Math, JSON, Number, String, Array, Object, Set, Map, WeakMap, Date, Promise, Symbol, Error,
++    TypeError, RangeError, Proxy, Reflect, Uint8Array, Uint32Array, Float64Array, Float32Array, Int32Array, ArrayBuffer, DataView,
++    BigInt, Intl, RegExp, isFinite, isNaN, parseFloat, parseInt, encodeURIComponent, decodeURIComponent, escape, unescape,
++    WebAssembly, TextEncoder, TextDecoder, structuredClone,
++    atob: (s) => Buffer.from(s, 'base64').toString('latin1'), btoa: (s) => Buffer.from(s, 'latin1').toString('base64'),
++    alert() {}, confirm() { return true; }, prompt() { return null; },
++    setTimeout() { return 0; }, clearTimeout() {}, setInterval() { return 0; }, clearInterval() {},
++    requestAnimationFrame() { return 0; }, cancelAnimationFrame() {}, queueMicrotask,
++    fetch: () => Promise.reject(new Error('no network in harness')),
++    localStorage: { getItem() { return null; }, setItem() {}, removeItem() {}, clear() {} },
++    sessionStorage: { getItem() { return null; }, setItem() {}, removeItem() {}, clear() {} },
++    navigator: { userAgent: 'node', language: 'en', clipboard: { writeText: () => Promise.resolve() }, hardwareConcurrency: 1 },
++    location: { href: 'file://' + pageFile, hash: '', search: '', pathname: '/index.html', origin: 'null' },
++    history: { replaceState() {}, pushState() {} },
++    performance: { now: () => 0 }, getComputedStyle: () => ({ getPropertyValue: () => '' }),
++    matchMedia: () => ({ matches: false, addEventListener() {}, addListener() {} }),
++    Blob: function () {}, URL: { createObjectURL: () => 'blob:', revokeObjectURL() {} }, FileReader: function () {},
++    Worker: undefined, Image: function () {}, MutationObserver: function () { return { observe() {}, disconnect() {} }; },
++    ResizeObserver: function () { return { observe() {}, disconnect() {} }; },
++    IntersectionObserver: function () { return { observe() {}, disconnect() {} }; },
++    CustomEvent: function () {}, Event: function () {}, HTMLElement: function () {}, HTMLCanvasElement: function () {},
++    Chart: function () { return noop(); }, docx: noop(), Plotly: noop(), innerWidth: 1920, innerHeight: 1080, devicePixelRatio: 1,
++    addEventListener() {}, removeEventListener() {}, scrollTo() {}, open() { return null; }, print() {}
++  };
++  sandbox.window = sandbox; sandbox.globalThis = sandbox; sandbox.self = sandbox;
++  const ctx = vm.createContext(sandbox);
++  const loaded = [];
++  const deferred = [];
++  for (const s of scriptsOf(html)) {
++    if (s.src && STUB_SRC.has(s.src)) { loaded.push('STUB ' + s.src); continue; }
++    if (s.src && s.defer) { deferred.push(s); continue; }
++    runScript(s);
++  }
++  for (const s of deferred) runScript(s);
++  function runScript(s) {
++    if (s.src) {
++      const f = path.resolve(pageDir, s.src);
++      if (!fs.existsSync(f)) throw new Error('script not found: ' + f);
++      let code = fs.readFileSync(f, 'utf8');
++      if (path.basename(f) === 'app.js') {
++        const n = code.split(SHIM_ANCHOR).length - 1;
++        if (n !== 1) throw new Error('shim anchor found ' + n + ' times in app.js');
++        code = code.replace(SHIM_ANCHOR, SHIM + SHIM_ANCHOR);
++      }
++      vm.runInContext(code, ctx, { filename: f });
++      loaded.push(s.src);
++    } else {
++      vm.runInContext(s.code, ctx, { filename: pageFile + '#inline' });
++      loaded.push('inline');
++    }
++  }
++  // init() is async (WASM instantiation); wait for it to finish
++  for (let i = 0; i < 20000 && !(sandbox.__p61 && sandbox.__p61.state.wasm); i++) await new Promise(r => (i < 200 ? setImmediate(r) : setTimeout(r, 1)));
++  if (!sandbox.__p61 || !sandbox.__p61.state.wasm) throw new Error('page init did not complete (WASM not ready)');
++  return { ctx: sandbox, document, consoleErrors, loaded };
++}
++
++module.exports = { loadPage };

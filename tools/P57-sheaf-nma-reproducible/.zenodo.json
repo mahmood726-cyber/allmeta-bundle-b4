@@ -1,0 +1,8 @@
+{
+  "title": "sheaf-nma-reproducible: validation archive for sheaf-Laplacian inconsistency localisation in network meta-analysis",
+  "creators": [{"name": "Ahmad, Mahmood"}],
+  "version": "<RELEASE>",
+  "license": "MIT",
+  "upload_type": "software",
+  "description": "Validation of the sheaf-nma engine (Python package and web page) against netmeta 3.7-0. <RELEASE>"
+}

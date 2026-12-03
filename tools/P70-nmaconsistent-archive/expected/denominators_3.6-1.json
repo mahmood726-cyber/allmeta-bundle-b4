@@ -1,0 +1,14 @@
+{
+  "netmeta": "3.6.1",
+  "networks_included": 44,
+  "networks_C": 32,
+  "networks_R": 12,
+  "excluded": {
+    "Dong2013": "netmeta error: After removing comparisons with missing treatment effects or standard errors,\n  study '33' has a wrong number of comparisons.\n  Please check data and consider to \n   (i) remove study from network meta-analysis or\n  (ii) use argument 'allstudies = TRUE' in pairwise()."
+  },
+  "A1": 132,
+  "A2": 1925,
+  "A3": 44,
+  "split_comparisons": 275,
+  "total": 2101
+}

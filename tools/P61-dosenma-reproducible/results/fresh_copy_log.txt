@@ -1,0 +1,43 @@
+fresh copy of commit 5f75c2a87346a42f0e423193edb7c6f6654ad450 at <fresh copy outside the lane>
+verify_archive: 67 files listed, 0 problems
+versions: R 4.6.0; jsonlite 2.0.0; metafor 5.2-1; netmeta 3.7-0; MBNMAdose 0.5.1; Hmisc 5.3-0 
+archive copy commit: 5f75c2a87346a42f0e423193edb7c6f6654ad450 
+oracle self-checks (app-independent): 25/25
+original  3449/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    104
+    Q1 fitted   5316    238
+    Q1 target    178     66
+           Q2     64      0
+      Q3 tau2    320      0
+   Q3 tau2 DL    420    254
+   Q3 tau2 EB    420    254
+   Q3 tau2 PM    420    278
+ Q3 tau2 REML    420    253
+   Q3 tau2 SJ    420     26
+  Q4 SSE emax   1344    474
+  Q4 SSE hill   1344    432
+           Q5   1334   1070
+fixed     12132/12132 gated checks passed (306 non-identified targets listed, not gated)
+     quantity checks passed
+           Q0    132    132
+    Q1 fitted   5316   5316
+    Q1 target    178    178
+           Q2     64     64
+   Q3 tau2 DL    484    484
+   Q3 tau2 EB    484    484
+   Q3 tau2 PM    484    484
+ Q3 tau2 REML    484    484
+   Q3 tau2 SJ    484    484
+  Q4 SSE emax   1344   1344
+  Q4 SSE hill   1344   1344
+           Q5   1334   1334
+pre-registered O3 (metafor everywhere), original: Q3 936/2420; all gated 3320/12132
+pre-registered O3 (metafor everywhere), fixed: Q3 1717/2420; all gated 11429/12132
+planted P1 (Q1 target x (1+1e-8); gout|fp|fb0|fe|ma1 Febu): REJECTED (1 failing gated checks vs 0)
+planted P2 (one configuration dropped; gout|fp|fb0|fe|ma1): REJECTED (1 failing gated checks vs 0)
+planted P3 (Q3 REML tau2 x (1+1e-6); osteopain|log_linear|fb0|reml|ma0 Placebo): REJECTED (1 failing gated checks vs 0)
+PLANTED DEFECTS (on fixed capture): 3/3 rejected
+expected/paper_values.json gate counts: MATCH 
+GATE PASS
+fresh validate exit=0

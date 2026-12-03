@@ -1,0 +1,24 @@
+"network","check","pass"
+"S01","Q = Q_within + Q_between",TRUE
+"S02","Q = Q_within + Q_between",TRUE
+"S03","Q = Q_within + Q_between",TRUE
+"S04","Q = Q_within + Q_between",TRUE
+"S05","Q = Q_within + Q_between",TRUE
+"S06","Q = Q_within + Q_between",TRUE
+"S07","Q = Q_within + Q_between",TRUE
+"S08","Q = Q_within + Q_between",TRUE
+"S09","Q = Q_within + Q_between",TRUE
+"S11","Q = Q_within + Q_between",TRUE
+"R01","Q = Q_within + Q_between",TRUE
+"R02","Q = Q_within + Q_between",TRUE
+"R04","Q = Q_within + Q_between",TRUE
+"R05","Q = Q_within + Q_between",TRUE
+"R06","Q = Q_within + Q_between",TRUE
+"R07","Q = Q_within + Q_between",FALSE
+"R08","Q = Q_within + Q_between",TRUE
+"R09","Q = Q_within + Q_between",TRUE
+"R10","Q = Q_within + Q_between",TRUE
+"R11","Q = Q_within + Q_between",TRUE
+"R12","Q = Q_within + Q_between",TRUE
+"R13","Q = Q_within + Q_between",TRUE
+"S01","loop-free: between-designs df = 0",TRUE

@@ -1,0 +1,323 @@
+[
+  {
+    "id": "C_tri_none_d0_s1",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_tri_none_d06_s1",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_tri_one_d0_s1",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_tri_one_d06_s1",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_sqd_none_d0_s1",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_sqd_none_d06_s1",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_sqd_one_d0_s1",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_sqd_one_d06_s1",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_k4_none_d0_s1",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_k4_none_d06_s1",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_k4_one_d0_s1",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_k4_one_d06_s1",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_bow_none_d0_s1",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_bow_none_d06_s1",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_bow_one_d0_s1",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 1
+  },
+  {
+    "id": "C_bow_one_d06_s1",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 1
+  },
+  {
+    "id": "C_tri_none_d0_s2",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_tri_none_d06_s2",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_tri_one_d0_s2",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_tri_one_d06_s2",
+    "kind": "C",
+    "topology": "tri",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_sqd_none_d0_s2",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_sqd_none_d06_s2",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_sqd_one_d0_s2",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_sqd_one_d06_s2",
+    "kind": "C",
+    "topology": "sqd",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_k4_none_d0_s2",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_k4_none_d06_s2",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_k4_one_d0_s2",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_k4_one_d06_s2",
+    "kind": "C",
+    "topology": "k4",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_bow_none_d0_s2",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "none",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_bow_none_d06_s2",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "none",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "C_bow_one_d0_s2",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "one",
+    "delta": 0,
+    "seed": 2
+  },
+  {
+    "id": "C_bow_one_d06_s2",
+    "kind": "C",
+    "topology": "bow",
+    "multiarm": "one",
+    "delta": 0.6,
+    "seed": 2
+  },
+  {
+    "id": "Senn2013",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "smokingcessation",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "parkinson",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Franchini2012",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Stowe2010",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Woods2010",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Baker2009",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Dogliotti2014",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Dong2013",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Gurusamy2011",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Linde2015",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "Linde2016",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  },
+  {
+    "id": "dietaryfat",
+    "kind": "R",
+    "source": "netmeta data set (regenerated from the package, not redistributed)"
+  }
+]

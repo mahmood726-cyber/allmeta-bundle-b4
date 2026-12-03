@@ -1,0 +1,99 @@
+{
+  "sample__split": {
+    "nodes": [],
+    "n_studies": 0
+  },
+  "alog_pcfb__split": {
+    "nodes": {
+      "alogliptin@12.5": -0.670810009861776,
+      "alogliptin@25": -0.732351455969092,
+      "alogliptin@50": -0.807461402911804,
+      "alogliptin@6.25": -0.49275314455361
+    },
+    "n_studies": 14
+  },
+  "gout__split": {
+    "nodes": [],
+    "n_studies": 0
+  },
+  "osteopain__split": {
+    "nodes": {
+      "Celebrex@100": -0.593485769904058,
+      "Celebrex@200": -0.80540250743147,
+      "Celebrex@400": -0.909609363680647,
+      "Etoricoxib@30": -1.08811627500589,
+      "Etoricoxib@60": -1.49042849688821,
+      "Lumiracoxib@200": -0.742051708539996,
+      "Lumiracoxib@400": -0.906627489183087,
+      "Naproxcinod@1500": -1.0117615773385,
+      "Naproxcinod@750": -0.712834475974465,
+      "Naproxen@1000": -1.12641255622862,
+      "Rofecoxib@12.5": -0.842227999901005,
+      "Rofecoxib@25": -1.15172128315637,
+      "Tramadol@100": -0.100385640435669,
+      "Tramadol@200": -0.246875994968556,
+      "Tramadol@300": -0.610890627268612
+    },
+    "n_studies": 18
+  },
+  "psoriasis75__split": {
+    "nodes": {
+      "Adalimumab@20": 3.53454640691532,
+      "Brodalumab@105": 4.4711753284254,
+      "Brodalumab@70": 3.40491957878163,
+      "Etanercept@100": 3.04238675751982,
+      "Guselkumab@12.5": 4.2057276973559,
+      "Infliximab@57.62": 4.89698269767915,
+      "Ixekizumab@20": 4.5986757023127,
+      "Ixekizumab@40": 5.14569155067642,
+      "Secukinumab@37.5": 3.96136694969463,
+      "Secukinumab@75": 4.50114576704943,
+      "Tildrakizumab@16.7": 3.62361216742237,
+      "Tildrakizumab@8.3": 3.56011219526957,
+      "Ustekinumab@3.75": 3.66078313390413,
+      "Ustekinumab@5.62": 3.49122910067037,
+      "Ustekinumab@7.5": 3.92345687018451
+    },
+    "n_studies": 27
+  },
+  "ssri__split": {
+    "nodes": {
+      "citalopram@10": -0.174775529270394,
+      "citalopram@20": 0.472998740000826,
+      "citalopram@40": 0.515582810043698,
+      "escitalopram@10": 0.388787232941204,
+      "escitalopram@20": 0.39637541176864,
+      "fluoxetine@20": 0.206739616901378,
+      "fluoxetine@40": 0.163662551964962,
+      "fluoxetine@60": -0.0354050920483835,
+      "paroxetine@12.5": 0.256862799903344,
+      "paroxetine@20": 0.48022201729213,
+      "paroxetine@25": 0.530645201702309,
+      "paroxetine@30": 0.635133810570264,
+      "sertraline@100": 0.615952698423207,
+      "sertraline@50": 0.768145549458344
+    },
+    "n_studies": 59
+  },
+  "triptans__split": {
+    "nodes": {
+      "almotriptan@1": 0.987096066942363,
+      "almotriptan@2": 1.35770869657757,
+      "eletriptan@0.5": 1.10810232269706,
+      "eletriptan@1": 1.68931633483122,
+      "eletriptan@2": 1.94857554652134,
+      "frovatriptan@1": 1.1429913714897,
+      "naratriptan@1": 0.525550588243745,
+      "rizatriptan@0.5": 1.20078351768895,
+      "rizatriptan@1": 1.50162675855167,
+      "sumatriptan@0.5": 0.981100995646599,
+      "sumatriptan@1": 1.13100709831718,
+      "sumatriptan@1.7": 1.09539440818515,
+      "sumatriptan@2": 1.38662256437348,
+      "zolmitriptan@0.4": 0.871104323225365,
+      "zolmitriptan@1": 1.18931555222955,
+      "zolmitriptan@2": 1.48445727694337
+    },
+    "n_studies": 69
+  }
+}

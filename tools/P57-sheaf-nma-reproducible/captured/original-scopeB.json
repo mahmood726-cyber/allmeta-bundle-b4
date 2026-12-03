@@ -1,0 +1,1280 @@
+{
+ "engine": "sheaf_nma.html inline script",
+ "networks": {
+  "S01": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 0,
+   "df": 0,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 1.1102230246251565e-16
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 4.440892098500626e-16
+    }
+   ]
+  },
+  "S02": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 3,
+   "n_rows_parsed": 3,
+   "ok": true,
+   "gii": 13.053605230145074,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 2.557155823190807
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -2.033427472970963
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 1.5426380127020547
+    }
+   ]
+  },
+  "S03": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": true,
+   "gii": 1.8780753125690126,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -0.6713696631862196
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.913776840640546
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -0.7696427570186164
+    }
+   ]
+  },
+  "S04": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 1.2879757309382207,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 0.7909545061628505
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.05479898199478672
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": -0.6160439047882562
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 0.5770588086649979
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": 0.22661090943849366
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 1.5720864378292017
+    }
+   ]
+  },
+  "S05": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 20,
+   "n_rows_parsed": 20,
+   "ok": true,
+   "gii": 3.6337693067315002,
+   "df": 6,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -1.935288915685699
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -1.2320967609485223
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": -0.3065858350163748
+    },
+    {
+     "treat1": "A",
+     "treat2": "E",
+     "resid": 2.9574909212771363
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 0.30317767794342565
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": -1.1421235897488489
+    },
+    {
+     "treat1": "B",
+     "treat2": "E",
+     "resid": -1.0048402979331912
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 0.2650665119927294
+    },
+    {
+     "treat1": "C",
+     "treat2": "E",
+     "resid": -1.7413901789971247
+    },
+    {
+     "treat1": "D",
+     "treat2": "E",
+     "resid": -1.4797620642866203
+    }
+   ]
+  },
+  "S06": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 15,
+   "n_rows_parsed": 15,
+   "ok": true,
+   "gii": 1.4071736804101809,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -0.5017683056092375
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -0.6964534735384946
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": -0.36940692844538026
+    },
+    {
+     "treat1": "D",
+     "treat2": "E",
+     "resid": 1.3576702817697937
+    },
+    {
+     "treat1": "E",
+     "treat2": "F",
+     "resid": 0.5643805777376096
+    },
+    {
+     "treat1": "A",
+     "treat2": "F",
+     "resid": -0.6387320967440219
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 0.8089060872948259
+    },
+    {
+     "treat1": "B",
+     "treat2": "E",
+     "resid": 0.3523335197328583
+    }
+   ]
+  },
+  "S07": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 11,
+   "n_rows_parsed": 11,
+   "ok": true,
+   "gii": 2.5169422983690355,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -0.8523180092085786
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.44039410829132436
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -2.303120671283673
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 0.5477618568857777
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": 0.5117851634156491
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": -0.8741292832428318
+    }
+   ]
+  },
+  "S08": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 13,
+   "n_rows_parsed": 13,
+   "ok": true,
+   "gii": 4.717102655243444,
+   "df": 4,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 0.5955920054692242
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0.4553108206758645
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": -2.3205482274818436
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": -1.343375880727608
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": 1.2460012411749115
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 1.0064955248990952
+    },
+    {
+     "treat1": "C",
+     "treat2": "E",
+     "resid": -1.8482492459914894
+    },
+    {
+     "treat1": "A",
+     "treat2": "E",
+     "resid": 2.266096290456599
+    }
+   ]
+  },
+  "S09": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 6,
+   "n_rows_parsed": 6,
+   "ok": true,
+   "gii": 16.666666666666654,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": -2.5000000000000013
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": -2.4999999999999987
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -2.500000000000001
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": -2.4999999999999973
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 4.9999999999999964
+    }
+   ]
+  },
+  "S10": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 5,
+   "n_rows_parsed": 5,
+   "ok": true,
+   "gii": 0,
+   "df": 0,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 2.40607160135462
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 2.2533933759442184
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 3.5948608964451316
+    },
+    {
+     "treat1": "D",
+     "treat2": "E",
+     "resid": 0.8901904427650547
+    }
+   ]
+  },
+  "S11": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 3,
+   "n_rows_parsed": 2,
+   "ok": true,
+   "gii": 0,
+   "df": 0,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 0
+    },
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": 0
+    }
+   ]
+  },
+  "R01": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 74,
+   "n_rows_parsed": 74,
+   "ok": true,
+   "gii": 0.6506654036834508,
+   "df": 9,
+   "edges": [
+    {
+     "treat1": "Fluticasone",
+     "treat2": "Placebo",
+     "resid": 0.4236605691280775
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "Salmeterol",
+     "resid": 0.587798450461833
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "Tiotropium",
+     "resid": -0.12724219546684346
+    },
+    {
+     "treat1": "Salmeterol",
+     "treat2": "Tiotropium",
+     "resid": -0.38320531990505335
+    },
+    {
+     "treat1": "Fluticasone",
+     "treat2": "Fluticasone+Salmeterol",
+     "resid": -0.27036501561507476
+    },
+    {
+     "treat1": "Fluticasone",
+     "treat2": "Salmeterol",
+     "resid": -0.18791290347852652
+    },
+    {
+     "treat1": "Fluticasone+Salmeterol",
+     "treat2": "Salmeterol",
+     "resid": -0.7379893642926436
+    },
+    {
+     "treat1": "Fluticasone+Salmeterol",
+     "treat2": "Placebo",
+     "resid": 0.35840190800206173
+    },
+    {
+     "treat1": "Formoterol",
+     "treat2": "Placebo",
+     "resid": -0.8166808555751487
+    },
+    {
+     "treat1": "Budesonide",
+     "treat2": "Budesonide+Formoterol",
+     "resid": 0.06390737828139836
+    },
+    {
+     "treat1": "Budesonide",
+     "treat2": "Formoterol",
+     "resid": -0.42806311740451175
+    },
+    {
+     "treat1": "Budesonide",
+     "treat2": "Placebo",
+     "resid": 0.3485578241180073
+    },
+    {
+     "treat1": "Budesonide+Formoterol",
+     "treat2": "Formoterol",
+     "resid": -0.32342099621661946
+    },
+    {
+     "treat1": "Budesonide+Formoterol",
+     "treat2": "Placebo",
+     "resid": 0.37041814417214347
+    },
+    {
+     "treat1": "Formoterol",
+     "treat2": "Tiotropium",
+     "resid": 1.7472785816022034
+    },
+    {
+     "treat1": "Fluticasone+Salmeterol",
+     "treat2": "Tiotropium",
+     "resid": 0.34042938601271466
+    }
+   ]
+  },
+  "R02": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 27,
+   "n_rows_parsed": 27,
+   "ok": true,
+   "gii": 0.8816329997039372,
+   "df": 4,
+   "edges": [
+    {
+     "treat1": "Aspirin",
+     "treat2": "VKAs",
+     "resid": -0.9783513962872146
+    },
+    {
+     "treat1": "Placebo/Control",
+     "treat2": "VKAs",
+     "resid": 0.5122798173145737
+    },
+    {
+     "treat1": "Aspirin",
+     "treat2": "Placebo/Control",
+     "resid": 0.38355827704560763
+    },
+    {
+     "treat1": "Aspirin+Clopidogtrel",
+     "treat2": "VKAs",
+     "resid": 1.2482255592711575
+    },
+    {
+     "treat1": "Aspirin",
+     "treat2": "Aspirin+Clopidogtrel",
+     "resid": 0.6021393830946762
+    },
+    {
+     "treat1": "Dabigatran 110mg",
+     "treat2": "Dabigatran 150mg",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "Dabigatran 110mg",
+     "treat2": "VKAs",
+     "resid": -1.1102230246251565e-15
+    },
+    {
+     "treat1": "Dabigatran 150mg",
+     "treat2": "VKAs",
+     "resid": -8.881784197001252e-16
+    },
+    {
+     "treat1": "Rivaroxaban",
+     "treat2": "VKAs",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "Apixaban",
+     "treat2": "VKAs",
+     "resid": -0.23623887880099836
+    },
+    {
+     "treat1": "Apixaban",
+     "treat2": "Aspirin",
+     "resid": 0.42821173469672047
+    }
+   ]
+  },
+  "R03": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 70,
+   "n_rows_parsed": 70,
+   "ok": true,
+   "gii": 1.108712957172914,
+   "df": 5,
+   "edges": [
+    {
+     "treat1": "Placebo",
+     "treat2": "TIO-SMI",
+     "resid": 0
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "TIO-HH",
+     "resid": -0.20683058500079143
+    },
+    {
+     "treat1": "LABA",
+     "treat2": "TIO-HH",
+     "resid": 1.5095886364314675
+    },
+    {
+     "treat1": "LABA",
+     "treat2": "Placebo",
+     "resid": -0.15738492471555587
+    },
+    {
+     "treat1": "LABA-ICS",
+     "treat2": "TIO-HH",
+     "resid": -1.688486643475219
+    },
+    {
+     "treat1": "ICS",
+     "treat2": "Placebo",
+     "resid": -0.2564730305897124
+    },
+    {
+     "treat1": "LABA",
+     "treat2": "LABA-ICS",
+     "resid": -0.3783083709142985
+    },
+    {
+     "treat1": "LABA-ICS",
+     "treat2": "Placebo",
+     "resid": 0.17302065378616893
+    },
+    {
+     "treat1": "ICS",
+     "treat2": "LABA-ICS",
+     "resid": -0.034317353951291985
+    },
+    {
+     "treat1": "ICS",
+     "treat2": "LABA",
+     "resid": 0.3258242128285378
+    }
+   ]
+  },
+  "R04": {
+   "study_labels_relabelled": 2,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": true,
+   "gii": 0.18768570282001834,
+   "df": 2,
+   "edges": [
+    {
+     "treat1": "Placebo",
+     "treat2": "Ropinirole",
+     "resid": -0.3054334513287599
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "Pramipexole",
+     "resid": -0.07662805291216213
+    },
+    {
+     "treat1": "Bromocriptine",
+     "treat2": "Placebo",
+     "resid": -0.4754527187982869
+    },
+    {
+     "treat1": "Bromocriptine",
+     "treat2": "Ropinirole",
+     "resid": 0.1580683759043379
+    },
+    {
+     "treat1": "Bromocriptine",
+     "treat2": "Cabergoline",
+     "resid": 0
+    },
+    {
+     "treat1": "Bromocriptine",
+     "treat2": "Pramipexole",
+     "resid": 0.15864758013474933
+    }
+   ]
+  },
+  "R05": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 13,
+   "n_rows_parsed": 13,
+   "ok": true,
+   "gii": 0.5254803860326012,
+   "df": 2,
+   "edges": [
+    {
+     "treat1": "Aprotonin",
+     "treat2": "Control/Placebo",
+     "resid": 0.4594173087795588
+    },
+    {
+     "treat1": "Control/Placebo",
+     "treat2": "Tranexamic acid",
+     "resid": 0.4983392577153253
+    },
+    {
+     "treat1": "Control/Placebo",
+     "treat2": "EACA",
+     "resid": 0.1279588028372654
+    },
+    {
+     "treat1": "EACA",
+     "treat2": "Tranexamic acid",
+     "resid": 0.11337516247050883
+    },
+    {
+     "treat1": "Antithrombin III",
+     "treat2": "Control/Placebo",
+     "resid": -4.884981308350689e-15
+    },
+    {
+     "treat1": "Control/Placebo",
+     "treat2": "rFVIIa",
+     "resid": -1.1102230246251565e-16
+    },
+    {
+     "treat1": "Aprotonin",
+     "treat2": "Tranexamic acid",
+     "resid": -0.7498847311353447
+    }
+   ]
+  },
+  "R06": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 73,
+   "n_rows_parsed": 73,
+   "ok": true,
+   "gii": 1.7508666238290607,
+   "df": 9,
+   "edges": [
+    {
+     "treat1": "Placebo",
+     "treat2": "TCA",
+     "resid": -0.14349332744791576
+    },
+    {
+     "treat1": "SNRI",
+     "treat2": "TCA",
+     "resid": 0.6272539473117336
+    },
+    {
+     "treat1": "SSRI",
+     "treat2": "TCA",
+     "resid": 0.7525300612607678
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "SSRI",
+     "resid": 0.45591544310447674
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "rMAO-A",
+     "resid": -0.06620433885727076
+    },
+    {
+     "treat1": "TCA",
+     "treat2": "rMAO-A",
+     "resid": 0.029875574699797625
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "Placebo",
+     "resid": 0.3806146416589271
+    },
+    {
+     "treat1": "SNRI",
+     "treat2": "SSRI",
+     "resid": -0.4425071160050469
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "SSRI",
+     "resid": -0.11635668936189347
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "SSRI",
+     "resid": 2.0784160635048807
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "TCA",
+     "resid": -0.04137822422374604
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "Placebo",
+     "resid": 0.14797410434865643
+    },
+    {
+     "treat1": "Low-dose SARI",
+     "treat2": "TCA",
+     "resid": -1.475595916091867
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "TCA",
+     "resid": -2.233332971778077
+    },
+    {
+     "treat1": "Low-dose SARI",
+     "treat2": "NaSSa",
+     "resid": 1.6060734908802825
+    },
+    {
+     "treat1": "NRI",
+     "treat2": "SSRI",
+     "resid": 8.881784197001252e-16
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "SNRI",
+     "resid": -0.3493616025453492
+    }
+   ]
+  },
+  "R07": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 124,
+   "n_rows_parsed": 124,
+   "ok": true,
+   "gii": 1.3708154744678125,
+   "df": 20,
+   "edges": [
+    {
+     "treat1": "Placebo",
+     "treat2": "SNRI",
+     "resid": 0.05049919345932219
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "TCA",
+     "resid": 0.0628622129740597
+    },
+    {
+     "treat1": "SNRI",
+     "treat2": "TCA",
+     "resid": 0.3469556599810081
+    },
+    {
+     "treat1": "Face-to-face CBT",
+     "treat2": "UC",
+     "resid": -0.6778014911850154
+    },
+    {
+     "treat1": "Ind drug",
+     "treat2": "Other face-to-face",
+     "resid": -7.771561172376096e-16
+    },
+    {
+     "treat1": "Self-help CBT",
+     "treat2": "UC",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "SSRI",
+     "treat2": "TCA",
+     "resid": 0.2551655140620713
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "SSRI",
+     "resid": 0.4885366892314229
+    },
+    {
+     "treat1": "Face-to-face interpsy",
+     "treat2": "UC",
+     "resid": 1.2727384942961544
+    },
+    {
+     "treat1": "Face-to-face PST",
+     "treat2": "Face-to-face PST + SSRI",
+     "resid": -0.43812340204843647
+    },
+    {
+     "treat1": "Face-to-face PST",
+     "treat2": "SSRI",
+     "resid": -0.7015996325468209
+    },
+    {
+     "treat1": "Face-to-face PST + SSRI",
+     "treat2": "SSRI",
+     "resid": -0.5275203764837035
+    },
+    {
+     "treat1": "Face-to-face PST",
+     "treat2": "Placebo",
+     "resid": 0.76854443942647
+    },
+    {
+     "treat1": "Face-to-face PST",
+     "treat2": "TCA",
+     "resid": 1.2997564550424447
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "rMAO-A",
+     "resid": -0.13106311273323729
+    },
+    {
+     "treat1": "TCA",
+     "treat2": "rMAO-A",
+     "resid": 0.059143955261311554
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "Placebo",
+     "resid": 0.601303554273553
+    },
+    {
+     "treat1": "SNRI",
+     "treat2": "SSRI",
+     "resid": -0.09427116059471019
+    },
+    {
+     "treat1": "Face-to-face interpsy",
+     "treat2": "TCA",
+     "resid": 0.367221516233045
+    },
+    {
+     "treat1": "TCA",
+     "treat2": "UC",
+     "resid": 0.22637684551802395
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "SSRI",
+     "resid": 0.005525133789209269
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "Placebo",
+     "resid": -0.006715271098578057
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "SSRI",
+     "resid": 2.0264305553595743
+    },
+    {
+     "treat1": "Hypericum",
+     "treat2": "TCA",
+     "resid": 0.001453360091983491
+    },
+    {
+     "treat1": "Face-to-face CBT",
+     "treat2": "Other face-to-face",
+     "resid": -0.5316447407288492
+    },
+    {
+     "treat1": "Other face-to-face",
+     "treat2": "UC",
+     "resid": -0.7119999298082114
+    },
+    {
+     "treat1": "Face-to-face CBT",
+     "treat2": "TCA",
+     "resid": 1.070333935887834
+    },
+    {
+     "treat1": "Other face-to-face",
+     "treat2": "TCA",
+     "resid": 1.4319740900286928
+    },
+    {
+     "treat1": "Remote CBT",
+     "treat2": "UC",
+     "resid": 0.6090329972245163
+    },
+    {
+     "treat1": "Face-to-face interpsy",
+     "treat2": "Face-to-face interpsy + SSRI",
+     "resid": -0.42464172424274027
+    },
+    {
+     "treat1": "Face-to-face interpsy",
+     "treat2": "SSRI",
+     "resid": -0.8183411739201087
+    },
+    {
+     "treat1": "Face-to-face interpsy + SSRI",
+     "treat2": "SSRI",
+     "resid": -0.41650011170494367
+    },
+    {
+     "treat1": "Low-dose SARI",
+     "treat2": "NaSSa",
+     "resid": 1.682576662106066
+    },
+    {
+     "treat1": "Low-dose SARI",
+     "treat2": "TCA",
+     "resid": -1.5458824817798638
+    },
+    {
+     "treat1": "NaSSa",
+     "treat2": "TCA",
+     "resid": -2.3068584396342384
+    },
+    {
+     "treat1": "No contact CBT",
+     "treat2": "UC",
+     "resid": 2.220446049250313e-15
+    },
+    {
+     "treat1": "Face-to-face CBT + SSRI",
+     "treat2": "SSRI",
+     "resid": 4.440892098500626e-16
+    },
+    {
+     "treat1": "Face-to-face PST",
+     "treat2": "UC",
+     "resid": -0.48958098528716376
+    },
+    {
+     "treat1": "Face-to-face psychodyn",
+     "treat2": "SSRI",
+     "resid": 8.049116928532385e-16
+    },
+    {
+     "treat1": "Face-to-face CBT",
+     "treat2": "Remote CBT",
+     "resid": 0.9043760313841216
+    },
+    {
+     "treat1": "NRI",
+     "treat2": "SSRI",
+     "resid": -2.220446049250313e-16
+    }
+   ]
+  },
+  "R08": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 28,
+   "n_rows_parsed": 28,
+   "ok": true,
+   "gii": 3.741950283636443,
+   "df": 6,
+   "edges": [
+    {
+     "treat1": "metf",
+     "treat2": "plac",
+     "resid": -0.48015904718250013
+    },
+    {
+     "treat1": "acar",
+     "treat2": "metf",
+     "resid": -0.22422885247800162
+    },
+    {
+     "treat1": "plac",
+     "treat2": "rosi",
+     "resid": -1.030628944482899
+    },
+    {
+     "treat1": "piog",
+     "treat2": "plac",
+     "resid": -1.8383684258614306
+    },
+    {
+     "treat1": "metf",
+     "treat2": "piog",
+     "resid": -1.3201823734756566
+    },
+    {
+     "treat1": "piog",
+     "treat2": "rosi",
+     "resid": -0.19256216346175514
+    },
+    {
+     "treat1": "metf",
+     "treat2": "rosi",
+     "resid": -0.08832006844172019
+    },
+    {
+     "treat1": "rosi",
+     "treat2": "sulf",
+     "resid": -3.061301355812554
+    },
+    {
+     "treat1": "acar",
+     "treat2": "sulf",
+     "resid": -0.04645575619425557
+    },
+    {
+     "treat1": "acar",
+     "treat2": "plac",
+     "resid": 0.12683211402284567
+    },
+    {
+     "treat1": "plac",
+     "treat2": "sita",
+     "resid": -1.9539925233402755e-14
+    },
+    {
+     "treat1": "plac",
+     "treat2": "vild",
+     "resid": 0
+    },
+    {
+     "treat1": "metf",
+     "treat2": "sulf",
+     "resid": 2.5595904532718468
+    },
+    {
+     "treat1": "migl",
+     "treat2": "plac",
+     "resid": 2.6645352591003757e-15
+    },
+    {
+     "treat1": "benf",
+     "treat2": "plac",
+     "resid": -4.440892098500626e-15
+    }
+   ]
+  },
+  "R09": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 31,
+   "n_rows_parsed": 31,
+   "ok": true,
+   "gii": 0.1964318433505453,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "Dopamine Agonist",
+     "treat2": "Placebo",
+     "resid": -3.552713678800501e-15
+    },
+    {
+     "treat1": "COMTI",
+     "treat2": "Placebo",
+     "resid": 0.16554638646780084
+    },
+    {
+     "treat1": "COMTI",
+     "treat2": "MAOBI",
+     "resid": -0.3289148337971418
+    },
+    {
+     "treat1": "MAOBI",
+     "treat2": "Placebo",
+     "resid": -0.24666023065382348
+    }
+   ]
+  },
+  "R10": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 8,
+   "n_rows_parsed": 8,
+   "ok": true,
+   "gii": 0.0002660924212317219,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "Placebo",
+     "treat2": "Salmeterol",
+     "resid": -0.016533475190574798
+    },
+    {
+     "treat1": "Fluticasone",
+     "treat2": "Placebo",
+     "resid": -0.011440234078501033
+    },
+    {
+     "treat1": "Fluticasone",
+     "treat2": "Salmeterol",
+     "resid": 0.013584376308923896
+    },
+    {
+     "treat1": "Fluticasone",
+     "treat2": "SFC",
+     "resid": 0.0003659837302272262
+    },
+    {
+     "treat1": "SFC",
+     "treat2": "Salmeterol",
+     "resid": 0.011033161824870852
+    },
+    {
+     "treat1": "Placebo",
+     "treat2": "SFC",
+     "resid": 0.009361763850892935
+    }
+   ]
+  },
+  "R11": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 12,
+   "n_rows_parsed": 12,
+   "ok": true,
+   "gii": 1.4973529041333764,
+   "df": 1,
+   "edges": [
+    {
+     "treat1": "1",
+     "treat2": "2",
+     "resid": 0.04821270059644944
+    },
+    {
+     "treat1": "1",
+     "treat2": "3",
+     "resid": -1.0333815640322976
+    },
+    {
+     "treat1": "2",
+     "treat2": "3",
+     "resid": 0.6535678868738394
+    }
+   ]
+  },
+  "R12": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 9,
+   "n_rows_parsed": 9,
+   "ok": true,
+   "gii": 0.1876857028200184,
+   "df": 2,
+   "edges": [
+    {
+     "treat1": "1",
+     "treat2": "3",
+     "resid": -0.30543345132876043
+    },
+    {
+     "treat1": "1",
+     "treat2": "2",
+     "resid": -0.07662805291216124
+    },
+    {
+     "treat1": "1",
+     "treat2": "4",
+     "resid": 0.4754527187982862
+    },
+    {
+     "treat1": "3",
+     "treat2": "4",
+     "resid": -0.15806837590433823
+    },
+    {
+     "treat1": "4",
+     "treat2": "5",
+     "resid": -4.440892098500626e-16
+    },
+    {
+     "treat1": "2",
+     "treat2": "4",
+     "resid": -0.15864758013475067
+    }
+   ]
+  },
+  "R13": {
+   "study_labels_relabelled": 0,
+   "n_rows_in": 28,
+   "n_rows_parsed": 28,
+   "ok": true,
+   "gii": 1.1959554878284853,
+   "df": 3,
+   "edges": [
+    {
+     "treat1": "A",
+     "treat2": "C",
+     "resid": -0.28104417792190617
+    },
+    {
+     "treat1": "A",
+     "treat2": "D",
+     "resid": 0.4403262354138182
+    },
+    {
+     "treat1": "B",
+     "treat2": "C",
+     "resid": 1.6669587533912447
+    },
+    {
+     "treat1": "B",
+     "treat2": "D",
+     "resid": -0.4842919642673187
+    },
+    {
+     "treat1": "A",
+     "treat2": "B",
+     "resid": 0.5287031776699798
+    },
+    {
+     "treat1": "C",
+     "treat2": "D",
+     "resid": 0.1489167475740255
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,310 @@
+{
+  "threshold": 3.103689,
+  "training_cell": {
+    "n_treatments": 6,
+    "n_studies": 5,
+    "tau_inc": 0.5
+  },
+  "youden_trace": [
+    {
+      "threshold": 0.0,
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "youden_j": 0.0
+    },
+    {
+      "threshold": 0.15518442900712892,
+      "sensitivity": 1.0,
+      "specificity": 0.08557142857142858,
+      "youden_j": 0.08557142857142863
+    },
+    {
+      "threshold": 0.31036885801425784,
+      "sensitivity": 1.0,
+      "specificity": 0.1732857142857143,
+      "youden_j": 0.17328571428571427
+    },
+    {
+      "threshold": 0.46555328702138676,
+      "sensitivity": 1.0,
+      "specificity": 0.26271428571428573,
+      "youden_j": 0.2627142857142857
+    },
+    {
+      "threshold": 0.6207377160285157,
+      "sensitivity": 1.0,
+      "specificity": 0.3464285714285714,
+      "youden_j": 0.34642857142857153
+    },
+    {
+      "threshold": 0.7759221450356446,
+      "sensitivity": 1.0,
+      "specificity": 0.429,
+      "youden_j": 0.42900000000000005
+    },
+    {
+      "threshold": 0.9311065740427735,
+      "sensitivity": 1.0,
+      "specificity": 0.5050714285714286,
+      "youden_j": 0.5050714285714286
+    },
+    {
+      "threshold": 1.0862910030499024,
+      "sensitivity": 1.0,
+      "specificity": 0.5760714285714286,
+      "youden_j": 0.5760714285714286
+    },
+    {
+      "threshold": 1.2414754320570314,
+      "sensitivity": 1.0,
+      "specificity": 0.6421428571428571,
+      "youden_j": 0.6421428571428571
+    },
+    {
+      "threshold": 1.3966598610641603,
+      "sensitivity": 1.0,
+      "specificity": 0.7022857142857143,
+      "youden_j": 0.7022857142857144
+    },
+    {
+      "threshold": 1.5518442900712892,
+      "sensitivity": 1.0,
+      "specificity": 0.7585714285714286,
+      "youden_j": 0.7585714285714285
+    },
+    {
+      "threshold": 1.7070287190784181,
+      "sensitivity": 1.0,
+      "specificity": 0.8069285714285714,
+      "youden_j": 0.8069285714285714
+    },
+    {
+      "threshold": 1.862213148085547,
+      "sensitivity": 1.0,
+      "specificity": 0.8501428571428571,
+      "youden_j": 0.8501428571428571
+    },
+    {
+      "threshold": 2.0173975770926758,
+      "sensitivity": 1.0,
+      "specificity": 0.8835714285714286,
+      "youden_j": 0.8835714285714285
+    },
+    {
+      "threshold": 2.172582006099805,
+      "sensitivity": 0.999,
+      "specificity": 0.9117857142857143,
+      "youden_j": 0.9107857142857143
+    },
+    {
+      "threshold": 2.327766435106934,
+      "sensitivity": 0.999,
+      "specificity": 0.9377142857142857,
+      "youden_j": 0.9367142857142858
+    },
+    {
+      "threshold": 2.4829508641140627,
+      "sensitivity": 0.999,
+      "specificity": 0.9550714285714286,
+      "youden_j": 0.9540714285714285
+    },
+    {
+      "threshold": 2.6381352931211914,
+      "sensitivity": 0.999,
+      "specificity": 0.9690714285714286,
+      "youden_j": 0.9680714285714287
+    },
+    {
+      "threshold": 2.7933197221283206,
+      "sensitivity": 0.997,
+      "specificity": 0.9792142857142857,
+      "youden_j": 0.9762142857142857
+    },
+    {
+      "threshold": 2.9485041511354497,
+      "sensitivity": 0.996,
+      "specificity": 0.9858571428571429,
+      "youden_j": 0.9818571428571428
+    },
+    {
+      "threshold": 3.1036885801425784,
+      "sensitivity": 0.996,
+      "specificity": 0.9908571428571429,
+      "youden_j": 0.9868571428571429
+    },
+    {
+      "threshold": 3.258873009149707,
+      "sensitivity": 0.99,
+      "specificity": 0.9947142857142857,
+      "youden_j": 0.9847142857142857
+    },
+    {
+      "threshold": 3.4140574381568363,
+      "sensitivity": 0.978,
+      "specificity": 0.9968571428571429,
+      "youden_j": 0.9748571428571429
+    },
+    {
+      "threshold": 3.5692418671639654,
+      "sensitivity": 0.972,
+      "specificity": 0.9982142857142857,
+      "youden_j": 0.9702142857142857
+    },
+    {
+      "threshold": 3.724426296171094,
+      "sensitivity": 0.955,
+      "specificity": 0.9992857142857143,
+      "youden_j": 0.9542857142857142
+    },
+    {
+      "threshold": 3.879610725178223,
+      "sensitivity": 0.946,
+      "specificity": 0.9995,
+      "youden_j": 0.9455
+    },
+    {
+      "threshold": 4.0347951541853515,
+      "sensitivity": 0.922,
+      "specificity": 0.9998571428571429,
+      "youden_j": 0.9218571428571429
+    },
+    {
+      "threshold": 4.189979583192481,
+      "sensitivity": 0.89,
+      "specificity": 0.9999285714285714,
+      "youden_j": 0.8899285714285714
+    },
+    {
+      "threshold": 4.34516401219961,
+      "sensitivity": 0.847,
+      "specificity": 1.0,
+      "youden_j": 0.847
+    },
+    {
+      "threshold": 4.5003484412067385,
+      "sensitivity": 0.793,
+      "specificity": 1.0,
+      "youden_j": 0.7930000000000001
+    },
+    {
+      "threshold": 4.655532870213868,
+      "sensitivity": 0.727,
+      "specificity": 1.0,
+      "youden_j": 0.7269999999999999
+    },
+    {
+      "threshold": 4.810717299220997,
+      "sensitivity": 0.665,
+      "specificity": 1.0,
+      "youden_j": 0.665
+    },
+    {
+      "threshold": 4.9659017282281255,
+      "sensitivity": 0.621,
+      "specificity": 1.0,
+      "youden_j": 0.621
+    },
+    {
+      "threshold": 5.121086157235254,
+      "sensitivity": 0.553,
+      "specificity": 1.0,
+      "youden_j": 0.5529999999999999
+    },
+    {
+      "threshold": 5.276270586242383,
+      "sensitivity": 0.475,
+      "specificity": 1.0,
+      "youden_j": 0.4750000000000001
+    },
+    {
+      "threshold": 5.4314550152495125,
+      "sensitivity": 0.393,
+      "specificity": 1.0,
+      "youden_j": 0.393
+    },
+    {
+      "threshold": 5.586639444256641,
+      "sensitivity": 0.335,
+      "specificity": 1.0,
+      "youden_j": 0.33499999999999996
+    },
+    {
+      "threshold": 5.74182387326377,
+      "sensitivity": 0.274,
+      "specificity": 1.0,
+      "youden_j": 0.274
+    },
+    {
+      "threshold": 5.8970083022708994,
+      "sensitivity": 0.234,
+      "specificity": 1.0,
+      "youden_j": 0.23399999999999999
+    },
+    {
+      "threshold": 6.052192731278028,
+      "sensitivity": 0.18,
+      "specificity": 1.0,
+      "youden_j": 0.17999999999999994
+    },
+    {
+      "threshold": 6.207377160285157,
+      "sensitivity": 0.124,
+      "specificity": 1.0,
+      "youden_j": 0.12400000000000011
+    },
+    {
+      "threshold": 6.3625615892922855,
+      "sensitivity": 0.086,
+      "specificity": 1.0,
+      "youden_j": 0.08600000000000008
+    },
+    {
+      "threshold": 6.517746018299414,
+      "sensitivity": 0.05,
+      "specificity": 1.0,
+      "youden_j": 0.050000000000000044
+    },
+    {
+      "threshold": 6.672930447306544,
+      "sensitivity": 0.039,
+      "specificity": 1.0,
+      "youden_j": 0.038999999999999924
+    },
+    {
+      "threshold": 6.8281148763136725,
+      "sensitivity": 0.025,
+      "specificity": 1.0,
+      "youden_j": 0.02499999999999991
+    },
+    {
+      "threshold": 6.983299305320801,
+      "sensitivity": 0.016,
+      "specificity": 1.0,
+      "youden_j": 0.016000000000000014
+    },
+    {
+      "threshold": 7.138483734327931,
+      "sensitivity": 0.007,
+      "specificity": 1.0,
+      "youden_j": 0.006999999999999895
+    },
+    {
+      "threshold": 7.2936681633350595,
+      "sensitivity": 0.003,
+      "specificity": 1.0,
+      "youden_j": 0.0029999999999998916
+    },
+    {
+      "threshold": 7.448852592342188,
+      "sensitivity": 0.002,
+      "specificity": 1.0,
+      "youden_j": 0.0020000000000000018
+    },
+    {
+      "threshold": 7.604037021349317,
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "youden_j": 0.0
+    }
+  ]
+}

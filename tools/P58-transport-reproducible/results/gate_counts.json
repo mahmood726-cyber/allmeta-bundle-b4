@@ -1,0 +1,89 @@
+{
+  "prereg": {
+    "original": {
+      "A1-AT": {
+        "passed": 1755,
+        "total": 1784
+      },
+      "A2-TN": {
+        "passed": 11898,
+        "total": 12440
+      },
+      "A3-MTE": {
+        "passed": 1873,
+        "total": 2054
+      },
+      "ALL": {
+        "passed": 15526,
+        "total": 16278
+      }
+    },
+    "fixed": {
+      "A1-AT": {
+        "passed": 1784,
+        "total": 1784
+      },
+      "A2-TN": {
+        "passed": 12430,
+        "total": 12435
+      },
+      "A3-MTE": {
+        "passed": 3475,
+        "total": 3475
+      },
+      "ALL": {
+        "passed": 17689,
+        "total": 17694
+      }
+    }
+  },
+  "amended_A8": {
+    "original": {
+      "A1-AT": {
+        "passed": 1755,
+        "total": 1784
+      },
+      "A2-TN": {
+        "passed": 11898,
+        "total": 12440
+      },
+      "A3-MTE": {
+        "passed": 1873,
+        "total": 2054
+      },
+      "ALL": {
+        "passed": 15526,
+        "total": 16278
+      }
+    },
+    "fixed": {
+      "A1-AT": {
+        "passed": 1784,
+        "total": 1784
+      },
+      "A2-TN": {
+        "passed": 12435,
+        "total": 12435
+      },
+      "A3-MTE": {
+        "passed": 3475,
+        "total": 3475
+      },
+      "ALL": {
+        "passed": 17694,
+        "total": 17694
+      }
+    }
+  },
+  "oracle_selfchecks": {
+    "passed": 289,
+    "total": 289
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true,
+    "P4": false,
+    "P4b": true
+  }
+}

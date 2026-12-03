@@ -1,0 +1,55 @@
+======================================================================
+NMA DOSE-RESPONSE APP - NODE.JS TEST SUITE
+======================================================================
+
+Loading app.js...
+App loaded successfully!
+
+--- Test 1: Core Classes ---
+  [PASS] StatUtils exists
+  [PASS] ValidationSuite exists
+  [PASS] BootstrapCI exists
+  [PASS] InfluenceDiagnostics exists
+  [PASS] ModelFitStatistics exists
+  [PASS] EdgeCaseHandler exists
+  [PASS] TrimAndFill exists
+  [PASS] EggerTest exists
+  [PASS] REMLEstimator exists
+  [PASS] BeggMazumdarTest exists
+  [PASS] PetersTest exists
+  [PASS] PETPEESE exists
+
+--- Test 2: StatUtils Functions ---
+  [PASS] normalCDF(0) = 0.5
+  [PASS] normalCDF(1.96) ≈ 0.975
+  [PASS] normalQuantile(0.5) = 0
+  [PASS] normalQuantile(0.975) ≈ 1.96
+  [PASS] tCDF(0, 10) = 0.5
+  [PASS] chiSquareCDF(10, 5) ≈ 0.925
+  [PASS] safeDivide(10, 2) = 5
+  [PASS] safeDivide(10, 0) = 0
+
+--- Test 3: Meta-Analysis Classes ---
+  [PASS] BootstrapCI runs
+  [PASS] InfluenceDiagnostics runs
+  [PASS] ModelFitStatistics runs
+  [PASS] TrimAndFill runs
+  [PASS] EggerTest runs
+
+--- Test 4: ValidationSuite ---
+  [PASS] ValidationSuite.validateDL passes
+
+--- Test 5: EdgeCaseHandler ---
+  [PASS] EdgeCaseHandler.validatePaired works
+  [PASS] EdgeCaseHandler rejects invalid input
+
+======================================================================
+TEST SUMMARY
+======================================================================
+
+PASSED: 28
+FAILED: 0
+
+======================================================================
+RESULT: ALL TESTS PASSED!
+======================================================================

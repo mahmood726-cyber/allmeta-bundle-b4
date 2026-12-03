@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this validation archive, cite it as below."
+title: "Validation archive for the nma_pool and bias_nma_adv NMA engines against netmeta and multinma"
+version: "<RELEASE>"
+doi: "<RELEASE>"
+date-released: "<RELEASE>"
+authors:
+  - name: "<RELEASE>"
+license: MIT

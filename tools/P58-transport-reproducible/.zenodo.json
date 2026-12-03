@@ -1,0 +1,8 @@
+{
+  "title": "transport-reproducible: validation archive for meta-analytic transport (standardisation, Bayesian transport, entropy-balanced NMA)",
+  "upload_type": "software",
+  "version": "<RELEASE>",
+  "creators": [{"name": "<AUTHORS>"}],
+  "license": "MIT",
+  "description": "Pre-registered validation of the allmeta transportability and transported-nma web pages and the metaTransportEngine R package against metafor, netmeta and ebal. See README.md."
+}

@@ -1,0 +1,15 @@
+{
+ "file": "figures/Figure1.tif",
+ "mode": "RGB",
+ "size": [
+  3000,
+  3190
+ ],
+ "dpi": [
+  300.0,
+  300.0
+ ],
+ "compression": "tiff_lzw",
+ "width_in": 10.0,
+ "check": "PASS"
+}

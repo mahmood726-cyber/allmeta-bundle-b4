@@ -1,0 +1,6 @@
+"plant","base_pass","plant_pass","n","detected"
+"PD1_perturb_10x",2489,2488,3118,TRUE
+"PD2_drop_config",2489,2483,3118,TRUE
+"PD3_re_diag",2489,2383,3118,TRUE
+"PD4_bias_sign",2489,2447,3118,TRUE
+"PD5_stochastic_2x",2489,2488,3118,TRUE

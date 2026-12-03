@@ -1,0 +1,19 @@
+{
+ "edge": "Edg/155.0.4283.62",
+ "url": "http://127.0.0.1/poth/index.html",
+ "viewport": "1100 CSS px, deviceScaleFactor 3",
+ "shots": [
+  {
+   "file": "fig1A.png",
+   "input": "68.4, ISDN\n62.7, Nitroglycerin\n66.2, nitroprusside\n36.3, rhBNP\n40.4, Urapidil\n26, placebo",
+   "page_text": "0.231\nLow certainty — the hierarchy is largely uninformative. Do not claim a treatment is “ranked best” on these SUCRAs alone; report relative effects with credible intervals.\n0 — no hierarchy\nmedian 0.67\n1 — certain\nTREATMENT\tSUCRA\t\nISDN\t0.684\t\nnitroprusside\t0.662\t\nNitroglycerin\t0.627\t\nUrapidil\t0.404\t\nrhBNP\t0.363\t\nplacebo\t0.260\t\n\nn = 6 treatments · values read as percentages (÷100) · mean SUCRA = 0.500",
+   "build_sha": "42a94da2110a02200d0b5bff4c56f636b9cbffa9"
+  },
+  {
+   "file": "fig1B.png",
+   "input": "68.4, ISDN\n62.7, Nitroglycerin\n66.2, nitroprusside\n36.3, rhBNP\n4O.4, Urapidil\n26, placebo",
+   "page_text": "Not computed: line 5 must hold one value between 0 and 1 (or 0 and 100 as a percentage), optionally followed by a comma and the treatment name.",
+   "build_sha": "42a94da2110a02200d0b5bff4c56f636b9cbffa9"
+  }
+ ]
+}

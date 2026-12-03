@@ -1,0 +1,31 @@
+{
+  "original_prereg": {
+    "passed": 248,
+    "total": 871
+  },
+  "fixed_prereg": {
+    "passed": 870,
+    "total": 871
+  },
+  "original": {
+    "passed": 248,
+    "total": 872
+  },
+  "fixed": {
+    "passed": 872,
+    "total": 872
+  },
+  "planted": {
+    "P1": true,
+    "P2": true,
+    "P3": true
+  },
+  "oracle_selfchecks": {
+    "passed": 22,
+    "total": 23
+  },
+  "trace": {
+    "matched": 24,
+    "total": 24
+  }
+}
